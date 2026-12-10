@@ -317,33 +317,47 @@ export async function TestResultsView({
                       </summary>
                       <ul className="flex flex-col gap-1 border-t p-3 text-sm">
                         {q.options.map((o, oi) => (
-                          <li key={o.id} className="flex items-center gap-2">
-                            <span
-                              className={cn(
-                                "w-6 shrink-0",
-                                o.isCorrect
-                                  ? "text-primary font-semibold"
-                                  : "text-muted-foreground",
-                              )}
-                            >
-                              {String.fromCharCode(65 + oi)})
-                            </span>
-                            <span className="min-w-0 flex-1 break-words">
-                              {o.text}
-                              {o.isCorrect && (
-                                <span className="text-primary">
-                                  {" "}
-                                  · to&apos;g&apos;ri
-                                </span>
-                              )}
-                            </span>
-                            <span className="text-muted-foreground shrink-0 tabular-nums">
-                              {o.picks} ta · {o.percent}%
-                            </span>
+                          <li key={o.id} className="flex flex-col gap-0.5">
+                            <div className="flex items-center gap-2">
+                              <span
+                                className={cn(
+                                  "w-6 shrink-0",
+                                  o.isCorrect
+                                    ? "text-primary font-semibold"
+                                    : "text-muted-foreground",
+                                )}
+                              >
+                                {String.fromCharCode(65 + oi)})
+                              </span>
+                              <span className="min-w-0 flex-1 break-words">
+                                {o.text}
+                                {o.isCorrect && (
+                                  <span className="text-primary">
+                                    {" "}
+                                    · to&apos;g&apos;ri
+                                  </span>
+                                )}
+                              </span>
+                              <span className="text-muted-foreground shrink-0 tabular-nums">
+                                {o.picks} ta · {o.percent}%
+                              </span>
+                            </div>
+                            {o.pickers.length > 0 && (
+                              <p className="text-muted-foreground pb-1 pl-8 text-xs break-words">
+                                {o.pickers.join(", ")}
+                              </p>
+                            )}
                           </li>
                         ))}
-                        <li className="text-muted-foreground pt-1 text-xs">
-                          Javob bermaganlar: {q.total - q.answered} ta
+                        <li className="text-muted-foreground flex flex-col gap-0.5 pt-1 text-xs">
+                          <span>
+                            Javob bermaganlar: {q.unanswered.length} ta
+                          </span>
+                          {q.unanswered.length > 0 && (
+                            <span className="break-words">
+                              {q.unanswered.join(", ")}
+                            </span>
+                          )}
                         </li>
                       </ul>
                     </details>

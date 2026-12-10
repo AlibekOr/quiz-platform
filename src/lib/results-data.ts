@@ -146,13 +146,18 @@ export async function getTestResults(
     ),
   });
 
-  const firstIds = attempts
+  const firstAttempts = attempts
     .filter((a) => a.isFirst && a.status !== "IN_PROGRESS")
-    .map((a) => a.id);
-  const answers = firstIds.length
+    .map((a) => ({ id: a.id, fullName: a.user.fullName }));
+  const answers = firstAttempts.length
     ? await db.answer.findMany({
-        where: { attemptId: { in: firstIds } },
-        select: { questionId: true, selectedOptionIds: true, isCorrect: true },
+        where: { attemptId: { in: firstAttempts.map((a) => a.id) } },
+        select: {
+          attemptId: true,
+          questionId: true,
+          selectedOptionIds: true,
+          isCorrect: true,
+        },
       })
     : [];
 
@@ -163,11 +168,7 @@ export async function getTestResults(
       questionCount: test.questions.length,
     },
     rows,
-    questionStats: computeQuestionStats(
-      test.questions,
-      answers,
-      firstIds.length,
-    ),
-    firstAttemptCount: firstIds.length,
+    questionStats: computeQuestionStats(test.questions, answers, firstAttempts),
+    firstAttemptCount: firstAttempts.length,
   };
 }

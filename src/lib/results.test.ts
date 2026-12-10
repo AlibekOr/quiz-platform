@@ -148,17 +148,53 @@ describe("savollar statistikasi", () => {
   ];
 
   it("javob bermaganlar noto'g'ri hisoblanadi, variantlar tanlanishi sanaladi", () => {
+    const attempts = [
+      { id: "t1", fullName: "Vali" },
+      { id: "t2", fullName: "Ali" },
+      { id: "t3", fullName: "Sardor" },
+      { id: "t4", fullName: "Bobur" },
+    ];
     const stats = computeQuestionStats(
       questions,
       [
-        { questionId: "q1", selectedOptionIds: ["a"], isCorrect: true },
-        { questionId: "q1", selectedOptionIds: ["a"], isCorrect: true },
-        { questionId: "q1", selectedOptionIds: ["b"], isCorrect: false },
-        { questionId: "q2", selectedOptionIds: ["c", "d"], isCorrect: true },
-        { questionId: "q2", selectedOptionIds: ["c"], isCorrect: false },
-        { questionId: "q2", selectedOptionIds: [], isCorrect: false },
+        {
+          attemptId: "t1",
+          questionId: "q1",
+          selectedOptionIds: ["a"],
+          isCorrect: true,
+        },
+        {
+          attemptId: "t2",
+          questionId: "q1",
+          selectedOptionIds: ["a"],
+          isCorrect: true,
+        },
+        {
+          attemptId: "t3",
+          questionId: "q1",
+          selectedOptionIds: ["b"],
+          isCorrect: false,
+        },
+        {
+          attemptId: "t1",
+          questionId: "q2",
+          selectedOptionIds: ["c", "d"],
+          isCorrect: true,
+        },
+        {
+          attemptId: "t2",
+          questionId: "q2",
+          selectedOptionIds: ["c"],
+          isCorrect: false,
+        },
+        {
+          attemptId: "t3",
+          questionId: "q2",
+          selectedOptionIds: [],
+          isCorrect: false,
+        },
       ],
-      4,
+      attempts,
     );
     expect(stats[0]).toMatchObject({
       number: 1,
@@ -168,14 +204,29 @@ describe("savollar statistikasi", () => {
       percent: 50,
     });
     expect(stats[0].options.map((o) => o.picks)).toEqual([2, 1]);
-    expect(stats[1]).toMatchObject({ correct: 1, answered: 2, percent: 25 });
+    expect(stats[0].options.map((o) => o.pickers)).toEqual([
+      ["Ali", "Vali"],
+      ["Sardor"],
+    ]);
+    expect(stats[0].unanswered).toEqual(["Bobur"]);
+    expect(stats[1]).toMatchObject({
+      correct: 1,
+      answered: 2,
+      percent: 25,
+    });
+    expect(stats[1].unanswered).toEqual(["Bobur", "Sardor"]);
+    expect(stats[1].options.map((o) => o.pickers)).toEqual([
+      ["Ali", "Vali"],
+      ["Vali"],
+      [],
+    ]);
     expect(stats[1].options.map((o) => o.picks)).toEqual([2, 1, 0]);
 
     expect(hardestQuestions(stats, 1).map((s) => s.id)).toEqual(["q2"]);
   });
 
   it("urinishlar bo'lmasa qiyin savollar ro'yxati bo'sh", () => {
-    expect(hardestQuestions(computeQuestionStats(questions, [], 0))).toEqual(
+    expect(hardestQuestions(computeQuestionStats(questions, [], []))).toEqual(
       [],
     );
   });

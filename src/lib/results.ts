@@ -192,6 +192,7 @@ export type StatQuestion = {
 };
 
 export type StatAnswer = {
+  attemptId: string;
   questionId: string;
   selectedOptionIds: readonly string[];
   isCorrect: boolean | null;
@@ -208,6 +209,8 @@ export type QuestionStat = {
   answered: number;
   /** Hisobga olingan urinishlar soni */
   total: number;
+  /** Javob bermaganlar ismlari (alifbo bo'yicha) */
+  unanswered: string[];
   /** To'g'ri javoblar foizi; javob bermaganlar noto'g'ri hisoblanadi */
   percent: number;
   options: {
@@ -216,18 +219,27 @@ export type QuestionStat = {
     isCorrect: boolean;
     picks: number;
     percent: number;
+    /** Shu variantni tanlaganlar ismlari (alifbo bo'yicha) */
+    pickers: string[];
   }[];
 };
 
+/** Statistikaga kirgan urinish va o'quvchining ismi (faqat ism-familiya) */
+export type StatAttempt = { id: string; fullName: string };
+
+const byName = (a: string, b: string) => a.localeCompare(b, "uz");
+
 /**
  * @param answers hisobga olinadigan urinishlardagi javoblar (odatda faqat birinchi urinishlar)
- * @param total shu urinishlar soni
+ * @param attempts shu urinishlar (kim qaysi variantni tanlaganini ko'rsatish uchun)
  */
 export function computeQuestionStats(
   questions: readonly StatQuestion[],
   answers: readonly StatAnswer[],
-  total: number,
+  attempts: readonly StatAttempt[],
 ): QuestionStat[] {
+  const total = attempts.length;
+  const nameOf = new Map(attempts.map((a) => [a.id, a.fullName]));
   const byQuestion = new Map<string, StatAnswer[]>();
   for (const a of answers) {
     const list = byQuestion.get(a.questionId);
@@ -237,14 +249,18 @@ export function computeQuestionStats(
 
   return questions.map((q, i) => {
     const list = byQuestion.get(q.id) ?? [];
-    const picks = new Map<string, number>();
-    let answered = 0;
+    const pickers = new Map<string, string[]>();
+    const answeredIds = new Set<string>();
     let correct = 0;
     for (const a of list) {
-      if (a.selectedOptionIds.length > 0) answered++;
+      if (a.selectedOptionIds.length > 0) answeredIds.add(a.attemptId);
       if (a.isCorrect === true) correct++;
-      for (const id of new Set(a.selectedOptionIds))
-        picks.set(id, (picks.get(id) ?? 0) + 1);
+      const name = nameOf.get(a.attemptId) ?? "";
+      for (const id of new Set(a.selectedOptionIds)) {
+        const names = pickers.get(id);
+        if (names) names.push(name);
+        else pickers.set(id, [name]);
+      }
     }
     return {
       id: q.id,
@@ -252,16 +268,24 @@ export function computeQuestionStats(
       text: q.text,
       type: q.type,
       correct,
-      answered,
+      answered: answeredIds.size,
       total,
+      unanswered: attempts
+        .filter((a) => !answeredIds.has(a.id))
+        .map((a) => a.fullName)
+        .sort(byName),
       percent: percent(correct, total),
-      options: q.options.map((o) => ({
-        id: o.id,
-        text: o.text,
-        isCorrect: o.isCorrect,
-        picks: picks.get(o.id) ?? 0,
-        percent: percent(picks.get(o.id) ?? 0, total),
-      })),
+      options: q.options.map((o) => {
+        const names = (pickers.get(o.id) ?? []).sort(byName);
+        return {
+          id: o.id,
+          text: o.text,
+          isCorrect: o.isCorrect,
+          picks: names.length,
+          percent: percent(names.length, total),
+          pickers: names,
+        };
+      }),
     };
   });
 }
