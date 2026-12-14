@@ -133,6 +133,9 @@ model Test {
   id               String               @id @default(cuid())
   title            String
   description      String?
+  // Ruscha tarjima (ixtiyoriy): o'quvchi rus tilini tanlasa ko'rsatiladi, bo'lmasa o'zbekchasi
+  titleRu          String?
+  descriptionRu    String?
   durationMin      Int
   isActive         Boolean              @default(false)
   allowRetake      Boolean              @default(true)
@@ -164,6 +167,8 @@ model Question {
   testId               String
   test                 Test          @relation(fields: [testId], references: [id], onDelete: Cascade)
   text                 String
+  // Ruscha matn (ixtiyoriy)
+  textRu               String?
   type                 QuestionType  @default(SINGLE)
   points               Int           @default(1)
   order                Int
@@ -181,6 +186,8 @@ model Option {
   questionId String
   question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
   text       String
+  // Ruscha matn (ixtiyoriy)
+  textRu     String?
   isCorrect  Boolean  @default(false)
   order      Int
 }
