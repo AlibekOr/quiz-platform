@@ -123,7 +123,9 @@ describe("getAccessibleGroupIds", () => {
     }
     // Doiradan tashqaridagi id — topilmaydi
     expect(
-      await db.group.findFirst({ where: { id: b1, ...groupScopeWhere(scope) } }),
+      await db.group.findFirst({
+        where: { id: b1, ...groupScopeWhere(scope) },
+      }),
     ).toBeNull();
   });
 });

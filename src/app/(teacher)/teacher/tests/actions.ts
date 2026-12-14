@@ -31,6 +31,7 @@ import {
   type QuestionInput,
   type TestSettingsInput,
 } from "@/lib/validators/test";
+import { msg } from "@/lib/i18n/locale";
 
 const idSchema = z.string().min(1).max(64);
 
@@ -41,7 +42,10 @@ function revalidateTest(testId: string) {
   }
 }
 
-const TEST_NOT_FOUND: ActionResult = { ok: false, error: "Test topilmadi" };
+const TEST_NOT_FOUND: ActionResult = {
+  ok: false,
+  error: msg("Test topilmadi"),
+};
 
 /**
  * O'qituvchi yoki menejer, test tahrirlanadigan bo'lsa (lib/tests/access.ts).
@@ -98,24 +102,35 @@ export async function updateTestSettings(
     where: { id: { in: groupIds } },
   });
   if (existingGroups !== new Set(groupIds).size)
-    return { ok: false, error: "Guruhlardan biri topilmadi" };
+    return { ok: false, error: msg("Guruhlardan biri topilmadi") };
+
+  // O'zbekcha matn o'zgarsa, eskirgan ruscha tarjima o'chiriladi (o'quvchiga o'zbekchasi ko'rinadi)
+  const before = await db.test.findUnique({
+    where: { id },
+    select: { title: true, description: true },
+  });
 
   try {
     await db.test.update({
       where: { id },
       data: {
         ...settings,
+        ...(before && before.title !== settings.title && { titleRu: null }),
+        ...(before &&
+          (before.description ?? null) !== (settings.description ?? null) && {
+            descriptionRu: null,
+          }),
         startsAt: fromLocalDateTime(startsAt),
         endsAt: fromLocalDateTime(endsAt),
         groups: { set: groupIds.map((gid) => ({ id: gid })) },
       },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Test topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Test topilmadi") };
     throw e;
   }
   revalidateTest(id);
-  return { ok: true, message: "Sozlamalar saqlandi" };
+  return { ok: true, message: msg("Sozlamalar saqlandi") };
 }
 
 export async function setTestActive(
@@ -130,13 +145,16 @@ export async function setTestActive(
   if (active) {
     const questions = await db.question.count({ where: { testId: id } });
     if (questions === 0)
-      return { ok: false, error: "Savolsiz testni faollashtirib bo'lmaydi" };
+      return {
+        ok: false,
+        error: msg("Savolsiz testni faollashtirib bo'lmaydi"),
+      };
   }
 
   try {
     await db.test.update({ where: { id }, data: { isActive: active } });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Test topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Test topilmadi") };
     throw e;
   }
   revalidateTest(id);
@@ -155,12 +173,12 @@ export async function deleteTest(testId: string): Promise<ActionResult> {
     // Savollar, urinishlar va javoblar cascade bilan o'chadi
     await db.test.delete({ where: { id } });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Test topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Test topilmadi") };
     throw e;
   }
   revalidatePath("/teacher/tests");
   revalidatePath("/manager/tests");
-  return { ok: true, message: "Test o'chirildi" };
+  return { ok: true, message: msg("Test o'chirildi") };
 }
 
 // ---------- Natijalar ----------
@@ -177,18 +195,18 @@ export async function cancelStudentAttempt(
     where: { id },
     select: { testId: true, userId: true },
   });
-  if (!attempt) return { ok: false, error: "Urinish topilmadi" };
+  if (!attempt) return { ok: false, error: msg("Urinish topilmadi") };
   const access = await getTestAccess(user, attempt.testId);
   if (!access || !(await canAccessStudent(access.scope, attempt.userId)))
     return FORBIDDEN;
 
   const result = await cancelAttempt(id);
-  if (!result) return { ok: false, error: "Urinish topilmadi" };
+  if (!result) return { ok: false, error: msg("Urinish topilmadi") };
 
   revalidatePath(`/teacher/tests/${result.testId}/results`);
   revalidatePath(`/manager/tests/${result.testId}/results`);
   revalidatePath(`/teacher/students/${result.userId}`);
-  return { ok: true, message: "Urinish bekor qilindi" };
+  return { ok: true, message: msg("Urinish bekor qilindi") };
 }
 
 // ---------- Savollar ----------
@@ -229,7 +247,7 @@ export async function createQuestion(
     },
   });
   revalidateTest(id);
-  return { ok: true, message: "Savol qo'shildi" };
+  return { ok: true, message: msg("Savol qo'shildi") };
 }
 
 export async function updateQuestion(
@@ -245,21 +263,33 @@ export async function updateQuestion(
 
   const existing = await db.question.findUnique({
     where: { id },
-    select: { testId: true, options: { select: { id: true } } },
+    select: {
+      testId: true,
+      text: true,
+      options: { select: { id: true, text: true } },
+    },
   });
-  if (!existing) return { ok: false, error: "Savol topilmadi" };
+  if (!existing) return { ok: false, error: msg("Savol topilmadi") };
   const editable = await requireEditableTest(existing.testId);
   if ("denied" in editable) return editable.denied;
 
   const existingIds = new Set(existing.options.map((o) => o.id));
   if (options.some((o) => o.id && !existingIds.has(o.id))) {
-    return { ok: false, error: "Variantlar ma'lumoti noto'g'ri" };
+    return { ok: false, error: msg("Variantlar ma'lumoti noto'g'ri") };
   }
   const keptIds = new Set(options.flatMap((o) => (o.id ? [o.id] : [])));
+  // O'zbekcha matn o'zgarsa, eskirgan ruscha tarjima o'chiriladi
+  const oldText = new Map(existing.options.map((o) => [o.id, o.text]));
 
   // Variantlar joyida yangilanadi: id'lar o'zgarmasa, saqlangan javoblar buzilmaydi
   await db.$transaction([
-    db.question.update({ where: { id }, data: question }),
+    db.question.update({
+      where: { id },
+      data: {
+        ...question,
+        ...(question.text !== existing.text && { textRu: null }),
+      },
+    }),
     db.option.deleteMany({
       where: { questionId: id, id: { notIn: [...keptIds] } },
     }),
@@ -267,7 +297,12 @@ export async function updateQuestion(
       o.id
         ? db.option.update({
             where: { id: o.id },
-            data: { text: o.text, isCorrect: o.isCorrect, order: i },
+            data: {
+              text: o.text,
+              isCorrect: o.isCorrect,
+              order: i,
+              ...(oldText.get(o.id) !== o.text && { textRu: null }),
+            },
           })
         : db.option.create({
             data: {
@@ -280,7 +315,7 @@ export async function updateQuestion(
     ),
   ]);
   revalidateTest(existing.testId);
-  return { ok: true, message: "Savol saqlandi" };
+  return { ok: true, message: msg("Savol saqlandi") };
 }
 
 export async function deleteQuestion(
@@ -293,7 +328,7 @@ export async function deleteQuestion(
     where: { id },
     select: { testId: true },
   });
-  if (!question) return { ok: false, error: "Savol topilmadi" };
+  if (!question) return { ok: false, error: msg("Savol topilmadi") };
   const editable = await requireEditableTest(question.testId);
   if ("denied" in editable) return editable.denied;
 
@@ -310,7 +345,7 @@ export async function deleteQuestion(
       });
   });
   revalidateTest(question.testId);
-  return { ok: true, message: "Savol o'chirildi" };
+  return { ok: true, message: msg("Savol o'chirildi") };
 }
 
 export async function moveQuestion(
@@ -325,7 +360,7 @@ export async function moveQuestion(
     where: { id },
     select: { testId: true, order: true },
   });
-  if (!question) return { ok: false, error: "Savol topilmadi" };
+  if (!question) return { ok: false, error: msg("Savol topilmadi") };
   const editable = await requireEditableTest(question.testId);
   if ("denied" in editable) return editable.denied;
 
@@ -380,7 +415,7 @@ export async function importQuestions(
   if (questions.length !== result.questions.length) {
     return {
       ok: false,
-      error: "Savollarda xato bor. Faylni tuzatib, qayta yuklang",
+      error: msg("Savollarda xato bor. Faylni tuzatib, qayta yuklang"),
     };
   }
 
@@ -431,7 +466,7 @@ export async function copyQuestions(
     return { ok: false, error: issueMessages(parsed.error).join(". ") };
   const { sourceTestId, questionIds } = parsed.data;
   if (sourceTestId === id)
-    return { ok: false, error: "Savollar shu testning o'zidan olinmaydi" };
+    return { ok: false, error: msg("Savollar shu testning o'zidan olinmaydi") };
   if (!(await getTestAccess(editable.user, sourceTestId))) return FORBIDDEN;
 
   const unique = [...new Set(questionIds)];
@@ -449,7 +484,7 @@ export async function copyQuestions(
     },
   });
   if (questions.length !== unique.length)
-    return { ok: false, error: "Savollardan biri topilmadi" };
+    return { ok: false, error: msg("Savollardan biri topilmadi") };
 
   const start = await nextOrder(id);
   await db.$transaction(
@@ -527,7 +562,7 @@ export async function shareTestsAction(
   if (!parsed.success) return validationFailed(parsed.error);
   const { testIds, ...targets } = parsed.data;
   if (targets.regionIds.length + targets.teacherIds.length === 0)
-    return { ok: false, error: "Region yoki o'qituvchini tanlang" };
+    return { ok: false, error: msg("Region yoki o'qituvchini tanlang") };
   const result = await addTestShares(user.id, testIds, targets);
   if (!result.ok) return FORBIDDEN;
   revalidatePath("/teacher/tests", "layout");

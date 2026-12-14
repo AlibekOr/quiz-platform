@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { isValidLocalDateTime } from "@/lib/time";
+import { msg } from "@/lib/i18n/locale";
 
 export const MAX_OPTIONS = 10;
 
@@ -21,10 +22,10 @@ export const questionFields = {
     .min(1, "Savol matnini kiriting")
     .max(2000, "Savol 2000 belgidan oshmasin"),
   type: z.enum(["SINGLE", "MULTIPLE"], {
-    error: "Turi SINGLE yoki MULTIPLE bo'lsin",
+    error: msg("Turi SINGLE yoki MULTIPLE bo'lsin"),
   }),
   points: z
-    .number({ error: "Ball son bo'lsin" })
+    .number({ error: msg("Ball son bo'lsin") })
     .int("Ball butun son bo'lsin")
     .min(1, "Ball kamida 1")
     .max(100, "Ball 100 dan oshmasin"),
@@ -45,7 +46,7 @@ export function checkQuestionOptions(
     ctx.addIssue({
       code: "custom",
       path: ["options"],
-      message: "Kamida 2 ta variant kerak",
+      message: msg("Kamida 2 ta variant kerak"),
     });
   }
   const correct = q.options.filter((o) => o.isCorrect).length;
@@ -53,13 +54,13 @@ export function checkQuestionOptions(
     ctx.addIssue({
       code: "custom",
       path: ["options"],
-      message: "Kamida 1 ta to'g'ri javob belgilang",
+      message: msg("Kamida 1 ta to'g'ri javob belgilang"),
     });
   } else if (q.type === "SINGLE" && correct !== 1) {
     ctx.addIssue({
       code: "custom",
       path: ["options"],
-      message: "SINGLE savolda aynan 1 ta to'g'ri javob bo'ladi",
+      message: msg("SINGLE savolda aynan 1 ta to'g'ri javob bo'ladi"),
     });
   }
   const texts = q.options.map((o) => o.text.trim().toLowerCase());
@@ -67,7 +68,7 @@ export function checkQuestionOptions(
     ctx.addIssue({
       code: "custom",
       path: ["options"],
-      message: "Variantlar takrorlanmasin",
+      message: msg("Variantlar takrorlanmasin"),
     });
   }
 }
@@ -91,7 +92,7 @@ const testSettingsBaseSchema = z.object({
     .nullable()
     .transform((v) => v || null),
   durationMin: z
-    .number({ error: "Vaqt son bo'lsin" })
+    .number({ error: msg("Vaqt son bo'lsin") })
     .int("Vaqt butun son bo'lsin")
     .min(1, "Vaqt kamida 1 daqiqa")
     .max(300, "Vaqt 300 daqiqadan oshmasin"),
@@ -115,7 +116,7 @@ export const testSettingsSchema = testSettingsBaseSchema.refine(
   (t) => !t.startsAt || !t.endsAt || t.startsAt < t.endsAt,
   {
     path: ["endsAt"],
-    message: "Yopilish vaqti ochilish vaqtidan keyin bo'lsin",
+    message: msg("Yopilish vaqti ochilish vaqtidan keyin bo'lsin"),
   },
 );
 
@@ -140,7 +141,7 @@ export const questionFormSchema = z
   .object({
     text: z.string(),
     type: z.enum(["SINGLE", "MULTIPLE"]),
-    points: z.number({ error: "Ball son bo'lsin" }),
+    points: z.number({ error: msg("Ball son bo'lsin") }),
     options: z.array(
       z.object({
         id: z.string().optional(),

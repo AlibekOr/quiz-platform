@@ -3,6 +3,7 @@ import { percent } from "@/lib/format";
 import { markFromPercent, type Mark } from "@/lib/grading";
 import { integrityFlags, type IntegrityFlag } from "@/lib/tests/integrity";
 import { formatDateTime, formatDuration } from "@/lib/time";
+import { msg } from "@/lib/i18n/locale";
 
 export type ResultStudent = {
   id: string;
@@ -317,7 +318,7 @@ export function csvCell(value: string | number): string {
 export const MARK_LABEL: Record<Mark, string> = {
   5: "5",
   4: "4",
-  fail: "O'tmadi",
+  fail: msg("O'tmadi"),
 };
 
 const STATUS_LABEL = {

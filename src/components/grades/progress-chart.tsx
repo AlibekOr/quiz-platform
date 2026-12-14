@@ -1,6 +1,7 @@
 import { formatPoints } from "@/lib/grades";
 import type { ProgressPoint } from "@/lib/grades-progress";
 import { formatDayMonth } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
 // Semestr bali haftama-hafta: inline SVG (kutubxonasiz), ranglar mavzu tokenlaridan —
 // qorong'i rejimda ham to'g'ri. viewBox bilan telefon kengligiga moslashadi
@@ -12,7 +13,7 @@ const PAD = { top: 12, right: 12, bottom: 22, left: 26 };
 const LABEL_GAP = 34;
 const DAY_MS = 86_400_000;
 
-export function ProgressChart({
+export async function ProgressChart({
   points,
   maxTotal,
   passScore,
@@ -22,6 +23,7 @@ export function ProgressChart({
   passScore: number;
 }) {
   if (points.length < 2) return null;
+  const t = await getT();
 
   const innerW = W - PAD.left - PAD.right;
   const innerH = H - PAD.top - PAD.bottom;
@@ -45,16 +47,26 @@ export function ProgressChart({
       prevX = x(i);
     }
   }
-  const label = `Semestr bali haftalar bo'yicha: ${points
-    .map((p) => `${formatDayMonth(p.date)} — ${formatPoints(p.total)}`)
-    .join(", ")} (${maxTotal} dan, o'tish ${passScore})`;
+  const label = t(
+    "Semestr bali haftalar bo'yicha: {points} ({max} dan, o'tish {pass})",
+    {
+      points: points
+        .map((p) => `${formatDayMonth(p.date)} — ${formatPoints(p.total)}`)
+        .join(", "),
+      max: maxTotal,
+      pass: passScore,
+    },
+  );
 
   return (
     <section className="flex flex-col gap-2 rounded-lg border p-4">
       <div className="flex items-baseline justify-between gap-2">
-        <h2 className="font-semibold">Ball dinamikasi</h2>
+        <h2 className="font-semibold">{t("Ball dinamikasi")}</h2>
         <span className="text-muted-foreground text-sm">
-          hozir {formatPoints(last.total)} / {maxTotal}
+          {t("hozir {n} / {max}", {
+            n: formatPoints(last.total),
+            max: maxTotal,
+          })}
         </span>
       </div>
       <svg

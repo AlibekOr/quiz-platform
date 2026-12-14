@@ -6,6 +6,8 @@ import { getScope, groupScopeWhere } from "@/lib/auth/scope";
 import { db } from "@/lib/db";
 import { resolveLeaderboard } from "@/lib/leaderboard-access";
 import { LeaderboardView } from "./leaderboard-view";
+import { pickLocalized } from "@/lib/i18n/locale";
+import { getLocale, getT } from "@/lib/i18n/server";
 
 function one(value: string | string[] | undefined): string | null {
   return (Array.isArray(value) ? value[0] : value) ?? null;
@@ -29,6 +31,8 @@ export async function TestLeaderboardPage({
   basePath: string;
   back: { href: string; label: string };
 }) {
+  const t = await getT();
+  const locale = await getLocale();
   const data = await resolveLeaderboard(user, {
     testId,
     board: "tests",
@@ -57,12 +61,14 @@ export async function TestLeaderboardPage({
           className="text-muted-foreground hover:text-foreground flex items-center gap-1 text-sm"
         >
           <ArrowLeftIcon className="size-4" />
-          {back.label}
+          {t(back.label)}
         </Link>
         <div>
-          <p className="text-muted-foreground text-sm">Test reytingi</p>
+          <p className="text-muted-foreground text-sm">{t("Test reytingi")}</p>
           <h1 className="text-2xl font-semibold break-words">
-            {data.kind === "test" ? data.test.title : "Barcha testlar"}
+            {data.kind === "test"
+              ? pickLocalized(locale, data.test.title, data.test.titleRu)
+              : t("Barcha testlar")}
           </h1>
         </div>
       </div>

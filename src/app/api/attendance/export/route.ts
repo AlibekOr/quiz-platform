@@ -6,6 +6,7 @@ import { canAccessGroup, getScope } from "@/lib/auth/scope";
 import { db } from "@/lib/db";
 import { formatDate, formatSchedule } from "@/lib/time";
 import { attendanceExportQuerySchema } from "@/lib/validators/attendance";
+import { msg } from "@/lib/i18n/locale";
 
 const XLSX =
   "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
@@ -15,13 +16,16 @@ const MAX_DAYS = 366;
 export async function GET(request: NextRequest) {
   const user = await getCurrentUser();
   if (!user)
-    return Response.json({ error: "Avtorizatsiya kerak" }, { status: 401 });
+    return Response.json(
+      { error: msg("Avtorizatsiya kerak") },
+      { status: 401 },
+    );
   if (
     user.role !== "ADMIN" &&
     user.role !== "TEACHER" &&
     user.role !== "MANAGER"
   )
-    return Response.json({ error: "Ruxsat yo'q" }, { status: 403 });
+    return Response.json({ error: msg("Ruxsat yo'q") }, { status: 403 });
 
   const params = request.nextUrl.searchParams;
   const query = attendanceExportQuerySchema.safeParse({
@@ -31,15 +35,18 @@ export async function GET(request: NextRequest) {
   });
   if (!query.success) {
     return Response.json(
-      { error: "groupId, from va to (YYYY-MM-DD) kerak" },
+      { error: msg("groupId, from va to (YYYY-MM-DD) kerak") },
       { status: 400 },
     );
   }
   const { groupId, from, to } = query.data;
   if (!canAccessGroup(await getScope(user), groupId))
-    return Response.json({ error: "Ruxsat yo'q" }, { status: 403 });
+    return Response.json({ error: msg("Ruxsat yo'q") }, { status: 403 });
   if ((Date.parse(to) - Date.parse(from)) / 86_400_000 > MAX_DAYS) {
-    return Response.json({ error: "Davr 1 yildan oshmasin" }, { status: 400 });
+    return Response.json(
+      { error: msg("Davr 1 yildan oshmasin") },
+      { status: 400 },
+    );
   }
 
   const group = await db.group.findUnique({
@@ -50,7 +57,7 @@ export async function GET(request: NextRequest) {
     },
   });
   if (!group)
-    return Response.json({ error: "Guruh topilmadi" }, { status: 404 });
+    return Response.json({ error: msg("Guruh topilmadi") }, { status: 404 });
 
   const report = await getAttendanceReport(groupId, from, to);
   const buffer = await buildAttendanceWorkbook(report, {

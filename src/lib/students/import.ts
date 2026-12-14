@@ -10,6 +10,7 @@ import {
   passwordSchema,
   usernameSchema,
 } from "@/lib/validators/student";
+import { msg } from "@/lib/i18n/locale";
 
 // Sof funksiyalar: server faylni o'qigach shu yerda tekshiriladi (testlar bilan)
 
@@ -58,7 +59,7 @@ function cellToString(cell: unknown): string {
 export function sheetToRows(
   sheet: readonly (readonly unknown[])[],
 ): { rows: (ImportRow & { line: number })[] } | { error: string } {
-  if (sheet.length === 0) return { error: "Fayl bo'sh" };
+  if (sheet.length === 0) return { error: msg("Fayl bo'sh") };
 
   const header = sheet[0].map((c) => cellToString(c).toLowerCase());
   const index = {} as Record<Column, number>;
@@ -84,7 +85,7 @@ export function sheetToRows(
     rows.push({ ...row, line: i + 2 });
   });
 
-  if (rows.length === 0) return { error: "Faylda o'quvchilar yo'q" };
+  if (rows.length === 0) return { error: msg("Faylda o'quvchilar yo'q") };
   if (rows.length > MAX_IMPORT_ROWS) {
     return {
       error: `Bir martada ko'pi bilan ${MAX_IMPORT_ROWS} ta o'quvchi import qilinadi`,

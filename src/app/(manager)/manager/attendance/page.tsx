@@ -3,8 +3,12 @@ import { AttendanceReportPage } from "@/components/attendance/attendance-report-
 import { getAttendanceReportPage } from "@/lib/attendance-data";
 import { requireManager } from "@/lib/auth/guards";
 import { getScope } from "@/lib/auth/scope";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Davomat" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Davomat") };
+}
 
 function param(value: string | string[] | undefined): string {
   return (Array.isArray(value) ? value[0] : value)?.trim() ?? "";

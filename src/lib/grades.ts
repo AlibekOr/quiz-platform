@@ -1,5 +1,6 @@
 import { departureLabel, type Departure } from "@/lib/memberships";
 import { addDays, type DateStr } from "@/lib/time";
+import { msg } from "@/lib/i18n/locale";
 
 // Semestr bali (PLAN.md, 17-bosqich; ROLES.md §5). Sof funksiyalar — testlar bilan.
 // Qoidalar semestrning o'z nusxasidan (shablondan olingan snapshot) keladi:
@@ -56,7 +57,7 @@ export type TemplateDraft = Omit<SemesterRules, "categories"> & {
 
 /** Yangi o'qituvchi uchun standart shablon (ROLES.md §5: eski 60/36/10, 30/20/10/40 tizimi) */
 export const DEFAULT_TEMPLATE: TemplateDraft = {
-  name: "Asosiy",
+  name: msg("Asosiy"),
   maxTotal: 60,
   passPercent: 60,
   failBelow: 10,
@@ -64,7 +65,7 @@ export const DEFAULT_TEMPLATE: TemplateDraft = {
   extraBeyondMax: false,
   categories: [
     {
-      name: "Uyga vazifa",
+      name: msg("Uyga vazifa"),
       kind: "HOMEWORK",
       cap: 30,
       itemMin: 0,
@@ -72,7 +73,7 @@ export const DEFAULT_TEMPLATE: TemplateDraft = {
       step: 0.5,
     },
     {
-      name: "Amaliy",
+      name: msg("Amaliy"),
       kind: "PRACTICAL",
       cap: 20,
       itemMin: 0,
@@ -80,7 +81,7 @@ export const DEFAULT_TEMPLATE: TemplateDraft = {
       step: 0.5,
     },
     {
-      name: "Og'zaki",
+      name: msg("Og'zaki"),
       kind: "ORAL",
       cap: 10,
       itemMin: 0,
@@ -88,7 +89,7 @@ export const DEFAULT_TEMPLATE: TemplateDraft = {
       step: 0.5,
     },
     {
-      name: "Qo'shimcha",
+      name: msg("Qo'shimcha"),
       kind: "EXTRA",
       cap: 40,
       itemMin: 0,
@@ -96,7 +97,7 @@ export const DEFAULT_TEMPLATE: TemplateDraft = {
       step: 0.5,
     },
     {
-      name: "Bonus",
+      name: msg("Bonus"),
       kind: "BONUS",
       cap: null,
       itemMin: 0,
@@ -376,10 +377,10 @@ export function studentLabel(s: {
 }
 
 export const STATUS_LABEL: Record<SemesterStatus, string> = {
-  IN_PROGRESS: "Jarayonda",
-  PASSED: "O'tdi",
-  EXTRA_CHANCE: "Qo'shimcha imkoniyat",
-  FAILED: "Yiqildi",
+  IN_PROGRESS: msg("Jarayonda"),
+  PASSED: msg("O'tdi"),
+  EXTRA_CHANCE: msg("Qo'shimcha imkoniyat"),
+  FAILED: msg("Yiqildi"),
 };
 
 /**
@@ -447,14 +448,14 @@ export function autoPenalties(input: {
     ...input.zeroHomework.map((h) => ({
       id: `auto:hw:${h.assignmentId}`,
       points: h.missPenalty,
-      name: "Uyga vazifa bajarilmagan",
+      name: msg("Uyga vazifa bajarilmagan"),
       note: h.title,
       date: h.dueDate,
     })),
     ...input.absences.map((a) => ({
       id: `auto:abs:${a.lessonId}`,
       points: ABSENCE_PENALTY_POINTS,
-      name: "Darsga sababsiz kelmadi",
+      name: msg("Darsga sababsiz kelmadi"),
       note: null,
       date: a.date,
     })),

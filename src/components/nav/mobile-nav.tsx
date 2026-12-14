@@ -10,6 +10,7 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
+import { useT } from "@/lib/i18n/client";
 import { NavMenu, type NavVariant } from "./nav-menu";
 
 export function MobileNav({
@@ -21,13 +22,18 @@ export function MobileNav({
   title: string;
   badges?: Record<string, number>;
 }) {
+  const t = useT();
   const [open, setOpen] = useState(false);
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger
         render={
-          <Button variant="ghost" size="icon" aria-label="Menyuni ochish" />
+          <Button
+            variant="ghost"
+            size="icon"
+            aria-label={t("Menyuni ochish")}
+          />
         }
       >
         <MenuIcon />

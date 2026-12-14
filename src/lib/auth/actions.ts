@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import type { ActionResult } from "@/lib/action-result";
 import { loginSchema, type LoginInput } from "@/lib/validators/auth";
 import { db } from "@/lib/db";
+import { msg } from "@/lib/i18n/locale";
 import { homePathFor } from "./jwt";
 import { verifyAgainstDummy, verifyPassword } from "./password";
 import {
@@ -13,7 +14,7 @@ import {
 } from "./rate-limit";
 import { createSession, deleteSession } from "./session";
 
-const INVALID_CREDENTIALS = "Login yoki parol noto'g'ri";
+const INVALID_CREDENTIALS = msg("Login yoki parol noto'g'ri");
 
 export async function login(input: LoginInput): Promise<ActionResult> {
   const parsed = loginSchema.safeParse(input);
@@ -25,8 +26,9 @@ export async function login(input: LoginInput): Promise<ActionResult> {
   if (await isLoginLocked(username)) {
     return {
       ok: false,
-      error:
+      error: msg(
         "Juda ko'p noto'g'ri urinish. 15 daqiqadan keyin qayta urinib ko'ring",
+      ),
     };
   }
 

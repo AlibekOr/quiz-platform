@@ -10,8 +10,12 @@ import { getStudentSemesters } from "@/lib/grades-data";
 import { groupLabel } from "@/lib/group-label";
 import { formatPhone } from "@/lib/students/format";
 import { formatDate, fromDbDate, todayInTashkent } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "O'quvchi" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("O'quvchi") };
+}
 
 // ADMIN: o'quvchi kartochkasi — guruh tarixi, davomat, semestr baholari, aloqa (faqat ko'rish)
 export default async function AdminStudentPage({

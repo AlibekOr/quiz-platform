@@ -1,5 +1,6 @@
 import "server-only";
 import ExcelJS from "exceljs";
+import { msg } from "@/lib/i18n/locale";
 
 export const MAX_UPLOAD_BYTES = 2 * 1024 * 1024;
 
@@ -13,9 +14,9 @@ export function getUploadedFile(
 ): { file: File; kind: "xlsx" | "json" } | { error: string } {
   const file = formData.get("file");
   if (!(file instanceof File) || file.size === 0)
-    return { error: "Fayl tanlanmagan" };
+    return { error: msg("Fayl tanlanmagan") };
   if (file.size > MAX_UPLOAD_BYTES)
-    return { error: "Fayl hajmi 2MB dan oshmasin" };
+    return { error: msg("Fayl hajmi 2MB dan oshmasin") };
 
   const name = file.name.toLowerCase();
   const kind =
@@ -52,11 +53,11 @@ export async function readFirstSheet(
     await workbook.xlsx.load(await file.arrayBuffer());
   } catch {
     return {
-      error: "Faylni o'qib bo'lmadi. .xlsx formatidagi Excel fayl tanlang",
+      error: msg("Faylni o'qib bo'lmadi. .xlsx formatidagi Excel fayl tanlang"),
     };
   }
   const sheet = workbook.worksheets[0];
-  if (!sheet) return { error: "Faylda varaq yo'q" };
+  if (!sheet) return { error: msg("Faylda varaq yo'q") };
 
   const rows: unknown[][] = [];
   const width = sheet.columnCount;

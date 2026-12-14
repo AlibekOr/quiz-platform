@@ -16,6 +16,7 @@ import {
   type ApplyPenaltyInput,
   type PenaltyTypeInput,
 } from "@/lib/validators/penalties";
+import { msg } from "@/lib/i18n/locale";
 
 // Jarima shablonlari va jarimalar: faqat o'qituvchi (TASKS.md, "Huquqlar").
 // Shablonlar o'qituvchining o'ziniki (ownerId); jarima — faqat o'z guruhlari semestrlarida
@@ -39,7 +40,7 @@ function revalidate() {
 
 const nameTaken: ActionResult = {
   ok: false,
-  error: "Maydonlarni tekshiring",
+  error: msg("Maydonlarni tekshiring"),
   fieldErrors: { name: ["Bunday nomli shablon bor"] },
 };
 
@@ -58,7 +59,7 @@ export async function createPenaltyType(
     throw e;
   }
   revalidateTypes();
-  return { ok: true, message: "Shablon qo'shildi" };
+  return { ok: true, message: msg("Shablon qo'shildi") };
 }
 
 /** Shablon o'zgarsa, oldin qo'yilgan jarimalar (ball nusxasi) o'zgarmaydi */
@@ -77,12 +78,12 @@ export async function updatePenaltyType(
       data: parsed.data,
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Shablon topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Shablon topilmadi") };
     if (isUniqueViolation(e)) return nameTaken;
     throw e;
   }
   revalidateTypes();
-  return { ok: true, message: "Shablon saqlandi" };
+  return { ok: true, message: msg("Shablon saqlandi") };
 }
 
 /** Faqat hali ishlatilmagan shablon o'chadi; aks holda nofaol qilish kerak (nomi saqlanadi) */
@@ -90,7 +91,7 @@ export async function deletePenaltyType(typeId: string): Promise<ActionResult> {
   const { user } = await requireTeacherScope();
   const id = idSchema.parse(typeId);
   if ((await db.penaltyType.count({ where: { id, ownerId: user.id } })) === 0)
-    return { ok: false, error: "Shablon topilmadi" };
+    return { ok: false, error: msg("Shablon topilmadi") };
   const used = await db.penalty.count({ where: { typeId: id } });
   if (used > 0)
     return {
@@ -100,11 +101,11 @@ export async function deletePenaltyType(typeId: string): Promise<ActionResult> {
   try {
     await db.penaltyType.delete({ where: { id, ownerId: user.id } });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Shablon topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Shablon topilmadi") };
     throw e;
   }
   revalidateTypes();
-  return { ok: true, message: "Shablon o'chirildi" };
+  return { ok: true, message: msg("Shablon o'chirildi") };
 }
 
 export async function applyPenaltyAction(
@@ -138,7 +139,7 @@ export async function deletePenalty(penaltyId: string): Promise<ActionResult> {
     where: { id },
     select: { semesterId: true },
   });
-  if (!penalty) return { ok: false, error: "Jarima topilmadi" };
+  if (!penalty) return { ok: false, error: msg("Jarima topilmadi") };
   if (!(await semesterGroupInScope(scope, penalty.semesterId)))
     return FORBIDDEN;
   try {
@@ -152,7 +153,7 @@ export async function deletePenalty(penaltyId: string): Promise<ActionResult> {
       message: `Jarima bekor qilindi (−${formatPoints(p.points)})`,
     };
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Jarima topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Jarima topilmadi") };
     throw e;
   }
 }

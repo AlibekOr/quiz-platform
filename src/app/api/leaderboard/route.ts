@@ -1,13 +1,17 @@
 import type { NextRequest } from "next/server";
 import { getCurrentUser } from "@/lib/auth/guards";
 import { resolveLeaderboard } from "@/lib/leaderboard-access";
+import { msg } from "@/lib/i18n/locale";
 
 // GET /api/leaderboard?testId=&scope=group|all&groupId= (testId bo'lmasa — joriy semestr reytingi)
 // groupId faqat o'qituvchi uchun; o'quvchida guruh sessiyadagi userdan (bazadan) olinadi
 export async function GET(request: NextRequest) {
   const user = await getCurrentUser();
   if (!user)
-    return Response.json({ error: "Avtorizatsiya kerak" }, { status: 401 });
+    return Response.json(
+      { error: msg("Avtorizatsiya kerak") },
+      { status: 401 },
+    );
 
   const params = request.nextUrl.searchParams;
   const result = await resolveLeaderboard(user, {

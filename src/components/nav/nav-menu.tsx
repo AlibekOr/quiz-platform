@@ -35,6 +35,8 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { logout } from "@/lib/auth/actions";
+import { useT } from "@/lib/i18n/client";
+import { msg } from "@/lib/i18n/locale";
 import {
   activeGroupId,
   activeHref,
@@ -47,6 +49,7 @@ import {
   type NavLinkItem,
 } from "@/lib/nav";
 import { cn } from "@/lib/utils";
+import { LanguageSwitcher } from "./language-switcher";
 
 /**
  * prefetch — Link oldindan yuklansinmi. Har bir prefetch — Vercel'da alohida funksiya
@@ -58,7 +61,11 @@ type MenuItem = MenuLink | MenuGroup;
 
 export type NavVariant = "admin" | "teacher" | "manager" | "student";
 
-const PROFILE: MenuLink = { href: "/profile", label: "Profil", icon: UserIcon };
+const PROFILE: MenuLink = {
+  href: "/profile",
+  label: msg("Profil"),
+  icon: UserIcon,
+};
 
 // Ikonkalar server'dan prop sifatida o'tkazilmaydi — ro'yxatlar shu yerda
 const MENUS: Record<NavVariant, { main: MenuItem[]; footer: MenuLink[] }> = {
@@ -66,34 +73,42 @@ const MENUS: Record<NavVariant, { main: MenuItem[]; footer: MenuLink[] }> = {
     main: [
       {
         href: "/admin",
-        label: "Statistika",
+        label: msg("Statistika"),
         icon: LayoutDashboardIcon,
         exact: true,
         prefetch: true,
       },
-      { href: "/admin/regions", label: "Regionlar", icon: MapPinIcon },
+      { href: "/admin/regions", label: msg("Regionlar"), icon: MapPinIcon },
       {
         href: "/admin/teachers",
-        label: "O'qituvchilar",
+        label: msg("O'qituvchilar"),
         icon: GraduationCapIcon,
       },
-      { href: "/admin/managers", label: "Menejerlar", icon: BriefcaseIcon },
-      { href: "/admin/groups", label: "Guruhlar", icon: UsersRoundIcon },
-      { href: "/admin/students", label: "O'quvchilar", icon: UsersIcon },
+      {
+        href: "/admin/managers",
+        label: msg("Menejerlar"),
+        icon: BriefcaseIcon,
+      },
+      { href: "/admin/groups", label: msg("Guruhlar"), icon: UsersRoundIcon },
+      { href: "/admin/students", label: msg("O'quvchilar"), icon: UsersIcon },
       {
         id: "tests",
-        label: "Testlar",
+        label: msg("Testlar"),
         icon: ClipboardListIcon,
         children: [
           {
             href: "/admin/tests",
-            label: "Barcha testlar",
+            label: msg("Barcha testlar"),
             icon: ClipboardListIcon,
           },
-          { href: "/admin/bank", label: "Savollar banki", icon: LibraryIcon },
+          {
+            href: "/admin/bank",
+            label: msg("Savollar banki"),
+            icon: LibraryIcon,
+          },
         ],
       },
-      { href: "/leaderboard", label: "Reyting", icon: TrophyIcon },
+      { href: "/leaderboard", label: msg("Reyting"), icon: TrophyIcon },
     ],
     footer: [PROFILE],
   },
@@ -101,110 +116,118 @@ const MENUS: Record<NavVariant, { main: MenuItem[]; footer: MenuLink[] }> = {
     main: [
       {
         href: "/teacher",
-        label: "Bosh sahifa",
+        label: msg("Bosh sahifa"),
         icon: LayoutDashboardIcon,
         exact: true,
         prefetch: true,
       },
-      { href: "/teacher/groups", label: "Guruhlar", icon: UsersRoundIcon },
-      { href: "/teacher/students", label: "O'quvchilar", icon: UsersIcon },
+      { href: "/teacher/groups", label: msg("Guruhlar"), icon: UsersRoundIcon },
+      { href: "/teacher/students", label: msg("O'quvchilar"), icon: UsersIcon },
       {
         href: "/teacher/risk",
-        label: "Xavf ostidagilar",
+        label: msg("Xavf ostidagilar"),
         icon: TriangleAlertIcon,
         exact: true,
       },
       {
         id: "attendance",
-        label: "Davomat",
+        label: msg("Davomat"),
         icon: CalendarCheckIcon,
         children: [
           {
             href: "/teacher/attendance",
-            label: "Davomat yuritish",
+            label: msg("Davomat yuritish"),
             icon: ClipboardCheckIcon,
             prefetch: true,
           },
           {
             href: "/teacher/attendance/report",
-            label: "Davomat hisoboti",
+            label: msg("Davomat hisoboti"),
             icon: TableIcon,
           },
         ],
       },
       {
         id: "tests",
-        label: "Testlar",
+        label: msg("Testlar"),
         icon: ClipboardListIcon,
         children: [
           {
             href: "/teacher/tests",
-            label: "Barcha testlar",
+            label: msg("Barcha testlar"),
             icon: ClipboardListIcon,
           },
           {
             href: "/teacher/tests/leaderboard",
-            label: "Test reytingi",
+            label: msg("Test reytingi"),
             icon: MedalIcon,
           },
           {
             href: "/teacher/tests/shared",
-            label: "Menga ulashilgan",
+            label: msg("Menga ulashilgan"),
             icon: Share2Icon,
           },
-          { href: "/teacher/bank", label: "Savollar banki", icon: LibraryIcon },
+          {
+            href: "/teacher/bank",
+            label: msg("Savollar banki"),
+            icon: LibraryIcon,
+          },
         ],
       },
       {
         id: "grading",
-        label: "Umumiy baholash",
+        label: msg("Umumiy baholash"),
         icon: GraduationCapIcon,
         children: [
           {
             href: "/teacher/homework",
-            label: "Uyga vazifalar",
+            label: msg("Uyga vazifalar"),
             icon: BookOpenCheckIcon,
           },
           {
             href: "/teacher/grades",
-            label: "Baholar",
+            label: msg("Baholar"),
             icon: GraduationCapIcon,
           },
-          { href: "/leaderboard", label: "Reyting", icon: TrophyIcon },
+          { href: "/leaderboard", label: msg("Reyting"), icon: TrophyIcon },
         ],
       },
       {
         id: "settings",
-        label: "Sozlamalar",
+        label: msg("Sozlamalar"),
         icon: SettingsIcon,
         children: [
           {
             href: "/teacher/managers",
-            label: "Menejerlar",
+            label: msg("Menejerlar"),
             icon: BriefcaseIcon,
           },
-          { href: "/teacher/requests", label: "So'rovlar", icon: InboxIcon },
+          {
+            href: "/teacher/requests",
+            label: msg("So'rovlar"),
+            icon: InboxIcon,
+          },
           {
             href: "/teacher/templates",
-            label: "Baholash shablonlari",
+            label: msg("Baholash shablonlari"),
             icon: SlidersHorizontalIcon,
           },
           {
             href: "/teacher/risk/settings",
-            label: "Xavf sozlamalari",
+            label: msg("Xavf sozlamalari"),
             icon: SirenIcon,
           },
           {
             href: "/teacher/penalties",
-            label: "Jarima shablonlari",
+            label: msg("Jarima shablonlari"),
             icon: GavelIcon,
           },
           {
             href: "/teacher/semesters",
-            label: "Semestrlar",
+            label: msg("Semestrlar"),
             icon: CalendarRangeIcon,
           },
-          { href: "/teacher/archive", label: "Arxiv", icon: ArchiveIcon },
+          { href: "/teacher/archive", label: msg("Arxiv"), icon: ArchiveIcon },
         ],
       },
     ],
@@ -214,41 +237,41 @@ const MENUS: Record<NavVariant, { main: MenuItem[]; footer: MenuLink[] }> = {
     main: [
       {
         href: "/manager",
-        label: "Bosh sahifa",
+        label: msg("Bosh sahifa"),
         icon: LayoutDashboardIcon,
         exact: true,
         prefetch: true,
       },
       {
         href: "/manager/students",
-        label: "O'quvchilar",
+        label: msg("O'quvchilar"),
         icon: UsersIcon,
         prefetch: true,
       },
       {
         href: "/manager/attendance",
-        label: "Davomat",
+        label: msg("Davomat"),
         icon: CalendarCheckIcon,
       },
       {
         id: "tests",
-        label: "Testlar",
+        label: msg("Testlar"),
         icon: ClipboardListIcon,
         children: [
           {
             href: "/manager/tests",
-            label: "Barcha testlar",
+            label: msg("Barcha testlar"),
             icon: ClipboardListIcon,
           },
           {
             href: "/manager/tests/leaderboard",
-            label: "Test reytingi",
+            label: msg("Test reytingi"),
             icon: MedalIcon,
           },
         ],
       },
-      { href: "/leaderboard", label: "Reyting", icon: TrophyIcon },
-      { href: "/manager/requests", label: "So'rovlarim", icon: InboxIcon },
+      { href: "/leaderboard", label: msg("Reyting"), icon: TrophyIcon },
+      { href: "/manager/requests", label: msg("So'rovlarim"), icon: InboxIcon },
     ],
     footer: [PROFILE],
   },
@@ -256,32 +279,32 @@ const MENUS: Record<NavVariant, { main: MenuItem[]; footer: MenuLink[] }> = {
     main: [
       {
         href: "/dashboard",
-        label: "Bosh sahifa",
+        label: msg("Bosh sahifa"),
         icon: LayoutDashboardIcon,
         exact: true,
         prefetch: true,
       },
       {
         href: "/homework",
-        label: "Vazifalar",
+        label: msg("Vazifalar"),
         icon: BookOpenCheckIcon,
         prefetch: true,
       },
-      { href: "/grades", label: "Baholarim", icon: GraduationCapIcon },
-      { href: "/leaderboard", label: "Reyting", icon: TrophyIcon },
+      { href: "/grades", label: msg("Baholarim"), icon: GraduationCapIcon },
+      { href: "/leaderboard", label: msg("Reyting"), icon: TrophyIcon },
       {
         id: "tests",
-        label: "Testlar",
+        label: msg("Testlar"),
         icon: ClipboardListIcon,
         children: [
           {
             href: "/tests",
-            label: "Testlarim",
+            label: msg("Testlarim"),
             icon: ClipboardListIcon,
           },
           {
             href: "/tests/leaderboard",
-            label: "Test reytingi",
+            label: msg("Test reytingi"),
             icon: MedalIcon,
           },
         ],
@@ -336,9 +359,13 @@ const ITEM_CLASS =
   "text-muted-foreground hover:bg-accent hover:text-accent-foreground flex w-full items-center gap-2 rounded-md px-3 py-2 text-sm font-medium transition-colors";
 
 function CountBadge({ count }: { count: number }) {
+  const t = useT();
   if (count <= 0) return null;
   return (
-    <Badge variant="destructive" aria-label={`${count} ta kutilmoqda`}>
+    <Badge
+      variant="destructive"
+      aria-label={t("{count} ta kutilmoqda", { count })}
+    >
       {count}
     </Badge>
   );
@@ -355,6 +382,7 @@ function NavLinkRow({
   count: number;
   onNavigate?: () => void;
 }) {
+  const t = useT();
   const Icon = link.icon;
   return (
     <Link
@@ -366,7 +394,7 @@ function NavLinkRow({
       className={cn(ITEM_CLASS, active && "bg-accent text-accent-foreground")}
     >
       <Icon className="size-4" />
-      <span className="flex-1">{link.label}</span>
+      <span className="flex-1">{t(link.label)}</span>
       <CountBadge count={count} />
     </Link>
   );
@@ -387,6 +415,7 @@ function NavGroupRow({
   badges: Record<string, number>;
   onNavigate?: () => void;
 }) {
+  const t = useT();
   const listId = useId();
   const Icon = group.icon;
   const containsActive = group.children.some((c) => c.href === active);
@@ -400,7 +429,7 @@ function NavGroupRow({
         className={cn(ITEM_CLASS, containsActive && "text-foreground")}
       >
         <Icon className="size-4" />
-        <span className="flex-1 text-left">{group.label}</span>
+        <span className="flex-1 text-left">{t(group.label)}</span>
         {!open && <CountBadge count={groupBadge(group, badges)} />}
         <ChevronDownIcon
           className={cn("size-4 transition-transform", open && "rotate-180")}
@@ -436,6 +465,7 @@ export function NavMenu({
   badges?: Record<string, number>;
   onNavigate?: () => void;
 }) {
+  const t = useT();
   const pathname = usePathname();
   const { main, footer } = MENUS[variant];
   const active = activeHref(pathname, [...flattenNav(main), ...footer]);
@@ -492,10 +522,11 @@ export function NavMenu({
             onNavigate={onNavigate}
           />
         ))}
+        <LanguageSwitcher className="px-3 py-1" />
         <form action={logout}>
           <button type="submit" className={ITEM_CLASS}>
             <LogOutIcon className="size-4" />
-            <span className="flex-1 text-left">Chiqish</span>
+            <span className="flex-1 text-left">{t("Chiqish")}</span>
           </button>
         </form>
       </div>

@@ -26,6 +26,7 @@ import {
   resetPasswordSchema,
   type ResetPasswordInput,
 } from "@/lib/validators/student";
+import { msg } from "@/lib/i18n/locale";
 
 // ADMIN: regionlar, o'qituvchilar, xodimlarni bloklash va parol tiklash, guruh regioni
 // (ROLES.md §4). Har bir action o'zi requireAdmin() chaqiradi
@@ -38,7 +39,7 @@ function revalidate() {
 
 const usernameTaken: ActionResult = {
   ok: false,
-  error: "Maydonlarni tekshiring",
+  error: msg("Maydonlarni tekshiring"),
   fieldErrors: { username: ["Bunday login allaqachon mavjud"] },
 };
 
@@ -46,7 +47,7 @@ const usernameTaken: ActionResult = {
 
 const regionTaken: ActionResult = {
   ok: false,
-  error: "Maydonlarni tekshiring",
+  error: msg("Maydonlarni tekshiring"),
   fieldErrors: { name: ["Bunday nomli region bor"] },
 };
 
@@ -62,7 +63,7 @@ export async function createRegion(input: RegionInput): Promise<ActionResult> {
   }
   invalidateCache(CACHE_TAGS.regions);
   revalidate();
-  return { ok: true, message: "Region qo'shildi" };
+  return { ok: true, message: msg("Region qo'shildi") };
 }
 
 export async function renameRegion(
@@ -76,13 +77,13 @@ export async function renameRegion(
   try {
     await db.region.update({ where: { id }, data: { name: parsed.data.name } });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Region topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Region topilmadi") };
     if (isUniqueViolation(e)) return regionTaken;
     throw e;
   }
   invalidateCache(CACHE_TAGS.regions);
   revalidate();
-  return { ok: true, message: "Region nomi o'zgartirildi" };
+  return { ok: true, message: msg("Region nomi o'zgartirildi") };
 }
 
 // ---------- O'qituvchilar ----------
@@ -103,7 +104,7 @@ export async function createTeacher(
   const { fullName, username, password } = parsed.data;
   const regionIds = [...new Set(parsed.data.regionIds)];
   if (!(await regionsExist(regionIds)))
-    return { ok: false, error: "Regionlardan biri topilmadi" };
+    return { ok: false, error: msg("Regionlardan biri topilmadi") };
   const taken = await db.user.findFirst({
     where: { username: { equals: username, mode: "insensitive" } },
     select: { id: true },
@@ -130,7 +131,7 @@ export async function createTeacher(
   }
   await ensureDefaultTemplate(teacherId);
   revalidate();
-  return { ok: true, message: "O'qituvchi qo'shildi" };
+  return { ok: true, message: msg("O'qituvchi qo'shildi") };
 }
 
 /** Regionni olib tashlash — faqat o'qituvchining o'sha regionda guruhi qolmagan bo'lsa */
@@ -144,9 +145,9 @@ export async function setTeacherRegions(
   if (!parsed.success) return validationFailed(parsed.error);
   const regionIds = [...new Set(parsed.data.regionIds)];
   if ((await db.user.count({ where: { id, role: "TEACHER" } })) === 0)
-    return { ok: false, error: "O'qituvchi topilmadi" };
+    return { ok: false, error: msg("O'qituvchi topilmadi") };
   if (!(await regionsExist(regionIds)))
-    return { ok: false, error: "Regionlardan biri topilmadi" };
+    return { ok: false, error: msg("Regionlardan biri topilmadi") };
   const stranded = await db.group.findFirst({
     where: {
       teacherId: id,
@@ -169,7 +170,7 @@ export async function setTeacherRegions(
     }),
   ]);
   revalidate();
-  return { ok: true, message: "Regionlar saqlandi" };
+  return { ok: true, message: msg("Regionlar saqlandi") };
 }
 
 // ---------- Xodimlar: bloklash, parol ----------
@@ -190,7 +191,7 @@ export async function setStaffActive(
   try {
     await db.user.update({ where: staffWhere(id), data: { isActive: active } });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Xodim topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Xodim topilmadi") };
     throw e;
   }
   revalidate();
@@ -215,10 +216,10 @@ export async function resetStaffPassword(
       },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Xodim topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Xodim topilmadi") };
     throw e;
   }
-  return { ok: true, message: "Parol yangilandi" };
+  return { ok: true, message: msg("Parol yangilandi") };
 }
 
 // ---------- Guruh regioni (regionsiz guruhlar) ----------
@@ -236,17 +237,18 @@ export async function setGroupRegionAdmin(
     where: { id },
     select: { teacherId: true },
   });
-  if (!group) return { ok: false, error: "Guruh topilmadi" };
+  if (!group) return { ok: false, error: msg("Guruh topilmadi") };
   if (!(await isTeacherRegion(group.teacherId, parsed.data.regionId)))
     return {
       ok: false,
-      error:
+      error: msg(
         "Bu region guruh o'qituvchisiga biriktirilmagan. Avval o'qituvchiga regionni qo'shing",
+      ),
     };
   await db.group.update({
     where: { id },
     data: { regionId: parsed.data.regionId },
   });
   revalidate();
-  return { ok: true, message: "Region saqlandi" };
+  return { ok: true, message: msg("Region saqlandi") };
 }

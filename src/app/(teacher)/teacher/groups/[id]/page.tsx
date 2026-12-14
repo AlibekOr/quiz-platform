@@ -13,8 +13,12 @@ import { groupLabel } from "@/lib/group-label";
 import { db } from "@/lib/db";
 import { getTemplateOptions } from "@/lib/templates";
 import { formatSchedule } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Guruh" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Guruh") };
+}
 
 export default async function GroupPage({
   params,

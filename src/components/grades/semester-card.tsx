@@ -4,13 +4,14 @@ import { categoryText, formatPoints, signedPoints } from "@/lib/grades";
 import type { SemesterGrades, StudentSemester } from "@/lib/grades-data";
 import { formatDate } from "@/lib/time";
 import { StatusBadge } from "./status-badge";
+import { getT } from "@/lib/i18n/server";
 
 /**
  * Bitta o'quvchining bitta semestri. summary — bosh sahifa uchun: jami, holat va
  * kategoriyalar jadvali. To'liq ko'rinish ("Baholarim", kartochka) — har bir ball va
  * jarima nima uchun qo'yilgani: topshiriqlar, og'zaki baholar, jarimalar, tuzatishlar
  */
-export function SemesterCard({
+export async function SemesterCard({
   data,
   student,
   summary = false,
@@ -19,6 +20,7 @@ export function SemesterCard({
   student: StudentSemester;
   summary?: boolean;
 }) {
+  const t = await getT();
   const { semester, assignments } = data;
   const r = student.result;
   const graded = assignments.filter((a) => student.grades[a.id]);
@@ -35,7 +37,8 @@ export function SemesterCard({
           <h2 className="font-semibold">{semester.name}</h2>
           <p className="text-muted-foreground text-sm">
             {semester.group.name} · {formatDate(semester.startDate)} –{" "}
-            {formatDate(semester.endDate)} · o&apos;tish {r.passScore}
+            {formatDate(semester.endDate)} ·{" "}
+            {t("o'tish {n}", { n: r.passScore })}
           </p>
         </div>
         <div className="flex items-center gap-2">
@@ -54,13 +57,13 @@ export function SemesterCard({
           .filter((c) => c.kind !== "EXTRA" || c.earned > 0)
           .map((c) => (
             <div key={c.id} className="bg-muted/50 rounded-md px-3 py-2">
-              <dt className="text-muted-foreground text-xs">{c.name}</dt>
+              <dt className="text-muted-foreground text-xs">{t(c.name)}</dt>
               <dd className="font-medium tabular-nums">{categoryText(c)}</dd>
             </div>
           ))}
         {r.adjustments !== 0 && (
           <div className="bg-muted/50 rounded-md px-3 py-2">
-            <dt className="text-muted-foreground text-xs">Tuzatish</dt>
+            <dt className="text-muted-foreground text-xs">{t("Tuzatish")}</dt>
             <dd className="font-medium tabular-nums">
               {signedPoints(r.adjustments)}
             </dd>
@@ -68,7 +71,7 @@ export function SemesterCard({
         )}
         {r.penalties > 0 && (
           <div className="bg-destructive/10 rounded-md px-3 py-2">
-            <dt className="text-muted-foreground text-xs">Jarimalar</dt>
+            <dt className="text-muted-foreground text-xs">{t("Jarimalar")}</dt>
             <dd className="text-destructive font-medium tabular-nums">
               −{formatPoints(r.penalties)}
             </dd>
@@ -82,20 +85,20 @@ export function SemesterCard({
           href="/grades"
           className="text-muted-foreground hover:text-foreground flex items-center gap-1 self-start text-sm"
         >
-          Batafsil: nima uchun ball va jarima olingan
+          {t("Batafsil: nima uchun ball va jarima olingan")}
           <ChevronRightIcon className="size-4" />
         </Link>
       ) : (
         <>
           {graded.length > 0 && (
-            <Details title="Topshiriqlar">
+            <Details title={t("Topshiriqlar")}>
               {graded.map((a) => {
                 const g = student.grades[a.id];
                 return (
                   <Item
                     key={a.id}
                     title={a.title}
-                    meta={`${categoryName.get(a.categoryId) ?? ""} · muddat ${formatDate(a.dueDate)}${g.note ? ` · ${g.note}` : ""}`}
+                    meta={`${t(categoryName.get(a.categoryId) ?? "")} · ${t("muddat {date}", { date: formatDate(a.dueDate) })}${g.note ? ` · ${g.note}` : ""}`}
                     value={`${formatPoints(g.points)} / ${a.maxPoints}`}
                   />
                 );
@@ -104,12 +107,12 @@ export function SemesterCard({
           )}
 
           {pending.length > 0 && (
-            <Details title="Hali baholanmagan">
+            <Details title={t("Hali baholanmagan")}>
               {pending.map((a) => (
                 <Item
                   key={a.id}
                   title={a.title}
-                  meta={`${categoryName.get(a.categoryId) ?? ""} · muddat ${formatDate(a.dueDate)}`}
+                  meta={`${t(categoryName.get(a.categoryId) ?? "")} · ${t("muddat {date}", { date: formatDate(a.dueDate) })}`}
                   value="—"
                   muted
                 />
@@ -118,11 +121,11 @@ export function SemesterCard({
           )}
 
           {student.oral.length > 0 && (
-            <Details title="Og'zaki baholar">
+            <Details title={t("Og'zaki baholar")}>
               {student.oral.map((o) => (
                 <Item
                   key={o.date}
-                  title={`${formatDate(o.date)} darsi`}
+                  title={t("{date} darsi", { date: formatDate(o.date) })}
                   meta={o.note}
                   value={formatPoints(o.points)}
                 />
@@ -131,12 +134,12 @@ export function SemesterCard({
           )}
 
           {student.penalties.length > 0 && (
-            <Details title="Jarimalar">
+            <Details title={t("Jarimalar")}>
               {student.penalties.map((p) => (
                 <Item
                   key={p.id}
-                  title={p.name}
-                  meta={`${formatDate(p.date)}${p.note ? ` · ${p.note}` : ""}${p.auto ? " · avtomatik" : ""}`}
+                  title={t(p.name)}
+                  meta={`${formatDate(p.date)}${p.note ? ` · ${p.note}` : ""}${p.auto ? ` · ${t("avtomatik")}` : ""}`}
                   value={`−${formatPoints(p.points)}`}
                   danger
                 />
@@ -145,7 +148,7 @@ export function SemesterCard({
           )}
 
           {student.adjustments.length > 0 && (
-            <Details title="Tuzatishlar">
+            <Details title={t("Tuzatishlar")}>
               {student.adjustments.map((a) => (
                 <Item
                   key={a.id}

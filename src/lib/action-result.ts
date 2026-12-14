@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { msg } from "@/lib/i18n/locale";
 
 export type ActionResult =
   | { ok: true; message?: string }
@@ -12,7 +13,7 @@ export type ActionResult =
 export function validationFailed(error: z.ZodError): ActionResult {
   return {
     ok: false,
-    error: "Maydonlarni tekshiring",
+    error: msg("Maydonlarni tekshiring"),
     fieldErrors: z.flattenError(error).fieldErrors as Record<
       string,
       string[] | undefined

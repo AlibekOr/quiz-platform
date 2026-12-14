@@ -3,8 +3,12 @@ import Link from "next/link";
 import { ArrowLeftIcon } from "lucide-react";
 import { ImportStudents } from "@/components/teacher/students/import-students";
 import { requireManager } from "@/lib/auth/guards";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "O'quvchilarni import qilish" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("O'quvchilarni import qilish") };
+}
 
 // Fayldagi guruhlar menejer doirasida bo'lishi shart (server qayta tekshiradi)
 export default async function ManagerImportStudentsPage() {

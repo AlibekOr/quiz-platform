@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { isValidDateStr } from "@/lib/time";
+import { msg } from "@/lib/i18n/locale";
 
 // Jarima shablonlari va jarimalar (TASKS.md, 5-bo'lim)
 
@@ -15,7 +16,7 @@ const optionalText = (max: number) =>
 
 /** Jarima bali: musbat, 0.5 qadam (jamidan ayiriladi) */
 const pointsSchema = z
-  .number({ error: "Son kiriting" })
+  .number({ error: msg("Son kiriting") })
   .min(0.5, "Kamida 0.5")
   .max(60, "Ko'pi bilan 60")
   .refine((v) => Number.isInteger(v * 2), "Butun son yoki .5");

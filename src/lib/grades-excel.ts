@@ -25,7 +25,11 @@ const STATUS_FILL: Partial<Record<SemesterStatus, string>> = {
 
 /** Excel varaq nomi: 31 belgigacha, taqiqlangan belgilarsiz, takrorlanmas */
 function sheetName(name: string, used: Set<string>): string {
-  const base = name.replace(/[\\/?*[\]:]/g, " ").trim().slice(0, 28) || "Varaq";
+  const base =
+    name
+      .replace(/[\\/?*[\]:]/g, " ")
+      .trim()
+      .slice(0, 28) || "Varaq";
   let result = base;
   for (let i = 2; used.has(result.toLowerCase()); i++) result = `${base} ${i}`;
   used.add(result.toLowerCase());

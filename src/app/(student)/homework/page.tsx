@@ -3,10 +3,7 @@ import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { requireStudent } from "@/lib/auth/guards";
-import {
-  formatPoints,
-  type AssignmentCategory,
-} from "@/lib/grades";
+import { formatPoints, type AssignmentCategory } from "@/lib/grades";
 import {
   HOMEWORK_STATUS_LABEL,
   homeworkStatus,
@@ -15,14 +12,19 @@ import {
 import { getStudentAssignments } from "@/lib/homework-data";
 import { formatDate, todayInTashkent } from "@/lib/time";
 import { cn } from "@/lib/utils";
+import { msg } from "@/lib/i18n/locale";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Vazifalar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Vazifalar") };
+}
 
 const FILTERS: { value: AssignmentCategory | ""; label: string }[] = [
-  { value: "", label: "Hammasi" },
-  { value: "HOMEWORK", label: "Uyga vazifa" },
-  { value: "PRACTICAL", label: "Amaliy" },
-  { value: "BONUS", label: "Bonus" },
+  { value: "", label: msg("Hammasi") },
+  { value: "HOMEWORK", label: msg("Uyga vazifa") },
+  { value: "PRACTICAL", label: msg("Amaliy") },
+  { value: "BONUS", label: msg("Bonus") },
 ];
 
 const STATUS_CLASS: Record<HomeworkStatus, string> = {
@@ -37,6 +39,7 @@ export default async function MyHomeworkPage({
   searchParams,
 }: PageProps<"/homework">) {
   const student = await requireStudent();
+  const t = await getT();
   const { type } = await searchParams;
   const filter = FILTERS.find((f) => f.value === type)?.value ?? "";
   const today = todayInTashkent();
@@ -49,14 +52,15 @@ export default async function MyHomeworkPage({
   return (
     <>
       <div>
-        <h1 className="text-2xl font-semibold">Vazifalar</h1>
+        <h1 className="text-2xl font-semibold">{t("Vazifalar")}</h1>
         <p className="text-muted-foreground text-sm">
-          Vazifani darsda o&apos;qituvchiga ko&apos;rsatasiz, ballni
-          o&apos;qituvchi qo&apos;yadi.
+          {t(
+            "Vazifani darsda o'qituvchiga ko'rsatasiz, ballni o'qituvchi qo'yadi.",
+          )}
         </p>
       </div>
 
-      <nav className="flex flex-wrap gap-1" aria-label="Turi bo'yicha">
+      <nav className="flex flex-wrap gap-1" aria-label={t("Turi bo'yicha")}>
         {FILTERS.map((f) => (
           <Link
             prefetch={false}
@@ -68,17 +72,17 @@ export default async function MyHomeworkPage({
               variant: filter === f.value ? "secondary" : "ghost",
             })}
           >
-            {f.label}
+            {t(f.label)}
           </Link>
         ))}
       </nav>
 
       {!student.groupId ? (
         <p className="text-muted-foreground">
-          Siz hali guruhga qo&apos;shilmagansiz.
+          {t("Siz hali guruhga qo'shilmagansiz.")}
         </p>
       ) : items.length === 0 ? (
-        <p className="text-muted-foreground">Hozircha vazifa yo&apos;q.</p>
+        <p className="text-muted-foreground">{t("Hozircha vazifa yo'q.")}</p>
       ) : (
         <ul className="divide-y rounded-lg border">
           {items.map((a) => {
@@ -89,13 +93,14 @@ export default async function MyHomeworkPage({
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="font-medium">{a.title}</span>
                   <Badge variant="outline" className={cn(STATUS_CLASS[status])}>
-                    {HOMEWORK_STATUS_LABEL[status]}
+                    {t(HOMEWORK_STATUS_LABEL[status])}
                     {a.points !== null && ` · ${formatPoints(a.points)}/${max}`}
                   </Badge>
                 </div>
                 <p className="text-muted-foreground text-sm">
-                  {a.categoryName} · muddat {formatDate(a.dueDate)}
-                  {a.dueDate === today && " (bugun)"} · {a.semesterName}
+                  {a.categoryName} ·{" "}
+                  {t("muddat {date}", { date: formatDate(a.dueDate) })}
+                  {a.dueDate === today && ` (${t("bugun")})`} · {a.semesterName}
                 </p>
                 {a.description && (
                   <p className="text-sm whitespace-pre-wrap">{a.description}</p>
@@ -103,7 +108,7 @@ export default async function MyHomeworkPage({
                 {a.note && (
                   <p className="text-sm">
                     <span className="text-muted-foreground">
-                      O&apos;qituvchi izohi:
+                      {t("O'qituvchi izohi:")}
                     </span>{" "}
                     {a.note}
                   </p>

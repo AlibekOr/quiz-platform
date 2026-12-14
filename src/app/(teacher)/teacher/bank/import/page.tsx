@@ -4,8 +4,12 @@ import { ArrowLeftIcon } from "lucide-react";
 import { ImportQuestions } from "@/components/teacher/tests/import-questions";
 import { requireTeacherScope } from "@/lib/auth/staff";
 import { getTopics } from "@/lib/bank-data";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Bankka import" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Bankka import") };
+}
 
 // Mavjud JSON/Excel formatlari + ixtiyoriy topic va difficulty ustunlari
 export default async function BankImportPage() {

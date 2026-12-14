@@ -3,8 +3,12 @@ import Link from "next/link";
 import { SearchXIcon } from "lucide-react";
 import { StatusMessage } from "@/components/common/status-message";
 import { buttonVariants } from "@/components/ui/button";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Sahifa topilmadi" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Sahifa topilmadi") };
+}
 
 export default function NotFound() {
   return (

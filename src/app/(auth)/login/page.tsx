@@ -10,6 +10,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { LanguageSwitcher } from "@/components/nav/language-switcher";
+import { getT } from "@/lib/i18n/server";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -23,26 +25,28 @@ export default async function LoginPage() {
   // Proxy emas, shu yerda: bloklangan user'ning eski cookie'si redirect sikliga olib kelmaydi
   const user = await getCurrentUser();
   if (user) redirect(homePathFor(user.role));
+  const t = await getT();
 
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-6 p-4">
       <div className="flex max-w-sm flex-col gap-1 text-center">
         <h1 className="text-2xl font-semibold">{SITE_NAME}</h1>
         <p className="text-muted-foreground text-sm">
-          O&apos;quv markaz o&apos;quvchilari uchun onlayn test platformasi
+          {t("O'quv markaz o'quvchilari uchun onlayn test platformasi")}
         </p>
       </div>
       <Card className="w-full max-w-sm">
         <CardHeader>
-          <CardTitle>Kirish</CardTitle>
+          <CardTitle>{t("Kirish")}</CardTitle>
           <CardDescription>
-            O&apos;qituvchi bergan login va parolni kiriting
+            {t("O'qituvchi bergan login va parolni kiriting")}
           </CardDescription>
         </CardHeader>
         <CardContent>
           <LoginForm />
         </CardContent>
       </Card>
+      <LanguageSwitcher className="w-full max-w-56" />
     </main>
   );
 }

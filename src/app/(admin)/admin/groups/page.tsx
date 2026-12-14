@@ -14,8 +14,12 @@ import type { Prisma } from "@/generated/prisma/client";
 import { requireAdmin } from "@/lib/auth/guards";
 import { getRegionOptions } from "@/lib/cached-data";
 import { db } from "@/lib/db";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Guruhlar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Guruhlar") };
+}
 
 function param(value: string | string[] | undefined): string {
   return (Array.isArray(value) ? value[0] : value)?.trim() ?? "";

@@ -3,8 +3,12 @@ import { RequestStatusBadge } from "@/components/manager/request-status-badge";
 import { requireManager } from "@/lib/auth/guards";
 import { db } from "@/lib/db";
 import { formatDateTime } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "So'rovlarim" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("So'rovlarim") };
+}
 
 // Menejer faqat o'zi yuborgan so'rovlarni ko'radi
 export default async function ManagerRequestsPage() {

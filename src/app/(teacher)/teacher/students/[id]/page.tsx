@@ -38,8 +38,12 @@ import {
   todayInTashkent,
 } from "@/lib/time";
 import { PARENT_RELATION_LABELS, telegramUrl } from "@/lib/validators/contact";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "O'quvchi" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("O'quvchi") };
+}
 
 export default async function StudentCardPage({
   params,

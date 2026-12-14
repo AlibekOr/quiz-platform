@@ -2,8 +2,12 @@ import type { Metadata } from "next";
 import { RiskSettingsForm } from "@/components/risk/risk-settings-form";
 import { requireTeacherScope } from "@/lib/auth/staff";
 import { getRiskSettings } from "@/lib/risk-data";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Xavf sozlamalari" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Xavf sozlamalari") };
+}
 
 // Sozlamalar → Xavf sozlamalari: har signal uchun yoqish/o'chirish va chegaralar
 export default async function RiskSettingsPage() {

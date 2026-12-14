@@ -36,7 +36,8 @@ export function semesterProgress(
     for (const a of data.assignments) {
       const grade = student.grades[a.id];
       if (grade && a.dueDate <= date)
-        byCategory[a.categoryId] = (byCategory[a.categoryId] ?? 0) + grade.points;
+        byCategory[a.categoryId] =
+          (byCategory[a.categoryId] ?? 0) + grade.points;
     }
     const oral = semester.rules.categories.find((c) => c.kind === "ORAL");
     if (oral)

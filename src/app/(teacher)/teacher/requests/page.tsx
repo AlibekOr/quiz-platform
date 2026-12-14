@@ -6,8 +6,12 @@ import { studentScopeWhere } from "@/lib/auth/scope";
 import { requireTeacherScope } from "@/lib/auth/staff";
 import { db } from "@/lib/db";
 import { formatDateTime } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "So'rovlar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("So'rovlar") };
+}
 
 // Menejerlarning o'chirish so'rovlari: kutilayotganlar tepada
 export default async function RequestsPage() {

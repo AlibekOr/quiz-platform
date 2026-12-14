@@ -15,8 +15,12 @@ import {
 import { requireAdmin } from "@/lib/auth/guards";
 import { getRegionOptions } from "@/lib/cached-data";
 import { db } from "@/lib/db";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "O'qituvchilar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("O'qituvchilar") };
+}
 
 // ADMIN: o'qituvchilar — yaratish, regionlar, bloklash, parol; guruhlar, menejerlar, o'quvchilar soni
 export default async function TeachersPage() {

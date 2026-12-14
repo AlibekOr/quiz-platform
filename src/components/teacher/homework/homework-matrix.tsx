@@ -49,7 +49,7 @@ export function HomeworkMatrix({
                   className="min-w-16 px-1.5 py-2 text-center align-top font-medium"
                 >
                   <span className="text-muted-foreground block text-xs font-normal">
-                    {(categoryName.get(a.categoryId) ?? "")}
+                    {categoryName.get(a.categoryId) ?? ""}
                   </span>
                   <Link
                     prefetch={false}

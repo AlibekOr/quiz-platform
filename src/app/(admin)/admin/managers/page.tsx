@@ -12,8 +12,12 @@ import {
 import { requireAdmin } from "@/lib/auth/guards";
 import { db } from "@/lib/db";
 import { groupLabel } from "@/lib/group-label";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Menejerlar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Menejerlar") };
+}
 
 // ADMIN: barcha menejerlar, kim bilan ishlaydi va qaysi guruhlar biriktirilgan
 export default async function AdminManagersPage() {

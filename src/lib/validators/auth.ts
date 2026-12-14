@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { optionalPhoneSchema, optionalTelegramSchema } from "./contact";
 import { fullNameSchema } from "./student";
+import { msg } from "@/lib/i18n/locale";
 
 // Bu yerda maxsus format qoidalari yo'q: noto'g'ri login ham umumiy xabar bilan rad etiladi
 export const loginSchema = z.object({
@@ -35,13 +36,13 @@ export const changePasswordSchema = z
       ctx.addIssue({
         code: "custom",
         path: ["confirmPassword"],
-        message: "Parollar mos kelmadi",
+        message: msg("Parollar mos kelmadi"),
       });
     if (v.currentPassword && v.newPassword === v.currentPassword)
       ctx.addIssue({
         code: "custom",
         path: ["newPassword"],
-        message: "Yangi parol eskisidan farq qilsin",
+        message: msg("Yangi parol eskisidan farq qilsin"),
       });
   });
 

@@ -13,8 +13,10 @@ import {
   updateProfileSchema,
   type UpdateProfileInput,
 } from "@/lib/validators/auth";
+import { useT } from "@/lib/i18n/client";
 
 export function NameForm({ fullName }: { fullName: string }) {
+  const t = useT();
   const [pending, startTransition] = useTransition();
   const form = useForm<UpdateProfileInput>({
     resolver: zodResolver(updateProfileSchema),
@@ -26,7 +28,7 @@ export function NameForm({ fullName }: { fullName: string }) {
     startTransition(async () => {
       const result = await updateOwnProfile(values);
       if (result.ok) {
-        toast.success(result.message);
+        if (result.message) toast.success(t(result.message));
         form.reset({ fullName: values.fullName.trim() });
       } else {
         applyServerErrors(form, result);
@@ -42,7 +44,7 @@ export function NameForm({ fullName }: { fullName: string }) {
     >
       <FormField
         id="fullName"
-        label="Ism familiya"
+        label={t("Ism familiya")}
         error={errors.fullName?.message}
       >
         <Input
@@ -58,7 +60,7 @@ export function NameForm({ fullName }: { fullName: string }) {
         disabled={pending || !isDirty}
         className="self-start"
       >
-        {pending ? "Saqlanmoqda..." : "Saqlash"}
+        {pending ? t("Saqlanmoqda...") : t("Saqlash")}
       </Button>
     </form>
   );

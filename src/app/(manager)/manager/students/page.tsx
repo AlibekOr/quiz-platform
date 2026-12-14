@@ -17,8 +17,12 @@ import {
 import { db } from "@/lib/db";
 import { groupLabel } from "@/lib/group-label";
 import { teacherProfileSelect } from "@/lib/students/profile-select";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "O'quvchilar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("O'quvchilar") };
+}
 
 function param(value: string | string[] | undefined): string {
   return (Array.isArray(value) ? value[0] : value)?.trim() ?? "";

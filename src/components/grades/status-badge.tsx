@@ -1,5 +1,8 @@
+"use client";
+
 import { Badge } from "@/components/ui/badge";
 import { STATUS_LABEL, type SemesterStatus } from "@/lib/grades";
+import { useT } from "@/lib/i18n/client";
 
 const STATUS_CLASS: Record<SemesterStatus, string> = {
   IN_PROGRESS: "",
@@ -12,9 +15,10 @@ const STATUS_CLASS: Record<SemesterStatus, string> = {
 
 /** Semestr holati: Jarayonda / O'tdi / Qo'shimcha imkoniyat / Yiqildi */
 export function StatusBadge({ status }: { status: SemesterStatus }) {
+  const t = useT();
   return (
     <Badge variant="outline" className={STATUS_CLASS[status]}>
-      {STATUS_LABEL[status]}
+      {t(STATUS_LABEL[status])}
     </Badge>
   );
 }

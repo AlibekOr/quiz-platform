@@ -13,8 +13,12 @@ import { passScore } from "@/lib/grades";
 import { getSemesterGrades } from "@/lib/grades-data";
 import { getActivePenaltyTypes } from "@/lib/penalties";
 import { formatDate, fromDbDate, todayInTashkent } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Baholar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Baholar") };
+}
 
 function param(value: string | string[] | undefined): string {
   return (Array.isArray(value) ? value[0] : value)?.trim() ?? "";
@@ -145,9 +149,9 @@ export default async function GradesPage({
                     {data.semester.rules.extraBeyondMax
                       ? "dan faqat qo'shimcha ball hisobiga oshadi"
                       : "dan oshmaydi"}
-                    , jarimalar chegaradan keyin ayiriladi.
-                    O&apos;tish bali {passScore(data.semester.rules)}. Holat
-                    semestr tugagach chiqadi. Testlar semestr baliga kirmaydi.
+                    , jarimalar chegaradan keyin ayiriladi. O&apos;tish bali{" "}
+                    {passScore(data.semester.rules)}. Holat semestr tugagach
+                    chiqadi. Testlar semestr baliga kirmaydi.
                   </p>
                 </>
               )}

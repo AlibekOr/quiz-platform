@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { isValidDateStr } from "@/lib/time";
+import { msg } from "@/lib/i18n/locale";
 
 const TIME_RE = /^([01]\d|2[0-3]):[0-5]\d$/;
 
@@ -25,7 +26,7 @@ export const scheduleFormSchema = z.object({
             ctx.addIssue({
               code: "custom",
               path: [i, key],
-              message: "Vaqtni kiriting (HH:MM)",
+              message: msg("Vaqtni kiriting (HH:MM)"),
             });
           }
         }
@@ -37,7 +38,7 @@ export const scheduleFormSchema = z.object({
           ctx.addIssue({
             code: "custom",
             path: [i, "endTime"],
-            message: "Tugash vaqti boshlanishdan keyin bo'lsin",
+            message: msg("Tugash vaqti boshlanishdan keyin bo'lsin"),
           });
         }
       });
@@ -80,7 +81,7 @@ export const attendanceFormSchema = z
             .transform((v) => v || null),
           // Og'zaki savol-javob bali: bo'sh — qo'yilmagan (PLAN.md, 17-bosqich)
           oral: z
-            .enum(["", "0", "0.5", "1"], { error: "0, 0.5 yoki 1" })
+            .enum(["", "0", "0.5", "1"], { error: msg("0, 0.5 yoki 1") })
             .transform((v) => (v === "" ? null : Number(v))),
         }),
       )
@@ -101,7 +102,7 @@ export const attendanceFormSchema = z
         ctx.addIssue({
           code: "custom",
           path: ["records", i, "oral"],
-          message: "Kelmagan o'quvchiga og'zaki ball qo'yilmaydi",
+          message: msg("Kelmagan o'quvchiga og'zaki ball qo'yilmaydi"),
         });
     });
   });

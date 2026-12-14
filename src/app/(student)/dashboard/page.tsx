@@ -7,13 +7,18 @@ import { requireStudent } from "@/lib/auth/guards";
 import { db } from "@/lib/db";
 import { getStudentSemesters } from "@/lib/grades-data";
 import { formatDate, fromDbDate, toDbDate, todayInTashkent } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Bosh sahifa" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Bosh sahifa") };
+}
 
 export default async function DashboardPage() {
   const student = await requireStudent();
   await finalizeExpiredAttempts({ userId: student.id });
 
+  const t = await getT();
   const now = new Date();
   const today = todayInTashkent(now);
   // Bosh sahifada bitta semestr jadvali: joriy, bo'lmasa eng yaqin boshlanadigan,
@@ -51,16 +56,18 @@ export default async function DashboardPage() {
 
   return (
     <>
-      <h1 className="text-2xl font-semibold">Salom, {student.fullName}</h1>
+      <h1 className="text-2xl font-semibold">
+        {t("Salom, {name}", { name: student.fullName })}
+      </h1>
 
       {current && me && <SemesterCard data={current} student={me} summary />}
 
       {current && (
         <section className="flex flex-col gap-2 rounded-lg border p-4">
-          <h2 className="font-semibold">Darsga kelmagan kunlar</h2>
+          <h2 className="font-semibold">{t("Darsga kelmagan kunlar")}</h2>
           {absences.length === 0 ? (
             <p className="text-muted-foreground text-sm">
-              Bu semestrda dars qoldirmagansiz.
+              {t("Bu semestrda dars qoldirmagansiz.")}
             </p>
           ) : (
             <ul className="flex flex-wrap gap-2">
@@ -73,7 +80,7 @@ export default async function DashboardPage() {
                       title={a.note ?? undefined}
                     >
                       {formatDate(fromDbDate(a.lesson.date))} ·{" "}
-                      {excused ? "sababli" : "sababsiz (−1)"}
+                      {excused ? t("sababli") : t("sababsiz (−1)")}
                     </Badge>
                   </li>
                 );

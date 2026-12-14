@@ -29,8 +29,12 @@ import {
   weekdayOf,
 } from "@/lib/time";
 import { cn } from "@/lib/utils";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "O'qituvchi paneli" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("O'qituvchi paneli") };
+}
 
 const RECENT_RESULTS = 8;
 const ABSENT_DAYS = 30;

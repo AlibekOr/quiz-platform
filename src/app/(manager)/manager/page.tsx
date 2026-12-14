@@ -15,8 +15,12 @@ import {
   weekdayLong,
   weekdayOf,
 } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Menejer paneli" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Menejer paneli") };
+}
 
 const RISK_LIMIT = 20;
 

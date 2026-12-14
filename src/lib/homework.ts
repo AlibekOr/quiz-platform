@@ -1,5 +1,6 @@
 import type { AssignmentCategory } from "@/lib/grades";
 import { formatDayMonth, type DateStr } from "@/lib/time";
+import { msg } from "@/lib/i18n/locale";
 
 // Uyga vazifa holati va eslatmalar (TASKS.md, 4-bo'lim). O'quvchi saytda hech narsa
 // topshirmaydi: holat o'qituvchi qo'ygan balldan va muddatdan aniqlanadi
@@ -20,9 +21,9 @@ export function homeworkStatus(
 }
 
 export const HOMEWORK_STATUS_LABEL: Record<HomeworkStatus, string> = {
-  DONE: "Bajarildi",
-  PENDING: "Kutilmoqda",
-  MISSED: "Bajarilmagan",
+  DONE: msg("Bajarildi"),
+  PENDING: msg("Kutilmoqda"),
+  MISSED: msg("Bajarilmagan"),
 };
 
 /** Darsdan yaratiladigan vazifaning default nomi: "Uyga vazifa — 11.10", "Amaliy — 11.10" */

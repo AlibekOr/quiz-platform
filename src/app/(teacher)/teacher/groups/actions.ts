@@ -16,6 +16,7 @@ import {
 import { isNotFound } from "@/lib/prisma-errors";
 import { groupRegionSchema } from "@/lib/validators/manager";
 import { groupFormSchema, type GroupFormInput } from "@/lib/validators/student";
+import { msg } from "@/lib/i18n/locale";
 
 const idSchema = z.string().min(1);
 
@@ -34,7 +35,7 @@ export async function createGroup(
   const { name, regionId } = parsed.data;
   // Faqat o'qituvchining o'z regionlaridan biri (yoki regionsiz)
   if (!(await isTeacherRegion(user.id, regionId)))
-    return { ok: false, error: "Region topilmadi" };
+    return { ok: false, error: msg("Region topilmadi") };
 
   // Nom takrorlanishi mumkin — guruhni kod farqlaydi
   const { code } = await createGroupRecord({
@@ -60,11 +61,11 @@ export async function renameGroup(
   try {
     await db.group.update({ where: { id }, data: { name: parsed.data.name } });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Guruh topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Guruh topilmadi") };
     throw e;
   }
   revalidate();
-  return { ok: true, message: "Guruh nomi o'zgartirildi" };
+  return { ok: true, message: msg("Guruh nomi o'zgartirildi") };
 }
 
 /** Guruh regioni o'qituvchi regionlari ichida o'zgaradi; kod o'zgarmaydi */
@@ -78,7 +79,7 @@ export async function setGroupRegion(
   if (!parsed.success) return validationFailed(parsed.error);
   if (!canAccessGroup(scope, id)) return FORBIDDEN;
   if (!(await isTeacherRegion(user.id, parsed.data.regionId)))
-    return { ok: false, error: "Region topilmadi" };
+    return { ok: false, error: msg("Region topilmadi") };
 
   try {
     await db.group.update({
@@ -86,11 +87,11 @@ export async function setGroupRegion(
       data: { regionId: parsed.data.regionId },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Guruh topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Guruh topilmadi") };
     throw e;
   }
   revalidate();
-  return { ok: true, message: "Region saqlandi" };
+  return { ok: true, message: msg("Region saqlandi") };
 }
 
 export async function deleteGroup(groupId: string): Promise<ActionResult> {
@@ -128,12 +129,12 @@ export async function deleteGroup(groupId: string): Promise<ActionResult> {
       db.group.delete({ where: { id } }),
     ]);
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Guruh topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Guruh topilmadi") };
     throw e;
   }
   invalidateCache(CACHE_TAGS.schedules);
   revalidate();
-  return { ok: true, message: "Guruh o'chirildi" };
+  return { ok: true, message: msg("Guruh o'chirildi") };
 }
 
 export async function saveSchedule(
@@ -157,7 +158,7 @@ export async function saveSchedule(
     );
 
   if ((await db.group.count({ where: { id } })) === 0)
-    return { ok: false, error: "Guruh topilmadi" };
+    return { ok: false, error: msg("Guruh topilmadi") };
 
   await db.$transaction([
     db.groupSchedule.deleteMany({ where: { groupId: id } }),
@@ -169,5 +170,5 @@ export async function saveSchedule(
   revalidatePath(`/teacher/groups/${id}`);
   revalidatePath("/teacher/groups");
   revalidatePath("/teacher/attendance");
-  return { ok: true, message: "Dars jadvali saqlandi" };
+  return { ok: true, message: msg("Dars jadvali saqlandi") };
 }

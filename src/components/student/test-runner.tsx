@@ -37,6 +37,7 @@ import {
 } from "./use-fullscreen";
 import { useNow } from "./use-now";
 import { useTabGuard } from "./use-tab-guard";
+import { useT } from "@/lib/i18n/client";
 
 export type RunnerQuestion = {
   id: string;
@@ -63,6 +64,7 @@ export function TestRunner({
   questions: RunnerQuestion[];
   initialAnswers: Record<string, string[]>;
 }) {
+  const t = useT();
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState(initialAnswers);
   const [confirmOpen, setConfirmOpen] = useState(false);
@@ -87,7 +89,7 @@ export function TestRunner({
       submittedRef.current = true;
       setEnded(true);
       exitFullscreen();
-      toast.error("Bu urinish o'qituvchi tomonidan bekor qilindi");
+      toast.error(t("Bu urinish o'qituvchi tomonidan bekor qilindi"));
       router.replace("/dashboard");
     },
   );
@@ -98,7 +100,7 @@ export function TestRunner({
     setEnded(true);
     setConfirmOpen(false);
     exitFullscreen();
-    if (auto) toast.info("Vaqt tugadi. Test topshirilmoqda...");
+    if (auto) toast.info(t("Vaqt tugadi. Test topshirilmoqda..."));
     startSubmit(async () => {
       await autosave.flush();
       // Muvaffaqiyatda action /result ga redirect qiladi
@@ -106,7 +108,7 @@ export function TestRunner({
       if (!result.ok) {
         submittedRef.current = false;
         setEnded(false);
-        toast.error(result.error);
+        toast.error(t(result.error));
       }
     });
   }
@@ -140,7 +142,9 @@ export function TestRunner({
       setConfirmOpen(false);
       exitFullscreen();
       toast.error(
-        `Test yopildi: ${TAB_LEAVE_LIMIT} marta boshqa oynaga chiqdingiz`,
+        t("Test yopildi: {n} marta boshqa oynaga chiqdingiz", {
+          n: TAB_LEAVE_LIMIT,
+        }),
       );
       router.replace(`/result/${attemptId}`);
       return;
@@ -192,16 +196,15 @@ export function TestRunner({
           <MaximizeIcon className="text-muted-foreground size-10" />
           <div className="flex max-w-sm flex-col gap-1">
             <p className="text-lg font-semibold">
-              Test to&apos;liq ekranda ishlanadi
+              {t("Test to'liq ekranda ishlanadi")}
             </p>
             <p className="text-muted-foreground text-sm">
-              Davom etish uchun to&apos;liq ekranga o&apos;ting. Vaqt
-              to&apos;xtamaydi.
+              {t("Davom etish uchun to'liq ekranga o'ting. Vaqt to'xtamaydi.")}
             </p>
           </div>
           <Button size="lg" onClick={requestFullscreen}>
             <MaximizeIcon />
-            To&apos;liq ekranga o&apos;tish
+            {t("To'liq ekranga o'tish")}
           </Button>
         </div>
       )}
@@ -210,14 +213,17 @@ export function TestRunner({
         <div className="min-w-0">
           <p className="truncate font-semibold">{title}</p>
           <p className="text-muted-foreground text-sm">
-            Javob berilgan: {answeredCount}/{questions.length}
+            {t("Javob berilgan: {done}/{total}", {
+              done: answeredCount,
+              total: questions.length,
+            })}
           </p>
         </div>
         <div className="flex items-center gap-3">
           <SaveIndicator status={autosave.status} />
           <span
             role="timer"
-            aria-label="Qolgan vaqt"
+            aria-label={t("Qolgan vaqt")}
             className={cn(
               "rounded-md border px-3 py-1 font-mono text-lg tabular-nums",
               remainingSec !== null &&
@@ -230,7 +236,7 @@ export function TestRunner({
         </div>
       </div>
 
-      <nav aria-label="Savollar" className="flex flex-wrap gap-2">
+      <nav aria-label={t("Savollar")} className="flex flex-wrap gap-2">
         {questions.map((q, i) => {
           const answered = (answers[q.id]?.length ?? 0) > 0;
           return (
@@ -239,7 +245,11 @@ export function TestRunner({
               type="button"
               onClick={() => setIndex(i)}
               aria-current={i === index ? "step" : undefined}
-              aria-label={`${i + 1}-savol${answered ? ", javob berilgan" : ""}`}
+              aria-label={
+                answered
+                  ? t("{n}-savol, javob berilgan", { n: i + 1 })
+                  : t("{n}-savol", { n: i + 1 })
+              }
               className={cn(
                 "size-9 rounded-md border text-sm font-medium transition-colors",
                 answered && "border-primary/40 bg-primary/10",
@@ -256,15 +266,18 @@ export function TestRunner({
       <section aria-labelledby="question-text" className="flex flex-col gap-4">
         <div className="text-muted-foreground flex flex-wrap items-center gap-2 text-sm">
           <span>
-            {index + 1}/{questions.length}-savol
+            {t("{n}/{total}-savol", {
+              n: index + 1,
+              total: questions.length,
+            })}
           </span>
           <span>·</span>
-          <span>{question.points} ball</span>
+          <span>{t("{n} ball", { n: question.points })}</span>
           <span>·</span>
           <span>
             {question.type === "SINGLE"
-              ? "Bitta javob tanlang"
-              : "Bir nechta javob tanlang"}
+              ? t("Bitta javob tanlang")
+              : t("Bir nechta javob tanlang")}
           </span>
         </div>
         <p
@@ -274,7 +287,7 @@ export function TestRunner({
           {question.text}
         </p>
         <fieldset className="flex flex-col gap-2" disabled={locked}>
-          <legend className="sr-only">Variantlar</legend>
+          <legend className="sr-only">{t("Variantlar")}</legend>
           {question.options.map((o, i) => {
             const checked = selected.includes(o.id);
             return (
@@ -309,16 +322,16 @@ export function TestRunner({
           disabled={index === 0}
         >
           <ChevronLeftIcon />
-          Oldingi
+          {t("Oldingi")}
         </Button>
         {index < questions.length - 1 ? (
           <Button variant="outline" onClick={() => setIndex(index + 1)}>
-            Keyingi
+            {t("Keyingi")}
             <ChevronRightIcon />
           </Button>
         ) : (
           <Button onClick={() => setConfirmOpen(true)} disabled={locked}>
-            Topshirish
+            {t("Topshirish")}
           </Button>
         )}
       </div>
@@ -329,7 +342,7 @@ export function TestRunner({
             onClick={() => setConfirmOpen(true)}
             disabled={locked}
           >
-            Testni topshirish
+            {t("Testni topshirish")}
           </Button>
         </div>
       )}
@@ -342,16 +355,21 @@ export function TestRunner({
           <AlertDialogHeader>
             <AlertDialogTitle className="text-destructive flex items-center gap-2">
               <TriangleAlertIcon className="size-5" />
-              Ogohlantirish ({warning?.leaves}/{TAB_LEAVE_LIMIT})
+              {t("Ogohlantirish ({n}/{limit})", {
+                n: warning?.leaves ?? 0,
+                limit: TAB_LEAVE_LIMIT,
+              })}
             </AlertDialogTitle>
             <AlertDialogDescription>
-              Siz test oynasidan chiqdingiz.{" "}
+              {t("Siz test oynasidan chiqdingiz.")}{" "}
               {warning?.remaining === 1 ? (
-                <b>Yana bir marta chiqsangiz, test yopiladi!</b>
+                <b>{t("Yana bir marta chiqsangiz, test yopiladi!")}</b>
               ) : (
-                `Yana ${warning?.remaining} marta chiqsangiz, test yopiladi.`
+                t("Yana {n} marta chiqsangiz, test yopiladi.", {
+                  n: warning?.remaining ?? 0,
+                })
               )}{" "}
-              O&apos;qituvchi chiqishlar sonini ko&apos;radi.
+              {t("O'qituvchi chiqishlar sonini ko'radi.")}
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
@@ -361,7 +379,7 @@ export function TestRunner({
                 requestFullscreen();
               }}
             >
-              Tushundim
+              {t("Tushundim")}
             </Button>
           </AlertDialogFooter>
         </AlertDialogContent>
@@ -370,20 +388,22 @@ export function TestRunner({
       <AlertDialog open={confirmOpen} onOpenChange={setConfirmOpen}>
         <AlertDialogContent>
           <AlertDialogHeader>
-            <AlertDialogTitle>Testni topshirasizmi?</AlertDialogTitle>
+            <AlertDialogTitle>{t("Testni topshirasizmi?")}</AlertDialogTitle>
             <AlertDialogDescription>
               {answeredCount < questions.length
-                ? `${questions.length - answeredCount} ta savolga javob berilmagan. `
-                : "Barcha savollarga javob berdingiz. "}
-              Topshirgandan keyin javoblarni o&apos;zgartirib bo&apos;lmaydi.
+                ? t("{n} ta savolga javob berilmagan.", {
+                    n: questions.length - answeredCount,
+                  })
+                : t("Barcha savollarga javob berdingiz.")}{" "}
+              {t("Topshirgandan keyin javoblarni o'zgartirib bo'lmaydi.")}
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
             <AlertDialogCancel disabled={submitting}>
-              Davom etish
+              {t("Davom etish")}
             </AlertDialogCancel>
             <Button onClick={() => submit(false)} disabled={submitting}>
-              Topshirish
+              {t("Topshirish")}
             </Button>
           </AlertDialogFooter>
         </AlertDialogContent>
@@ -393,16 +413,17 @@ export function TestRunner({
 }
 
 function SaveIndicator({ status }: { status: SaveStatus }) {
+  const t = useT();
   if (status === "idle") return null;
   const content = {
     saving: {
       icon: <LoaderIcon className="size-4 animate-spin" />,
-      text: "Saqlanmoqda...",
+      text: t("Saqlanmoqda..."),
     },
-    saved: { icon: <CloudCheckIcon className="size-4" />, text: "Saqlandi" },
+    saved: { icon: <CloudCheckIcon className="size-4" />, text: t("Saqlandi") },
     error: {
       icon: <CloudOffIcon className="size-4" />,
-      text: "Saqlanmadi, qayta urinilmoqda",
+      text: t("Saqlanmadi, qayta urinilmoqda"),
     },
   }[status];
   return (

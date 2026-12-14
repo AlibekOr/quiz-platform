@@ -3,11 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { validationFailed, type ActionResult } from "@/lib/action-result";
-import {
-  FORBIDDEN,
-  semesterGroupInScope,
-  type Scope,
-} from "@/lib/auth/scope";
+import { FORBIDDEN, semesterGroupInScope, type Scope } from "@/lib/auth/scope";
 import { requireTeacherScope } from "@/lib/auth/staff";
 import { db } from "@/lib/db";
 import {
@@ -27,6 +23,7 @@ import {
   type AssignmentGradesInput,
   type AssignmentInput,
 } from "@/lib/validators/grades";
+import { msg } from "@/lib/i18n/locale";
 
 // Topshiriqlar (uyga vazifa, amaliy, bonus, qo'shimcha) va ularning ballari: faqat o'qituvchi.
 // O'quvchi saytda hech narsa topshirmaydi — ishni darsda ko'rsatadi
@@ -59,7 +56,7 @@ async function semesterMissing(
   if ((await db.semester.count({ where: { id: semesterId } })) === 0)
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: { semesterId: ["Semestr topilmadi"] },
     };
   if (!lessonId) return null;
@@ -69,7 +66,7 @@ async function semesterMissing(
   return conflict
     ? {
         ok: false,
-        error: "Maydonlarni tekshiring",
+        error: msg("Maydonlarni tekshiring"),
         fieldErrors: { categoryId: [conflict] },
       }
     : null;
@@ -95,7 +92,7 @@ async function semesterCategory(
 
 const categoryMissing: ActionResult = {
   ok: false,
-  error: "Maydonlarni tekshiring",
+  error: msg("Maydonlarni tekshiring"),
   fieldErrors: { categoryId: ["Kategoriya topilmadi"] },
 };
 
@@ -106,7 +103,7 @@ function maxPointsError(
   if (rule.kind === "HOMEWORK" || maxPoints <= rule.itemMax) return null;
   return {
     ok: false,
-    error: "Maydonlarni tekshiring",
+    error: msg("Maydonlarni tekshiring"),
     fieldErrors: { maxPoints: [`Ko'pi bilan ${rule.itemMax}`] },
   };
 }
@@ -162,7 +159,7 @@ export async function createAssignment(
   if (missing) return missing;
   await db.assignment.create({ data: { ...data, createdById: teacher.id } });
   revalidate();
-  return { ok: true, message: "Topshiriq qo'shildi" };
+  return { ok: true, message: msg("Topshiriq qo'shildi") };
 }
 
 export async function updateAssignment(
@@ -198,12 +195,12 @@ export async function updateAssignment(
     where: { id },
     select: { categoryId: true, _count: { select: { grades: true } } },
   });
-  if (!current) return { ok: false, error: "Topshiriq topilmadi" };
+  if (!current) return { ok: false, error: msg("Topshiriq topilmadi") };
   // Ball qo'yilgan topshiriqning kategoriyasi o'zgarsa, ballar boshqa kategoriyaga o'tib ketadi
   if (current.categoryId !== data.categoryId && current._count.grades > 0)
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: {
         categoryId: [
           "Ball qo'yilgan topshiriqning kategoriyasini o'zgartirib bo'lmaydi",
@@ -217,7 +214,7 @@ export async function updateAssignment(
   if (over > 0)
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: {
         maxPoints: [
           `${over} ta o'quvchiga bundan katta ball qo'yilgan. Avval ularni o'zgartiring`,
@@ -228,11 +225,11 @@ export async function updateAssignment(
   try {
     await db.assignment.update({ where: { id }, data });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Topshiriq topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Topshiriq topilmadi") };
     throw e;
   }
   revalidate(id);
-  return { ok: true, message: "Topshiriq saqlandi" };
+  return { ok: true, message: msg("Topshiriq saqlandi") };
 }
 
 /** Topshiriq bilan birga uning ballari ham o'chadi (cascade) */
@@ -245,11 +242,11 @@ export async function deleteAssignment(
   try {
     await db.assignment.delete({ where: { id } });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Topshiriq topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Topshiriq topilmadi") };
     throw e;
   }
   revalidate();
-  return { ok: true, message: "Topshiriq o'chirildi" };
+  return { ok: true, message: msg("Topshiriq o'chirildi") };
 }
 
 function pointsRule(rule: CategoryRuleRow, maxPoints: number): string {
@@ -283,7 +280,7 @@ export async function saveAssignmentGrades(
       },
     },
   });
-  if (!assignment) return { ok: false, error: "Topshiriq topilmadi" };
+  if (!assignment) return { ok: false, error: msg("Topshiriq topilmadi") };
   const { categoryRef: rule, maxPoints, semesterId } = assignment;
 
   const rows = parsed.data.grades;
@@ -299,8 +296,9 @@ export async function saveAssignmentGrades(
   if (!sheet || sheet.students.length !== ids.length)
     return {
       ok: false,
-      error:
+      error: msg(
         "Ba'zi o'quvchilar bu semestrda guruhda bo'lmagan. Sahifani yangilang",
+      ),
     };
 
   if (rule.kind === "EXTRA") {
@@ -344,5 +342,5 @@ export async function saveAssignmentGrades(
     ),
   ]);
   revalidate(id);
-  return { ok: true, message: "Ballar saqlandi" };
+  return { ok: true, message: msg("Ballar saqlandi") };
 }

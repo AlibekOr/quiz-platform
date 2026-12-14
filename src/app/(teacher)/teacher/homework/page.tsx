@@ -23,8 +23,12 @@ import { db } from "@/lib/db";
 import { assignmentCategoryOptions } from "@/lib/grades";
 import { getSemesterGrades } from "@/lib/grades-data";
 import { formatDate, fromDbDate, todayInTashkent } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Uyga vazifalar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Uyga vazifalar") };
+}
 
 function param(value: string | string[] | undefined): string {
   return (Array.isArray(value) ? value[0] : value)?.trim() ?? "";

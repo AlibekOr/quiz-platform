@@ -3,8 +3,13 @@ import { redirect } from "next/navigation";
 import { TestLeaderboardPage } from "@/components/leaderboard/test-leaderboard-page";
 import { requireRole } from "@/lib/auth/guards";
 import { staffBase } from "@/lib/tests/access";
+import { msg } from "@/lib/i18n/locale";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Test reytingi" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Test reytingi") };
+}
 
 // O'quvchi: bitta test reytingi. Xodim o'z Testlar bo'limidagi sahifaga yo'naltiriladi
 export default async function TestLeaderboardPage_({
@@ -21,7 +26,7 @@ export default async function TestLeaderboardPage_({
       testId={id}
       searchParams={await searchParams}
       basePath={`/test/${id}/leaderboard`}
-      back={{ href: "/dashboard", label: "Bosh sahifa" }}
+      back={{ href: "/dashboard", label: msg("Bosh sahifa") }}
     />
   );
 }

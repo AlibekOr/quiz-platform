@@ -4,8 +4,12 @@ import { SharedTestsList } from "@/components/teacher/tests/shared-tests-list";
 import { requireTeacherScope } from "@/lib/auth/staff";
 import { getSharedTests, type SharedView } from "@/lib/tests/sharing";
 import { cn } from "@/lib/utils";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Menga ulashilgan" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Menga ulashilgan") };
+}
 
 // Boshqa o'qituvchilar ulashgan va menejerlar yaratgan testlar: qabul qilinsa nusxasi
 // "Barcha testlar"ga tushadi, olib tashlansa — "Olib tashlanganlar"ga

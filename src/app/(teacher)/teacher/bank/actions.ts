@@ -35,6 +35,7 @@ import {
   type TopicInput,
 } from "@/lib/validators/bank";
 import { issueMessages } from "@/lib/validators/test";
+import { msg } from "@/lib/i18n/locale";
 
 // Savollar banki (FEATURES.md, B qism): faqat o'qituvchi va faqat o'z banki.
 // Boshqa o'qituvchining mavzusi yoki savoli id bilan kelsa — FORBIDDEN
@@ -63,7 +64,7 @@ export async function createTopic(input: TopicInput): Promise<ActionResult> {
   if (parentId && !(await ownsTopic(user.id, parentId))) return FORBIDDEN;
   await db.topic.create({ data: { ownerId: user.id, name, parentId } });
   revalidateBank();
-  return { ok: true, message: "Mavzu qo'shildi" };
+  return { ok: true, message: msg("Mavzu qo'shildi") };
 }
 
 export async function renameTopic(
@@ -77,7 +78,7 @@ export async function renameTopic(
   if (!(await ownsTopic(user.id, id))) return FORBIDDEN;
   await db.topic.update({ where: { id }, data: { name: parsed.data.name } });
   revalidateBank();
-  return { ok: true, message: "Mavzu nomi o'zgartirildi" };
+  return { ok: true, message: msg("Mavzu nomi o'zgartirildi") };
 }
 
 /** Faqat bo'sh mavzu (ichki mavzusi va savoli — arxivdagilari ham — yo'q) */
@@ -92,12 +93,13 @@ export async function deleteTopic(topicId: string): Promise<ActionResult> {
   if (topic._count.children > 0 || topic._count.questions > 0)
     return {
       ok: false,
-      error:
+      error: msg(
         "Mavzu bo'sh emas: avval ichki mavzular va savollarni (arxivdagilarini ham) boshqa mavzuga o'tkazing",
+      ),
     };
   await db.topic.delete({ where: { id } });
   revalidateBank();
-  return { ok: true, message: "Mavzu o'chirildi" };
+  return { ok: true, message: msg("Mavzu o'chirildi") };
 }
 
 // ---------- Savollar ----------
@@ -118,9 +120,9 @@ export async function createBankQuestionAction(
     tags,
   });
   if (added === 0)
-    return { ok: false, error: "Bunday savol bankda allaqachon bor" };
+    return { ok: false, error: msg("Bunday savol bankda allaqachon bor") };
   revalidateBank();
-  return { ok: true, message: "Savol bankka qo'shildi" };
+  return { ok: true, message: msg("Savol bankka qo'shildi") };
 }
 
 /** Testlardagi nusxalar o'zgarmaydi (ular test savollari sifatida alohida saqlangan) */
@@ -153,7 +155,7 @@ export async function updateBankQuestion(
     }),
   ]);
   revalidateBank();
-  return { ok: true, message: "Savol saqlandi" };
+  return { ok: true, message: msg("Savol saqlandi") };
 }
 
 export async function setBankQuestionArchived(
@@ -235,7 +237,7 @@ export async function duplicateBankQuestion(
     },
   });
   revalidateBank();
-  return { ok: true, message: "Nusxa yaratildi" };
+  return { ok: true, message: msg("Nusxa yaratildi") };
 }
 
 // ---------- Import ----------
@@ -265,7 +267,7 @@ export async function importBankQuestions(
       difficulty: formData.get("difficulty"),
     });
   if (!defaults.success)
-    return { ok: false, error: "Mavzu va qiyinlikni tanlang" };
+    return { ok: false, error: msg("Mavzu va qiyinlikni tanlang") };
   if (!(await ownsTopic(user.id, defaults.data.topicId))) return FORBIDDEN;
 
   // Fayl serverda qayta o'qiladi va tekshiriladi
@@ -285,7 +287,7 @@ export async function importBankQuestions(
   if (items.length !== result.questions.length)
     return {
       ok: false,
-      error: "Savollarda xato bor. Faylni tuzatib, qayta yuklang",
+      error: msg("Savollarda xato bor. Faylni tuzatib, qayta yuklang"),
     };
   const { added, skipped } = await importToBank(user.id, items, defaults.data);
   revalidateBank();
@@ -307,7 +309,7 @@ async function requireBankTest(
   const { user } = await requireTeacherScope();
   const id = idSchema.parse(testId);
   const access = await getTestAccess(user, id);
-  if (!access) return { denied: { ok: false, error: "Test topilmadi" } };
+  if (!access) return { denied: { ok: false, error: msg("Test topilmadi") } };
   if (!access.canEdit) return { denied: FORBIDDEN };
   return { user, testId: id };
 }
@@ -364,7 +366,10 @@ export async function addBankQuestionsToTest(
   const skip = new Set(present.map((q) => q.sourceBankQuestionId));
   const fresh = ids.filter((id) => !skip.has(id));
   if (fresh.length === 0)
-    return { ok: false, error: "Tanlangan savollarning hammasi testda bor" };
+    return {
+      ok: false,
+      error: msg("Tanlangan savollarning hammasi testda bor"),
+    };
   const count = await copyBankToTest(ctx.user.id, ctx.testId, fresh);
   if (count === "FORBIDDEN") return FORBIDDEN;
   revalidateTest(ctx.testId);
@@ -422,7 +427,7 @@ export async function replaceBankPick(
       excludeUsed: z.boolean(),
     })
     .safeParse(input);
-  if (!parsed.success) return { ok: false, error: "Ma'lumot noto'g'ri" };
+  if (!parsed.success) return { ok: false, error: msg("Ma'lumot noto'g'ri") };
   const item = await pickOneReplacement(ctx.user.id, ctx.testId, parsed.data);
   if (item === "FORBIDDEN") return { ok: false, error: errorOf(FORBIDDEN) };
   return { ok: true, item };

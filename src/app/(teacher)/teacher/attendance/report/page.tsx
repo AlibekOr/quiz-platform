@@ -2,8 +2,12 @@ import type { Metadata } from "next";
 import { AttendanceReportPage } from "@/components/attendance/attendance-report-page";
 import { getAttendanceReportPage } from "@/lib/attendance-data";
 import { requireTeacherScope } from "@/lib/auth/staff";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Davomat hisoboti" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Davomat hisoboti") };
+}
 
 function param(value: string | string[] | undefined): string {
   return (Array.isArray(value) ? value[0] : value)?.trim() ?? "";

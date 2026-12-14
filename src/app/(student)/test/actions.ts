@@ -13,6 +13,7 @@ import { db } from "@/lib/db";
 import { isWithinDeadline, shuffle } from "@/lib/grading";
 import { tabLeaveOutcome } from "@/lib/tests/integrity";
 import { attemptDeadline, openTestWhere } from "@/lib/tests/schedule";
+import { msg } from "@/lib/i18n/locale";
 
 const idSchema = z.string().min(1).max(64);
 
@@ -20,7 +21,10 @@ export async function startAttempt(testId: string): Promise<ActionResult> {
   const student = await requireStudent();
   const id = idSchema.parse(testId);
   if (!student.groupId)
-    return { ok: false, error: "Siz hech qaysi guruhga biriktirilmagansiz" };
+    return {
+      ok: false,
+      error: msg("Siz hech qaysi guruhga biriktirilmagansiz"),
+    };
   const groupId = student.groupId;
 
   await finalizeExpiredAttempts({ testId: id, userId: student.id });
@@ -48,7 +52,7 @@ export async function startAttempt(testId: string): Promise<ActionResult> {
     if (!test || test.questions.length === 0)
       return {
         ok: false,
-        error: "Test topilmadi yoki hozir ochiq emas",
+        error: msg("Test topilmadi yoki hozir ochiq emas"),
       } as const;
 
     const attempts = await tx.attempt.findMany({
@@ -58,7 +62,10 @@ export async function startAttempt(testId: string): Promise<ActionResult> {
     if (attempts.some((a) => a.status === "IN_PROGRESS"))
       return { ok: true } as const;
     if (attempts.length > 0 && !test.allowRetake)
-      return { ok: false, error: "Bu testni qayta ishlab bo'lmaydi" } as const;
+      return {
+        ok: false,
+        error: msg("Bu testni qayta ishlab bo'lmaydi"),
+      } as const;
 
     const ids = test.questions.map((q) => q.id);
     await tx.attempt.create({
@@ -92,7 +99,7 @@ export type SaveAnswerResult =
 
 const ATTEMPT_MISSING = {
   ok: false,
-  error: "Urinish bekor qilingan",
+  error: msg("Urinish bekor qilingan"),
   missing: true,
 } as const;
 
@@ -109,7 +116,7 @@ export async function saveAnswer(
       optionIds: z.array(idSchema).max(10),
     })
     .safeParse({ attemptId, questionId, optionIds });
-  if (!parsed.success) return { ok: false, error: "Noto'g'ri so'rov" };
+  if (!parsed.success) return { ok: false, error: msg("Noto'g'ri so'rov") };
   const data = parsed.data;
 
   const attempt = await db.attempt.findFirst({
@@ -122,14 +129,14 @@ export async function saveAnswer(
     where: { id: data.questionId, testId: attempt.testId },
     select: { type: true, options: { select: { id: true } } },
   });
-  if (!question) return { ok: false, error: "Savol topilmadi" };
+  if (!question) return { ok: false, error: msg("Savol topilmadi") };
 
   const selected = [...new Set(data.optionIds)];
   const valid = new Set(question.options.map((o) => o.id));
   if (selected.some((o) => !valid.has(o)))
-    return { ok: false, error: "Noto'g'ri variant" };
+    return { ok: false, error: msg("Noto'g'ri variant") };
   if (question.type === "SINGLE" && selected.length > 1)
-    return { ok: false, error: "Faqat bitta variant tanlanadi" };
+    return { ok: false, error: msg("Faqat bitta variant tanlanadi") };
 
   return db.$transaction(async (tx): Promise<SaveAnswerResult> => {
     // finalizeAttempt bilan navbat: holat qulf ostida qayta tekshiriladi
@@ -140,9 +147,9 @@ export async function saveAnswer(
     });
     if (!current) return ATTEMPT_MISSING;
     if (current.status !== "IN_PROGRESS")
-      return { ok: false, error: "Test yakunlangan", expired: true };
+      return { ok: false, error: msg("Test yakunlangan"), expired: true };
     if (!isWithinDeadline(current.deadlineAt, new Date()))
-      return { ok: false, error: "Vaqt tugadi", expired: true };
+      return { ok: false, error: msg("Vaqt tugadi"), expired: true };
 
     await tx.answer.upsert({
       where: {
@@ -182,14 +189,15 @@ export async function reportTabLeave(
 ): Promise<TabLeaveResult> {
   const student = await requireStudent();
   const parsed = idSchema.safeParse(attemptId);
-  if (!parsed.success) return { ok: false, error: "Noto'g'ri so'rov" };
+  if (!parsed.success) return { ok: false, error: msg("Noto'g'ri so'rov") };
   const id = parsed.data;
 
   const owned = await db.attempt.findFirst({
     where: { id, userId: student.id },
     select: { id: true },
   });
-  if (!owned) return { ok: false, error: "Urinish topilmadi", ended: true };
+  if (!owned)
+    return { ok: false, error: msg("Urinish topilmadi"), ended: true };
 
   return db.$transaction(async (tx): Promise<TabLeaveResult> => {
     await lockAttempt(tx, id);
@@ -198,10 +206,10 @@ export async function reportTabLeave(
       select: { status: true, deadlineAt: true, tabLeaves: true },
     });
     if (!current || current.status !== "IN_PROGRESS")
-      return { ok: false, error: "Test yakunlangan", ended: true };
+      return { ok: false, error: msg("Test yakunlangan"), ended: true };
     // Vaqt tugagan bo'lsa chiqish hisoblanmaydi: urinish EXPIRED bo'lib yopiladi
     if (!isWithinDeadline(current.deadlineAt, new Date()))
-      return { ok: false, error: "Vaqt tugadi", ended: true };
+      return { ok: false, error: msg("Vaqt tugadi"), ended: true };
 
     const leaves = current.tabLeaves + 1;
     const { close, remaining } = tabLeaveOutcome(leaves);

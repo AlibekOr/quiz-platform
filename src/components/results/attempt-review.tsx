@@ -1,6 +1,7 @@
 import { CheckIcon, XIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
+import { getT } from "@/lib/i18n/server";
 
 export type ReviewQuestion = {
   id: string;
@@ -11,7 +12,7 @@ export type ReviewQuestion = {
 };
 
 /** Savollar bo'yicha tahlil: tanlangan va to'g'ri variantlar. Faqat yakunlangan urinish uchun */
-export function AttemptReview({
+export async function AttemptReview({
   questions,
   selectedLabel,
 }: {
@@ -19,6 +20,7 @@ export function AttemptReview({
   /** Tanlangan variant yonidagi yozuv: "sizning javobingiz" / "o'quvchi javobi" */
   selectedLabel: string;
 }) {
+  const t = await getT();
   return (
     <ol className="flex flex-col gap-3">
       {questions.map((q, i) => {
@@ -29,11 +31,11 @@ export function AttemptReview({
             <div className="flex flex-wrap items-center gap-2 text-sm">
               <span className="font-medium">{i + 1}.</span>
               {correct ? (
-                <Badge>To&apos;g&apos;ri · +{q.points}</Badge>
+                <Badge>{t("To'g'ri · +{n}", { n: q.points })}</Badge>
               ) : selected.size === 0 ? (
-                <Badge variant="secondary">Javob berilmagan</Badge>
+                <Badge variant="secondary">{t("Javob berilmagan")}</Badge>
               ) : (
-                <Badge variant="destructive">Noto&apos;g&apos;ri</Badge>
+                <Badge variant="destructive">{t("Noto'g'ri")}</Badge>
               )}
             </div>
             <p className="break-words whitespace-pre-wrap">{q.text}</p>
@@ -61,12 +63,12 @@ export function AttemptReview({
                   {o.isCorrect ? (
                     <CheckIcon
                       className="size-4 shrink-0"
-                      aria-label="To'g'ri javob"
+                      aria-label={t("To'g'ri javob")}
                     />
                   ) : selected.has(o.id) ? (
                     <XIcon
                       className="text-destructive size-4 shrink-0"
-                      aria-label="Noto'g'ri"
+                      aria-label={t("Noto'g'ri")}
                     />
                   ) : null}
                 </li>

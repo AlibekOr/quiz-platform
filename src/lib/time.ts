@@ -1,4 +1,5 @@
 // Barcha sana/vaqt hisoblari shu yerda. Vaqt zonasi har doim Asia/Tashkent (CLAUDE.md, 9-qoida)
+import { msg } from "./i18n/locale";
 
 export const TIME_ZONE = "Asia/Tashkent";
 
@@ -119,53 +120,60 @@ export function formatDate(date: DateStr): string {
   return `${date.slice(8, 10)}.${date.slice(5, 7)}.${date.slice(0, 4)}`;
 }
 
+// Kun va oy nomlari o'zbekcha; boshqa tilda ko'rsatish uchun funksiyalarga `t` beriladi
+type Translate = (key: string) => string;
+const same: Translate = (key) => key;
+
 export const WEEKDAYS = [
-  { value: 1, short: "Du", long: "Dushanba" },
-  { value: 2, short: "Se", long: "Seshanba" },
-  { value: 3, short: "Cho", long: "Chorshanba" },
-  { value: 4, short: "Pa", long: "Payshanba" },
-  { value: 5, short: "Ju", long: "Juma" },
-  { value: 6, short: "Sha", long: "Shanba" },
-  { value: 7, short: "Ya", long: "Yakshanba" },
+  { value: 1, short: msg("Du"), long: msg("Dushanba") },
+  { value: 2, short: msg("Se"), long: msg("Seshanba") },
+  { value: 3, short: msg("Cho"), long: msg("Chorshanba") },
+  { value: 4, short: msg("Pa"), long: msg("Payshanba") },
+  { value: 5, short: msg("Ju"), long: msg("Juma") },
+  { value: 6, short: msg("Sha"), long: msg("Shanba") },
+  { value: 7, short: msg("Ya"), long: msg("Yakshanba") },
 ] as const;
 
-export function weekdayShort(weekday: number): string {
-  return WEEKDAYS[weekday - 1]?.short ?? "?";
+export function weekdayShort(weekday: number, t: Translate = same): string {
+  const day = WEEKDAYS[weekday - 1];
+  return day ? t(day.short) : "?";
 }
 
-export function weekdayLong(weekday: number): string {
-  return WEEKDAYS[weekday - 1]?.long ?? "?";
+export function weekdayLong(weekday: number, t: Translate = same): string {
+  const day = WEEKDAYS[weekday - 1];
+  return day ? t(day.long) : "?";
 }
 
 /** Jadvalni qisqa ko'rinishda: "Du, Cho, Ju · 14:00–16:00"; vaqtlar har xil bo'lsa kunma-kun */
 export function formatSchedule(
   rows: readonly { weekday: number; startTime: string; endTime: string }[],
+  t: Translate = same,
 ): string {
   if (rows.length === 0) return "";
   const sorted = [...rows].sort((a, b) => a.weekday - b.weekday);
   const times = new Set(sorted.map((r) => `${r.startTime}–${r.endTime}`));
   if (times.size === 1) {
-    return `${sorted.map((r) => weekdayShort(r.weekday)).join(", ")} · ${[...times][0]}`;
+    return `${sorted.map((r) => weekdayShort(r.weekday, t)).join(", ")} · ${[...times][0]}`;
   }
   return sorted
-    .map((r) => `${weekdayShort(r.weekday)} ${r.startTime}–${r.endTime}`)
+    .map((r) => `${weekdayShort(r.weekday, t)} ${r.startTime}–${r.endTime}`)
     .join(", ");
 }
 
 export const MONTHS = [
-  "Yanvar",
-  "Fevral",
-  "Mart",
-  "Aprel",
-  "May",
-  "Iyun",
-  "Iyul",
-  "Avgust",
-  "Sentabr",
-  "Oktabr",
-  "Noyabr",
-  "Dekabr",
-] as const;
+  msg("Yanvar"),
+  msg("Fevral"),
+  msg("Mart"),
+  msg("Aprel"),
+  msg("May"),
+  msg("Iyun"),
+  msg("Iyul"),
+  msg("Avgust"),
+  msg("Sentabr"),
+  msg("Oktabr"),
+  msg("Noyabr"),
+  msg("Dekabr"),
+];
 
 /**
  * Jadval bo'yicha `after` dan keyingi birinchi dars kuni (uyga vazifaning default muddati).
@@ -183,9 +191,10 @@ export function nextLessonDate(
 }
 
 /** "2026-10" -> "Oktabr 2026" */
-export function formatMonth(month: string): string {
+export function formatMonth(month: string, t: Translate = same): string {
   const [y, m] = month.split("-").map(Number);
-  return `${MONTHS[m - 1] ?? "?"} ${y}`;
+  const name = MONTHS[m - 1];
+  return `${name ? t(name) : "?"} ${y}`;
 }
 
 /** "2026-10", -1 -> "2026-09" (yil chegarasidan o'tadi) */
@@ -240,11 +249,15 @@ export function toLocalDateTime(date: Date): string {
  * Yaqin lahzani qisqa yozadi: bugun bo'lsa "10:00", bo'lmasa "Shanba, 18.10 · 10:00",
  * boshqa yil bo'lsa "18.10.2027 · 10:00"
  */
-export function formatMoment(date: Date, now: Date = new Date()): string {
+export function formatMoment(
+  date: Date,
+  now: Date = new Date(),
+  t: Translate = same,
+): string {
   const [day, time] = toLocalDateTime(date).split("T");
   const today = todayInTashkent(now);
   if (day === today) return time;
   if (day.slice(0, 4) !== today.slice(0, 4))
     return `${formatDate(day)} · ${time}`;
-  return `${weekdayLong(weekdayOf(day))}, ${formatDayMonth(day)} · ${time}`;
+  return `${weekdayLong(weekdayOf(day), t)}, ${formatDayMonth(day)} · ${time}`;
 }

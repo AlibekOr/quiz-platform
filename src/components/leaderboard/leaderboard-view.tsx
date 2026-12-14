@@ -6,6 +6,8 @@ import type { SemesterLeaderboardEntry } from "@/lib/semester-leaderboard";
 import { formatDuration } from "@/lib/time";
 import { cn } from "@/lib/utils";
 import { LeaderboardGroupSelect } from "./group-select";
+import type { TFunction } from "@/lib/i18n/locale";
+import { getT } from "@/lib/i18n/server";
 
 const MEDALS = ["🥇", "🥈", "🥉"];
 
@@ -13,7 +15,7 @@ const MEDALS = ["🥇", "🥈", "🥉"];
  * Reyting: "Mening guruhim" / "Umumiy" tablari, xodimga guruh tanlagich.
  * Test reytingi — ball va vaqt; bosh reyting — joriy semestr jami bali
  */
-export function LeaderboardView({
+export async function LeaderboardView({
   data,
   basePath,
   isTeacher,
@@ -28,35 +30,39 @@ export function LeaderboardView({
   /** O'qituvchi uchun guruh tanlagich */
   groups: { id: string; name: string }[];
 }) {
+  const t = await getT();
   const { scope } = data;
   const showGroup = scope === "all";
   const showPercent = isAdmin && scope === "all";
 
   // O'quvchining "Umumiy"i — faqat o'z o'qituvchisining guruhlari (ROLES.md §7)
   const tabs = [
-    { scope: "group", label: isTeacher ? "Guruh" : "Mening guruhim" },
-    { scope: "all", label: isTeacher ? "Umumiy" : "O'qituvchim guruhlari" },
+    { scope: "group", label: isTeacher ? t("Guruh") : t("Mening guruhim") },
+    {
+      scope: "all",
+      label: isTeacher ? t("Umumiy") : t("O'qituvchim guruhlari"),
+    },
   ] as const;
 
   return (
     <div className="flex flex-col gap-4">
       <div className="flex flex-wrap items-center gap-3">
         <nav
-          aria-label="Reyting turi"
+          aria-label={t("Reyting turi")}
           className="inline-flex rounded-lg border p-1"
         >
-          {tabs.map((t) => (
+          {tabs.map((tab) => (
             <Link
               prefetch={false}
-              key={t.scope}
-              href={`${basePath}?scope=${t.scope}${t.scope === "group" && isTeacher && data.group ? `&groupId=${data.group.id}` : ""}`}
-              aria-current={scope === t.scope ? "page" : undefined}
+              key={tab.scope}
+              href={`${basePath}?scope=${tab.scope}${tab.scope === "group" && isTeacher && data.group ? `&groupId=${data.group.id}` : ""}`}
+              aria-current={scope === tab.scope ? "page" : undefined}
               className={cn(
                 "text-muted-foreground rounded-md px-4 py-1.5 text-sm font-medium transition-colors",
-                scope === t.scope && "bg-primary text-primary-foreground",
+                scope === tab.scope && "bg-primary text-primary-foreground",
               )}
             >
-              {t.label}
+              {tab.label}
             </Link>
           ))}
         </nav>
@@ -73,24 +79,25 @@ export function LeaderboardView({
       {scope === "group" && !data.group ? (
         <p className="text-muted-foreground">
           {isTeacher
-            ? "Guruhlar yo'q."
-            : "Siz hali guruhga biriktirilmagansiz."}
+            ? t("Guruhlar yo'q.")
+            : t("Siz hali guruhga biriktirilmagansiz.")}
         </p>
       ) : data.board.entries.length === 0 ? (
         <p className="text-muted-foreground">
           {data.kind === "semester"
-            ? "Bu guruhda joriy semestr yo'q yoki hali ball qo'yilmagan."
-            : "Hali natijalar yo'q."}
+            ? t("Bu guruhda joriy semestr yo'q yoki hali ball qo'yilmagan.")
+            : t("Hali natijalar yo'q.")}
         </p>
       ) : data.kind !== "semester" ? (
         <BoardTable
           showGroup={showGroup}
           entries={data.board.entries}
           me={data.board.me}
+          t={t}
           valueHeaders={
             data.kind === "tests"
-              ? ["Ball", "Testlar", "Vaqt"]
-              : ["Ball", "Vaqt"]
+              ? [t("Ball"), t("Testlar"), t("Vaqt")]
+              : [t("Ball"), t("Vaqt")]
           }
           values={(e: LeaderboardEntry) =>
             data.kind === "tests"
@@ -107,10 +114,11 @@ export function LeaderboardView({
           showGroup={showGroup}
           entries={data.board.entries}
           me={data.board.me}
+          t={t}
           valueHeaders={
             showPercent
-              ? ["To'plagan", "Jarima", "Jami", "%"]
-              : ["To'plagan", "Jarima", "Jami"]
+              ? [t("To'plagan"), t("Jarima"), t("Jami"), "%"]
+              : [t("To'plagan"), t("Jarima"), t("Jami")]
           }
           values={(e: SemesterLeaderboardEntry) => [
             formatPoints(e.earned),
@@ -124,14 +132,21 @@ export function LeaderboardView({
       )}
       <p className="text-muted-foreground text-xs">
         {data.kind === "test"
-          ? "Faqat birinchi urinish hisobga olinadi. Teng ball bo'lsa, kamroq vaqt sarflagan yuqorida."
+          ? t(
+              "Faqat birinchi urinish hisobga olinadi. Teng ball bo'lsa, kamroq vaqt sarflagan yuqorida.",
+            )
           : data.kind === "tests"
-            ? "Barcha testlardagi birinchi urinish ballari yig'indisi. Teng bo'lsa, umumiy vaqt kamrog'i yuqorida."
-            : "To'plagan — uyga vazifa, amaliy, og'zaki va bonus ballari; Jarima — qo'yilgan jarimalar (uyga vazifa bajarilmagan, darsga sababsiz kelmagan va boshqalar); Jami — to'plagandan jarima ayirilgani. Har guruh o'zining joriy semestri bo'yicha."}
+            ? t(
+                "Barcha testlardagi birinchi urinish ballari yig'indisi. Teng bo'lsa, umumiy vaqt kamrog'i yuqorida.",
+              )
+            : t(
+                "To'plagan — uyga vazifa, amaliy, og'zaki va bonus ballari; Jarima — qo'yilgan jarimalar (uyga vazifa bajarilmagan, darsga sababsiz kelmagan va boshqalar); Jami — to'plagandan jarima ayirilgani. Har guruh o'zining joriy semestri bo'yicha.",
+              )}
         {data.kind === "semester" &&
           [...data.board.entries, data.board.me].some((e) => e?.belowNorm) &&
-          " Semestrning oxirgi 2 haftasida o'tish balidan past bo'lganlar qizil va ro'yxat oxirida."}
-        {data.board.total > 0 && ` Jami: ${data.board.total} ta o'quvchi.`}
+          ` ${t("Semestrning oxirgi 2 haftasida o'tish balidan past bo'lganlar qizil va ro'yxat oxirida.")}`}
+        {data.board.total > 0 &&
+          ` ${t("Jami: {n} ta o'quvchi.", { n: data.board.total })}`}
       </p>
     </div>
   );
@@ -152,10 +167,12 @@ function BoardTable<E extends BaseEntry>({
   values,
   danger,
   strongLast = false,
+  t,
 }: {
   entries: E[];
   me: E | null;
   showGroup: boolean;
+  t: TFunction;
   valueHeaders: string[];
   values: (entry: E) => string[];
   /** Qizil qator (normativdan past) */
@@ -170,11 +187,11 @@ function BoardTable<E extends BaseEntry>({
       <table className="w-full text-sm">
         <thead>
           <tr className="bg-muted/50 border-b text-left">
-            <th className="w-16 px-3 py-2 font-medium">O&apos;rin</th>
-            <th className="px-3 py-2 font-medium">Ism</th>
+            <th className="w-16 px-3 py-2 font-medium">{t("O'rin")}</th>
+            <th className="px-3 py-2 font-medium">{t("Ism")}</th>
             {showGroup && (
               <th className="hidden px-3 py-2 font-medium sm:table-cell">
-                Guruh
+                {t("Guruh")}
               </th>
             )}
             {valueHeaders.map((h) => (
@@ -214,7 +231,8 @@ function BoardTable<E extends BaseEntry>({
               values={values(me)}
               danger={danger?.(me) ?? false}
               strongLast={strongLast}
-              prefix="Siz: "
+              prefix={`${t("Siz")}: `}
+              placeSuffix={t("-o'rin")}
             />
           </tfoot>
         )}
@@ -231,6 +249,7 @@ function Row({
   danger,
   strongLast,
   prefix,
+  placeSuffix = "",
 }: {
   entry: BaseEntry;
   me: boolean;
@@ -239,6 +258,8 @@ function Row({
   danger: boolean;
   strongLast: boolean;
   prefix?: string;
+  /** "-o'rin" (faqat "Siz: 12-o'rin" qatorida) */
+  placeSuffix?: string;
 }) {
   return (
     <tr
@@ -257,7 +278,7 @@ function Row({
             <span aria-hidden>{MEDALS[entry.rank - 1]}</span> {entry.rank}
           </span>
         ) : (
-          `${entry.rank}${prefix ? "-o'rin" : ""}`
+          `${entry.rank}${placeSuffix}`
         )}
       </td>
       <td className="px-3 py-2">

@@ -3,8 +3,12 @@ import Link from "next/link";
 import { RegionsSection } from "@/components/teacher/managers/regions-section";
 import { requireAdmin } from "@/lib/auth/guards";
 import { db } from "@/lib/db";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Regionlar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Regionlar") };
+}
 
 // Regionlar: qo'shish va nomini o'zgartirish (faqat ADMIN; action'lar — admin/actions.ts)
 export default async function RegionsPage() {

@@ -344,7 +344,9 @@ export async function copySharedTest(
     select: {
       id: true,
       title: true,
+      titleRu: true,
       description: true,
+      descriptionRu: true,
       durationMin: true,
       allowRetake: true,
       showAnswers: true,
@@ -354,12 +356,13 @@ export async function copySharedTest(
         orderBy: { order: "asc" },
         select: {
           text: true,
+          textRu: true,
           type: true,
           points: true,
           order: true,
           options: {
             orderBy: { order: "asc" },
-            select: { text: true, isCorrect: true, order: true },
+            select: { text: true, textRu: true, isCorrect: true, order: true },
           },
         },
       },

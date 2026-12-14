@@ -1,8 +1,9 @@
 import { z } from "zod";
+import { msg } from "@/lib/i18n/locale";
 
 // Telefon va Telegram: kiritilgan har xil yozuvlarni bitta formatga keltiradi (PLAN.md, 3-bosqich)
 
-const PHONE_HINT = "Telefon raqami noto'g'ri. Masalan: 90 123 45 67";
+const PHONE_HINT = msg("Telefon raqami noto'g'ri. Masalan: 90 123 45 67");
 
 /** "90 123 45 67", "901234567", "+998 90 ...", "998901234567" -> "+998901234567"; noto'g'ri bo'lsa null */
 export function normalizePhone(input: string): string | null {
@@ -64,7 +65,7 @@ export const optionalTelegramSchema = z
     if (!telegram) {
       ctx.addIssue({
         code: "custom",
-        message: "Telegram: @username yoki telefon raqami",
+        message: msg("Telegram: @username yoki telefon raqami"),
       });
       return z.NEVER;
     }
@@ -75,9 +76,9 @@ export const PARENT_RELATIONS = ["FATHER", "MOTHER", "OTHER"] as const;
 export type ParentRelation = (typeof PARENT_RELATIONS)[number];
 
 export const PARENT_RELATION_LABELS: Record<ParentRelation, string> = {
-  FATHER: "Ota",
-  MOTHER: "Ona",
-  OTHER: "Boshqa",
+  FATHER: msg("Ota"),
+  MOTHER: msg("Ona"),
+  OTHER: msg("Boshqa"),
 };
 
 /** Excel'dan: "ota" / "ona" / "boshqa" yoki FATHER / MOTHER / OTHER */
@@ -95,14 +96,14 @@ export function parseParentRelation(input: string): ParentRelation | null {
 export const studentProfileSchema = z.object({
   phone: optionalPhoneSchema,
   telegram: optionalTelegramSchema,
-  parentName: optionalText(100, "Ism 100 belgidan oshmasin"),
+  parentName: optionalText(100, msg("Ism 100 belgidan oshmasin")),
   parentRelation: z
     .enum(PARENT_RELATIONS)
     .or(z.literal(""))
     .nullish()
     .transform((v) => v || null),
   parentPhone: optionalPhoneSchema,
-  note: optionalText(1000, "Izoh 1000 belgidan oshmasin"),
+  note: optionalText(1000, msg("Izoh 1000 belgidan oshmasin")),
 });
 
 export type StudentProfileInput = z.input<typeof studentProfileSchema>;

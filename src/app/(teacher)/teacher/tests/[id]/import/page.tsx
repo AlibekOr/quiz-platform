@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import { TestImportView } from "@/components/staff/tests/test-import-view";
 import { requireTeacher } from "@/lib/auth/guards";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Savollarni import qilish" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Savollarni import qilish") };
+}
 
 // Umumiy ko'rinish: o'qituvchi va menejer (ruxsat va doira view ichida tekshiriladi)
 export default async function Page({

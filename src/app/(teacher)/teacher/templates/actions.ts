@@ -8,6 +8,7 @@ import { db } from "@/lib/db";
 import { isNotFound, isUniqueViolation } from "@/lib/prisma-errors";
 import { saveTemplate } from "@/lib/templates";
 import { templateSchema, type TemplateInput } from "@/lib/validators/grades";
+import { msg } from "@/lib/i18n/locale";
 
 // Baholash shablonlari (ROLES.md §5): faqat o'qituvchining o'ziniki. O'zgarish faqat KEYIN
 // yaratiladigan semestrlarga ta'sir qiladi — mavjud semestrlarda nusxa bor
@@ -16,7 +17,7 @@ const idSchema = z.string().min(1).max(64);
 
 const nameTaken: ActionResult = {
   ok: false,
-  error: "Maydonlarni tekshiring",
+  error: msg("Maydonlarni tekshiring"),
   fieldErrors: { name: ["Bunday nomli shablon bor"] },
 };
 
@@ -37,12 +38,12 @@ export async function saveTemplateAction(
     id &&
     (await db.gradingTemplate.count({ where: { id, ownerId: user.id } })) === 0
   )
-    return { ok: false, error: "Shablon topilmadi" };
+    return { ok: false, error: msg("Shablon topilmadi") };
   try {
     await saveTemplate(user.id, parsed.data, id);
   } catch (e) {
     if (isUniqueViolation(e)) return nameTaken;
-    if (isNotFound(e)) return { ok: false, error: "Shablon topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Shablon topilmadi") };
     throw e;
   }
   revalidate();
@@ -57,7 +58,7 @@ export async function deleteTemplate(
   const id = idSchema.parse(templateId);
   const count = await db.gradingTemplate.count({ where: { ownerId: user.id } });
   if (count <= 1)
-    return { ok: false, error: "Kamida bitta shablon qolishi kerak" };
+    return { ok: false, error: msg("Kamida bitta shablon qolishi kerak") };
   try {
     const deleted = await db.gradingTemplate.delete({
       where: { id, ownerId: user.id },
@@ -77,9 +78,9 @@ export async function deleteTemplate(
         });
     }
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Shablon topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Shablon topilmadi") };
     throw e;
   }
   revalidate();
-  return { ok: true, message: "Shablon o'chirildi" };
+  return { ok: true, message: msg("Shablon o'chirildi") };
 }

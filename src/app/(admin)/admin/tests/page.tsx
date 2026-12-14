@@ -10,8 +10,12 @@ import {
 import { requireAdmin } from "@/lib/auth/guards";
 import { db } from "@/lib/db";
 import { groupLabel } from "@/lib/group-label";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Testlar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Testlar") };
+}
 
 // ADMIN: barcha testlar (faqat ko'rish) — egasi, guruhlari, savollar va urinishlar soni
 export default async function AdminTestsPage() {

@@ -2,8 +2,12 @@ import type { Metadata } from "next";
 import { PenaltyTypesSection } from "@/components/teacher/penalties/penalty-types-section";
 import { requireTeacherScope } from "@/lib/auth/staff";
 import { db } from "@/lib/db";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Jarima shablonlari" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Jarima shablonlari") };
+}
 
 export default async function PenaltyTypesPage() {
   const { user } = await requireTeacherScope();

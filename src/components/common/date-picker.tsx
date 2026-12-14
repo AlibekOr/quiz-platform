@@ -29,6 +29,8 @@ import {
   type DateStr,
 } from "@/lib/time";
 import { cn } from "@/lib/utils";
+import { useT } from "@/lib/i18n/client";
+import type { TFunction } from "@/lib/i18n/locale";
 
 // Sana tanlash: kalendar oynasi (oy, qo'lda kiritish, "Bugun", "Bekor qilish" / "Tanlash").
 // Kunlar ustuni qat'iy kenglikda (repeat(7,2.5rem)) — Safari'da ham 7 ustun bo'lib turadi.
@@ -48,8 +50,9 @@ export const PICKER_TRIGGER_CLASS =
   "border-input focus-visible:border-ring focus-visible:ring-ring/50 data-invalid:border-destructive data-invalid:ring-destructive/20 dark:bg-input/30 dark:data-invalid:border-destructive/50 dark:data-invalid:ring-destructive/40 flex h-8 w-full min-w-0 cursor-pointer items-center gap-2 rounded-lg border bg-transparent px-2.5 text-left text-base font-medium tabular-nums transition-colors outline-none hover:bg-muted/50 focus-visible:ring-3 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 data-invalid:ring-3 md:text-sm";
 
 /** "2026-10-11" -> "11 okt 2026" (maydonda) */
-function formatShort(date: DateStr): string {
-  const month = MONTHS[Number(date.slice(5, 7)) - 1] ?? "?";
+function formatShort(date: DateStr, t: TFunction): string {
+  const name = MONTHS[Number(date.slice(5, 7)) - 1];
+  const month = name ? t(name) : "?";
   return `${Number(date.slice(8))} ${month.slice(0, 3).toLowerCase()} ${date.slice(0, 4)}`;
 }
 
@@ -69,7 +72,7 @@ export function DatePicker({
   onChange,
   min,
   max,
-  placeholder = "Sanani tanlang",
+  placeholder,
   clearable = false,
   className,
   invalid,
@@ -83,6 +86,7 @@ export function DatePicker({
   /** "Tozalash" tugmasi (ixtiyoriy maydonlar uchun) */
   clearable?: boolean;
 }) {
+  const t = useT();
   const today = todayInTashkent();
   const [open, setOpen] = useState(false);
   // Oyna ichidagi tanlov: "Tanlash" bosilgandagina onChange
@@ -144,7 +148,9 @@ export function DatePicker({
               !value && "text-muted-foreground font-normal",
             )}
           >
-            {value ? formatShort(value) : placeholder}
+            {value
+              ? formatShort(value, t)
+              : (placeholder ?? t("Sanani tanlang"))}
           </span>
         </PopoverTrigger>
         <PopoverContent
@@ -157,18 +163,20 @@ export function DatePicker({
               type="button"
               variant="ghost"
               size="icon-sm"
-              aria-label="Oldingi oy"
+              aria-label={t("Oldingi oy")}
               disabled={!!min && addMonths(view, -1) < min.slice(0, 7)}
               onClick={() => setView(addMonths(view, -1))}
             >
               <ChevronLeftIcon />
             </Button>
-            <span className="text-sm font-semibold">{formatMonth(view)}</span>
+            <span className="text-sm font-semibold">
+              {formatMonth(view, t)}
+            </span>
             <Button
               type="button"
               variant="ghost"
               size="icon-sm"
-              aria-label="Keyingi oy"
+              aria-label={t("Keyingi oy")}
               disabled={!!max && addMonths(view, 1) > max.slice(0, 7)}
               onClick={() => setView(addMonths(view, 1))}
             >
@@ -178,9 +186,9 @@ export function DatePicker({
 
           <div className="flex gap-2">
             <Input
-              aria-label="Sana (kk/oo/yyyy)"
+              aria-label={t("Sana (kk/oo/yyyy)")}
               inputMode="numeric"
-              placeholder="kk/oo/yyyy"
+              placeholder={t("kk/oo/yyyy")}
               value={text}
               aria-invalid={textInvalid || undefined}
               onChange={(e) => typed(e.target.value)}
@@ -199,7 +207,7 @@ export function DatePicker({
               disabled={!inRange(today, min, max)}
               onClick={() => select(today)}
             >
-              Bugun
+              {t("Bugun")}
             </Button>
           </div>
 
@@ -213,7 +221,7 @@ export function DatePicker({
                 key={w.value}
                 className="text-muted-foreground py-1 text-xs font-medium"
               >
-                {w.short}
+                {t(w.short)}
               </span>
             ))}
             {calendarDays(view).map((d) => {
@@ -225,7 +233,7 @@ export function DatePicker({
                   type="button"
                   disabled={!inRange(d, min, max)}
                   onClick={() => select(d)}
-                  aria-label={formatShort(d)}
+                  aria-label={formatShort(d, t)}
                   aria-pressed={selected}
                   style={{ width: 36, height: 36 }}
                   className={cn(
@@ -257,7 +265,7 @@ export function DatePicker({
               className="h-9 font-semibold"
               onClick={() => setOpen(false)}
             >
-              Bekor qilish
+              {t("Bekor qilish")}
             </Button>
             <Button
               type="button"
@@ -265,7 +273,7 @@ export function DatePicker({
               disabled={!draft || !inRange(draft, min, max)}
               onClick={apply}
             >
-              Tanlash
+              {t("Tanlash")}
             </Button>
           </div>
         </PopoverContent>
@@ -273,7 +281,7 @@ export function DatePicker({
       {clearable && value && !disabled && (
         <button
           type="button"
-          aria-label="Tozalash"
+          aria-label={t("Tozalash")}
           onClick={() => onChange("")}
           className="text-muted-foreground hover:text-foreground absolute top-1/2 right-2 -translate-y-1/2 rounded p-0.5"
         >
@@ -302,6 +310,7 @@ export function MonthPicker({
   /** "2026-10" */
   max?: string;
 }) {
+  const t = useT();
   const current = value || todayInTashkent().slice(0, 7);
   const [year, month] = current.split("-");
   const maxYear = Number((max ?? current).slice(0, 4));
@@ -319,7 +328,7 @@ export function MonthPicker({
   return (
     <div className={cn("flex gap-2", className)}>
       <NativeSelect
-        aria-label={`${props["aria-label"] ?? "Oy"}: oy`}
+        aria-label={`${props["aria-label"] ?? t("Oy")}: ${t("oy")}`}
         id={props.id}
         value={month}
         disabled={disabled}
@@ -334,13 +343,13 @@ export function MonthPicker({
               value={m}
               disabled={!!max && `${year}-${m}` > max}
             >
-              {name}
+              {t(name)}
             </NativeSelectOption>
           );
         })}
       </NativeSelect>
       <NativeSelect
-        aria-label={`${props["aria-label"] ?? "Oy"}: yil`}
+        aria-label={`${props["aria-label"] ?? t("Oy")}: ${t("yil")}`}
         value={year}
         disabled={disabled}
         onChange={(e) => update(e.target.value, month)}

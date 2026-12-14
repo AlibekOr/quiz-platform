@@ -8,6 +8,7 @@ import {
 } from "@/lib/auth/scope";
 import { db } from "@/lib/db";
 import { isUniqueViolation } from "@/lib/prisma-errors";
+import { msg } from "@/lib/i18n/locale";
 
 // O'chirish so'rovlari (PLAN.md, 13-bosqich; ROLES.md). Menejer o'quvchini o'chira olmaydi —
 // faqat so'raydi; so'rov o'quvchi guruhining o'qituvchisiga boradi (uning doirasida ko'rinadi),
@@ -16,7 +17,7 @@ import { isUniqueViolation } from "@/lib/prisma-errors";
 
 const ALREADY_PENDING: ActionResult = {
   ok: false,
-  error: "Bu o'quvchi uchun so'rov allaqachon kutilmoqda",
+  error: msg("Bu o'quvchi uchun so'rov allaqachon kutilmoqda"),
 };
 
 export async function requestDeletion(
@@ -40,7 +41,7 @@ export async function requestDeletion(
     if (isUniqueViolation(e)) return ALREADY_PENDING;
     throw e;
   }
-  return { ok: true, message: "O'chirish so'rovi yuborildi" };
+  return { ok: true, message: msg("O'chirish so'rovi yuborildi") };
 }
 
 /**
@@ -56,7 +57,7 @@ export async function decideDeletionRequest(
   if (!decision.approve && !decision.note)
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: { note: ["Rad etish sababini yozing"] },
     };
 
@@ -64,12 +65,12 @@ export async function decideDeletionRequest(
     where: { id: requestId },
     select: { status: true, studentId: true },
   });
-  if (!request) return { ok: false, error: "So'rov topilmadi" };
+  if (!request) return { ok: false, error: msg("So'rov topilmadi") };
   // Boshqa o'qituvchining o'quvchisi haqidagi so'rov
   if (!(await canAccessStudent(await getScope(actor), request.studentId)))
     return FORBIDDEN;
   if (request.status !== "PENDING")
-    return { ok: false, error: "So'rov allaqachon hal qilingan" };
+    return { ok: false, error: msg("So'rov allaqachon hal qilingan") };
 
   const now = new Date();
   const decided = await db.$transaction(async (tx) => {
@@ -91,7 +92,8 @@ export async function decideDeletionRequest(
     }
     return count === 1;
   });
-  if (!decided) return { ok: false, error: "So'rov allaqachon hal qilingan" };
+  if (!decided)
+    return { ok: false, error: msg("So'rov allaqachon hal qilingan") };
   return {
     ok: true,
     message: decision.approve

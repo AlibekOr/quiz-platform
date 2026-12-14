@@ -13,8 +13,12 @@ import { homeworkStatus } from "@/lib/homework";
 import { departureLabel } from "@/lib/memberships";
 import { formatPhone } from "@/lib/students/format";
 import { formatDate, fromDbDate, todayInTashkent } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Ball qo'yish" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Ball qo'yish") };
+}
 
 export default async function AssignmentGradesPage({
   params,

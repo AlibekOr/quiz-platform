@@ -17,8 +17,12 @@ import {
   weekdayLong,
   weekdayOf,
 } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Davomat belgilash" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Davomat belgilash") };
+}
 
 export default async function AttendanceSheetPage({
   params,

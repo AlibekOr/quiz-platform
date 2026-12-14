@@ -12,6 +12,7 @@ import {
   attendanceFormSchema,
   type AttendanceFormInput,
 } from "@/lib/validators/attendance";
+import { msg } from "@/lib/i18n/locale";
 
 const idSchema = z.string().min(1).max(64);
 
@@ -23,11 +24,11 @@ export async function saveAttendance(
   const { user: teacher, scope } = await requireTeacherScope();
   const gid = idSchema.parse(groupId);
   if (!canAccessGroup(scope, gid)) return FORBIDDEN;
-  if (!isValidDateStr(date)) return { ok: false, error: "Sana noto'g'ri" };
+  if (!isValidDateStr(date)) return { ok: false, error: msg("Sana noto'g'ri") };
   if (date > todayInTashkent())
     return {
       ok: false,
-      error: "Kelajakdagi sana uchun davomat belgilab bo'lmaydi",
+      error: msg("Kelajakdagi sana uchun davomat belgilab bo'lmaydi"),
     };
 
   const parsed = attendanceFormSchema.safeParse(input);
@@ -45,7 +46,7 @@ export async function saveAttendance(
     where: { id: gid },
     select: { id: true },
   });
-  if (!group) return { ok: false, error: "Guruh topilmadi" };
+  if (!group) return { ok: false, error: msg("Guruh topilmadi") };
 
   // Faqat hozir guruhda turgan va o'sha kuni a'zo bo'lganlar yoki shu darsda yozuvi borlar
   // (guruhdan ketganlar varaqda ko'rinmaydi, ularning eski yozuvlari o'zgarmaydi)
@@ -75,8 +76,9 @@ export async function saveAttendance(
   if (records.some((r) => !allowed.has(r.studentId))) {
     return {
       ok: false,
-      error:
+      error: msg(
         "Ro'yxatda guruhga tegishli bo'lmagan o'quvchi bor. Sahifani yangilang",
+      ),
     };
   }
 
@@ -132,5 +134,5 @@ export async function saveAttendance(
   revalidatePath("/teacher/attendance/report");
   revalidatePath("/teacher/grades");
   revalidatePath("/grades");
-  return { ok: true, message: "Davomat saqlandi" };
+  return { ok: true, message: msg("Davomat saqlandi") };
 }

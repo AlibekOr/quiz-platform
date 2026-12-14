@@ -19,6 +19,7 @@ import {
 import { getTestAccess } from "@/lib/tests/access";
 import { toDbDate, todayInTashkent } from "@/lib/time";
 import { leaderboardQuerySchema } from "@/lib/validators/leaderboard";
+import { msg } from "@/lib/i18n/locale";
 
 export type LeaderboardScope = "group" | "all";
 
@@ -32,7 +33,11 @@ export type ResolvedLeaderboard = {
   /** "Mening guruhim"/tanlangan guruh; scope=all bo'lsa null */
   group: { id: string; name: string } | null;
 } & (
-  | { kind: "test"; test: { id: string; title: string }; board: Leaderboard }
+  | {
+      kind: "test";
+      test: { id: string; title: string; titleRu: string | null };
+      board: Leaderboard;
+    }
   | { kind: "tests"; test: null; board: Leaderboard }
   | { kind: "semester"; test: null; board: SemesterLeaderboard }
 );
@@ -109,17 +114,25 @@ export async function resolveLeaderboard(
     user.role === "ADMIN" || user.role === "TEACHER" || user.role === "MANAGER";
   const access = isStaff ? await getScope(user) : null;
 
-  let test: { id: string; title: string } | null = null;
+  let test: { id: string; title: string; titleRu: string | null } | null = null;
   if (query.testId) {
     const found = await db.test.findUnique({
       where: { id: query.testId },
-      select: { id: true, title: true, groups: { select: { id: true } } },
+      select: {
+        id: true,
+        title: true,
+        titleRu: true,
+        groups: { select: { id: true } },
+      },
     });
-    if (!found) return { error: "Test topilmadi", status: 404 };
+    if (!found) return { error: msg("Test topilmadi"), status: 404 };
     if (isStaff) {
       // Boshqa o'qituvchining testi — 403
       if (!(await getTestAccess(user, found.id)))
-        return { error: "Bu test reytingini ko'rib bo'lmaydi", status: 403 };
+        return {
+          error: msg("Bu test reytingini ko'rib bo'lmaydi"),
+          status: 403,
+        };
     } else if (!isStaff) {
       const assigned =
         user.groupId !== null &&
@@ -130,16 +143,19 @@ export async function resolveLeaderboard(
           where: { testId: found.id, userId: user.id },
         })) > 0;
       if (!attempted)
-        return { error: "Bu test reytingini ko'rib bo'lmaydi", status: 403 };
+        return {
+          error: msg("Bu test reytingini ko'rib bo'lmaydi"),
+          status: 403,
+        };
     }
-    test = { id: found.id, title: found.title };
+    test = { id: found.id, title: found.title, titleRu: found.titleRu };
   }
 
   let group: ResolvedLeaderboard["group"] = null;
   if (scope === "group") {
     const groupId = isStaff ? (query.groupId ?? null) : user.groupId;
     if (groupId && access && !canAccessGroup(access, groupId))
-      return { error: "Ruxsat yo'q", status: 403 };
+      return { error: msg("Ruxsat yo'q"), status: 403 };
     group = groupId
       ? await db.group.findUnique({
           where: { id: groupId },
@@ -149,7 +165,7 @@ export async function resolveLeaderboard(
         ? await defaultStaffGroup(access, !test && query.board !== "tests")
         : null;
     if (isStaff && groupId && !group)
-      return { error: "Guruh topilmadi", status: 404 };
+      return { error: msg("Guruh topilmadi"), status: 404 };
     // Guruhsiz o'quvchi (yoki guruhsiz menejer) uchun bo'sh
     if (!group)
       return test

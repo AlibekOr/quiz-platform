@@ -2,6 +2,7 @@ import type { NextRequest } from "next/server";
 import { z } from "zod";
 import { getCurrentUser } from "@/lib/auth/guards";
 import { buildStatsWorkbook, getTeacherStats } from "@/lib/admin-stats";
+import { msg } from "@/lib/i18n/locale";
 
 const XLSX =
   "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
@@ -16,9 +17,12 @@ const idParam = z
 export async function GET(request: NextRequest) {
   const user = await getCurrentUser();
   if (!user)
-    return Response.json({ error: "Avtorizatsiya kerak" }, { status: 401 });
+    return Response.json(
+      { error: msg("Avtorizatsiya kerak") },
+      { status: 401 },
+    );
   if (user.role !== "ADMIN")
-    return Response.json({ error: "Ruxsat yo'q" }, { status: 403 });
+    return Response.json({ error: msg("Ruxsat yo'q") }, { status: 403 });
   const search = request.nextUrl.searchParams;
   const rows = await getTeacherStats({
     regionId: idParam.parse(search.get("region")),

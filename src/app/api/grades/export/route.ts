@@ -4,6 +4,7 @@ import { getCurrentUser } from "@/lib/auth/guards";
 import { getScope, semesterGroupInScope } from "@/lib/auth/scope";
 import { getSemesterGrades } from "@/lib/grades-data";
 import { buildGradesWorkbook, gradesFileName } from "@/lib/grades-excel";
+import { msg } from "@/lib/i18n/locale";
 
 const XLSX =
   "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
@@ -13,9 +14,12 @@ const XLSX =
 export async function GET(request: NextRequest) {
   const user = await getCurrentUser();
   if (!user)
-    return Response.json({ error: "Avtorizatsiya kerak" }, { status: 401 });
+    return Response.json(
+      { error: msg("Avtorizatsiya kerak") },
+      { status: 401 },
+    );
   if (user.role !== "TEACHER" && user.role !== "ADMIN")
-    return Response.json({ error: "Ruxsat yo'q" }, { status: 403 });
+    return Response.json({ error: msg("Ruxsat yo'q") }, { status: 403 });
 
   const periodId = z
     .string()
@@ -23,14 +27,14 @@ export async function GET(request: NextRequest) {
     .max(64)
     .safeParse(request.nextUrl.searchParams.get("periodId"));
   if (!periodId.success)
-    return Response.json({ error: "periodId kerak" }, { status: 400 });
+    return Response.json({ error: msg("periodId kerak") }, { status: 400 });
 
   if (!(await semesterGroupInScope(await getScope(user), periodId.data)))
-    return Response.json({ error: "Ruxsat yo'q" }, { status: 403 });
+    return Response.json({ error: msg("Ruxsat yo'q") }, { status: 403 });
 
   const data = await getSemesterGrades(periodId.data);
   if (!data)
-    return Response.json({ error: "Semestr topilmadi" }, { status: 404 });
+    return Response.json({ error: msg("Semestr topilmadi") }, { status: 404 });
 
   const buffer = await buildGradesWorkbook(data);
   const filename = gradesFileName(data.semester.group.name, data.semester.name);

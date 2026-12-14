@@ -16,8 +16,12 @@ import { requireTeacherScope } from "@/lib/auth/staff";
 import { db } from "@/lib/db";
 import { getTeacherRegionOptions } from "@/lib/groups-data";
 import { formatSchedule } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Guruhlar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Guruhlar") };
+}
 
 export default async function GroupsPage() {
   const { user, scope } = await requireTeacherScope();

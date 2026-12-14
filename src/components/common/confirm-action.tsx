@@ -13,6 +13,7 @@ import {
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
+import { useT } from "@/lib/i18n/client";
 
 export function ConfirmAction({
   open,
@@ -31,6 +32,7 @@ export function ConfirmAction({
   destructive?: boolean;
   action: () => Promise<ActionResult>;
 }) {
+  const t = useT();
   const [pending, startTransition] = useTransition();
   const [error, setError] = useState<string>();
 
@@ -38,7 +40,7 @@ export function ConfirmAction({
     startTransition(async () => {
       const result = await action();
       if (result.ok) {
-        if (result.message) toast.success(result.message);
+        if (result.message) toast.success(t(result.message));
         setError(undefined);
         onOpenChange(false);
       } else {
@@ -62,11 +64,13 @@ export function ConfirmAction({
         </AlertDialogHeader>
         {error && (
           <p role="alert" className="text-destructive text-sm">
-            {error}
+            {t(error)}
           </p>
         )}
         <AlertDialogFooter>
-          <AlertDialogCancel disabled={pending}>Bekor qilish</AlertDialogCancel>
+          <AlertDialogCancel disabled={pending}>
+            {t("Bekor qilish")}
+          </AlertDialogCancel>
           <Button
             variant={destructive ? "destructive" : "default"}
             onClick={confirm}

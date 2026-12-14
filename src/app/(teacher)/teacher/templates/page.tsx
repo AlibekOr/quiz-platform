@@ -3,8 +3,12 @@ import { TemplatesSection } from "@/components/teacher/grades/templates-section"
 import { requireTeacherScope } from "@/lib/auth/staff";
 import { db } from "@/lib/db";
 import { ensureDefaultTemplate } from "@/lib/templates";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Baholash shablonlari" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Baholash shablonlari") };
+}
 
 // Sozlamalar → Baholash shablonlari: faqat o'qituvchining o'z shablonlari
 export default async function TemplatesPage() {

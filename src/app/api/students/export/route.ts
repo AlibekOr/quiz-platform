@@ -6,6 +6,7 @@ import { fileSafe } from "@/lib/format";
 import { buildStudentsWorkbook } from "@/lib/students/export";
 import { teacherProfileSelect } from "@/lib/students/profile-select";
 import { studentExportQuerySchema } from "@/lib/validators/student";
+import { msg } from "@/lib/i18n/locale";
 
 const XLSX =
   "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
@@ -15,20 +16,23 @@ const XLSX =
 export async function GET(request: NextRequest) {
   const user = await getCurrentUser();
   if (!user)
-    return Response.json({ error: "Avtorizatsiya kerak" }, { status: 401 });
+    return Response.json(
+      { error: msg("Avtorizatsiya kerak") },
+      { status: 401 },
+    );
   if (
     user.role !== "ADMIN" &&
     user.role !== "TEACHER" &&
     user.role !== "MANAGER"
   )
-    return Response.json({ error: "Ruxsat yo'q" }, { status: 403 });
+    return Response.json({ error: msg("Ruxsat yo'q") }, { status: 403 });
   const scope = await getScope(user);
 
   const query = studentExportQuerySchema.safeParse({
     groupId: request.nextUrl.searchParams.get("groupId"),
   });
   if (!query.success)
-    return Response.json({ error: "groupId noto'g'ri" }, { status: 400 });
+    return Response.json({ error: msg("groupId noto'g'ri") }, { status: 400 });
   const { groupId } = query.data;
   const group = groupId
     ? await db.group.findUnique({
@@ -37,9 +41,9 @@ export async function GET(request: NextRequest) {
       })
     : null;
   if (groupId && !group)
-    return Response.json({ error: "Guruh topilmadi" }, { status: 404 });
+    return Response.json({ error: msg("Guruh topilmadi") }, { status: 404 });
   if (groupId && !canAccessGroup(scope, groupId))
-    return Response.json({ error: "Ruxsat yo'q" }, { status: 403 });
+    return Response.json({ error: msg("Ruxsat yo'q") }, { status: 403 });
 
   const students = await db.user.findMany({
     where: {

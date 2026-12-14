@@ -1,10 +1,12 @@
+import { getT } from "@/lib/i18n/server";
 /** Sahifa yuklanayotganda (loading.tsx): sarlavha, kartochkalar va ro'yxat shakli */
-export function PageSkeleton() {
+export async function PageSkeleton() {
+  const t = await getT();
   return (
     <div
       className="flex animate-pulse flex-col gap-6"
       role="status"
-      aria-label="Yuklanmoqda"
+      aria-label={t("Yuklanmoqda")}
     >
       <div className="flex flex-col gap-2">
         <div className="bg-muted h-4 w-24 rounded" />

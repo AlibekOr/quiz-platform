@@ -1,6 +1,7 @@
 "use client";
 
-// Root layout ham yiqilganda: o'z <html>/<body> si bilan, global CSS'siz ishlaydi
+// Root layout ham yiqilganda: o'z <html>/<body> si bilan, global CSS'siz ishlaydi.
+// Til tanlovi (provider) yo'q — matn ikki tilda
 export default function GlobalError({
   error,
   retry,
@@ -22,16 +23,20 @@ export default function GlobalError({
           textAlign: "center",
         }}
       >
-        <title>Xato · Test platformasi</title>
+        <title>Xato / Ошибка · Test platformasi</title>
         <div style={{ maxWidth: 400 }}>
-          <h1 style={{ fontSize: 20 }}>Nimadir xato ketdi</h1>
+          <h1 style={{ fontSize: 20 }}>
+            Nimadir xato ketdi / Что-то пошло не так
+          </h1>
           <p style={{ color: "#666", fontSize: 14 }}>
             Sahifani yuklab bo&apos;lmadi. Birozdan keyin qayta urinib
             ko&apos;ring.
+            <br />
+            Не удалось загрузить страницу. Попробуйте ещё раз чуть позже.
           </p>
           {error.digest && (
             <p style={{ color: "#999", fontSize: 12, fontFamily: "monospace" }}>
-              Xato kodi: {error.digest}
+              Xato kodi / Код ошибки: {error.digest}
             </p>
           )}
           <button
@@ -47,7 +52,7 @@ export default function GlobalError({
               cursor: "pointer",
             }}
           >
-            Qayta urinish
+            Qayta urinish / Повторить
           </button>
         </div>
       </body>

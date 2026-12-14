@@ -13,6 +13,7 @@ import {
   ownContactsSchema,
   type OwnContactsInput,
 } from "@/lib/validators/auth";
+import { useT } from "@/lib/i18n/client";
 
 /** O'quvchi o'z telefoni va Telegramini tahrirlaydi. Saqlangach formatlangan qiymat ko'rsatiladi */
 export function ContactsForm({
@@ -22,6 +23,7 @@ export function ContactsForm({
   phone: string | null;
   telegram: string | null;
 }) {
+  const t = useT();
   const [pending, startTransition] = useTransition();
   const form = useForm<OwnContactsInput>({
     resolver: zodResolver(ownContactsSchema),
@@ -33,7 +35,7 @@ export function ContactsForm({
     startTransition(async () => {
       const result = await updateOwnContacts(values);
       if (result.ok) {
-        toast.success(result.message);
+        if (result.message) toast.success(t(result.message));
         // Server qiymatni +998... / @username ko'rinishiga keltiradi
         const parsed = ownContactsSchema.safeParse(values);
         if (parsed.success)
@@ -50,7 +52,11 @@ export function ContactsForm({
   return (
     <form onSubmit={onSubmit} className="flex flex-col gap-4" noValidate>
       <div className="grid gap-4 sm:grid-cols-2">
-        <FormField id="phone" label="Telefon" error={errors.phone?.message}>
+        <FormField
+          id="phone"
+          label={t("Telefon")}
+          error={errors.phone?.message}
+        >
           <Input
             id="phone"
             type="tel"
@@ -63,7 +69,7 @@ export function ContactsForm({
         </FormField>
         <FormField
           id="telegram"
-          label="Telegram"
+          label={t("Telegram")}
           error={errors.telegram?.message}
         >
           <Input
@@ -81,7 +87,7 @@ export function ContactsForm({
         disabled={pending || !isDirty}
         className="self-start"
       >
-        {pending ? "Saqlanmoqda..." : "Saqlash"}
+        {pending ? t("Saqlanmoqda...") : t("Saqlash")}
       </Button>
     </form>
   );

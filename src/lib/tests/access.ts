@@ -41,7 +41,11 @@ export async function getTestAccess(
   user: ScopeUser,
   testId: string,
 ): Promise<TestAccess | null> {
-  if (user.role !== "ADMIN" && user.role !== "TEACHER" && user.role !== "MANAGER")
+  if (
+    user.role !== "ADMIN" &&
+    user.role !== "TEACHER" &&
+    user.role !== "MANAGER"
+  )
     return null;
   const scope = await getScope(user);
   const test = await db.test.findFirst({

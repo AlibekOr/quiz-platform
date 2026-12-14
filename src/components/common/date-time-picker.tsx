@@ -2,6 +2,7 @@
 
 import { DatePicker } from "./date-picker";
 import { TimePicker } from "./time-picker";
+import { useT } from "@/lib/i18n/client";
 
 // Sana + vaqt bitta qiymatda: "2026-10-18T10:00" (Toshkent), bo'sh — "".
 // Sana tanlanganda vaqt bo'sh bo'lsa defaultTime qo'yiladi; sana tozalansa qiymat ham bo'shaydi
@@ -23,6 +24,7 @@ export function DateTimePicker({
   invalid?: boolean;
   disabled?: boolean;
 }) {
+  const t = useT();
   const [date = "", time = ""] = value ? value.split("T") : [];
 
   return (
@@ -38,12 +40,12 @@ export function DateTimePicker({
         onChange={(d) => onChange(d ? `${d}T${time || defaultTime}` : "")}
       />
       <TimePicker
-        aria-label="Vaqt"
+        aria-label={t("Vaqt")}
         className="w-24 shrink-0"
         invalid={invalid}
         disabled={disabled || !date}
         value={time}
-        onChange={(t) => onChange(`${date}T${t}`)}
+        onChange={(next) => onChange(`${date}T${next}`)}
       />
     </div>
   );

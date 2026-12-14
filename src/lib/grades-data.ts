@@ -294,7 +294,10 @@ async function buildSemester(
         byCategory[categoryId] = (byCategory[categoryId] ?? 0) + g.points;
     }
     if (oralCategory)
-      byCategory[oralCategory.id] = ownOral.reduce((sum, o) => sum + o.points, 0);
+      byCategory[oralCategory.id] = ownOral.reduce(
+        (sum, o) => sum + o.points,
+        0,
+      );
     const sums: PointSums = {
       byCategory,
       adjustments: ownAdj.reduce((sum, a) => sum + a.points, 0),

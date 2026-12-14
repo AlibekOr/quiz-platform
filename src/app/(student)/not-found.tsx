@@ -3,18 +3,25 @@ import Link from "next/link";
 import { SearchXIcon } from "lucide-react";
 import { StatusMessage } from "@/components/common/status-message";
 import { buttonVariants } from "@/components/ui/button";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Sahifa topilmadi" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Sahifa topilmadi") };
+}
 
-export default function NotFound() {
+export default async function NotFound() {
+  const t = await getT();
   return (
     <StatusMessage
       icon={SearchXIcon}
-      title="Sahifa topilmadi"
-      description="Siz izlagan sahifa mavjud emas yoki uni ko'rishga ruxsatingiz yo'q."
+      title={t("Sahifa topilmadi")}
+      description={t(
+        "Siz izlagan sahifa mavjud emas yoki uni ko'rishga ruxsatingiz yo'q.",
+      )}
     >
       <Link prefetch={false} href="/dashboard" className={buttonVariants()}>
-        Testlarimga qaytish
+        {t("Testlarimga qaytish")}
       </Link>
     </StatusMessage>
   );

@@ -8,9 +8,11 @@ import { FormError, FormField } from "@/components/common/form-field";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { login } from "@/lib/auth/actions";
+import { useT } from "@/lib/i18n/client";
 import { loginSchema } from "@/lib/validators/auth";
 
 export function LoginForm() {
+  const t = useT();
   const [pending, startTransition] = useTransition();
   const form = useForm({
     resolver: zodResolver(loginSchema),
@@ -29,7 +31,11 @@ export function LoginForm() {
 
   return (
     <form onSubmit={onSubmit} className="flex flex-col gap-4" noValidate>
-      <FormField id="username" label="Login" error={errors.username?.message}>
+      <FormField
+        id="username"
+        label={t("Login")}
+        error={errors.username?.message}
+      >
         <Input
           id="username"
           autoComplete="username"
@@ -38,7 +44,11 @@ export function LoginForm() {
           {...form.register("username")}
         />
       </FormField>
-      <FormField id="password" label="Parol" error={errors.password?.message}>
+      <FormField
+        id="password"
+        label={t("Parol")}
+        error={errors.password?.message}
+      >
         <Input
           id="password"
           type="password"
@@ -49,7 +59,7 @@ export function LoginForm() {
       </FormField>
       <FormError message={errors.root?.server?.message} />
       <Button type="submit" disabled={pending}>
-        {pending ? "Kirilmoqda..." : "Kirish"}
+        {pending ? t("Kirilmoqda...") : t("Kirish")}
       </Button>
     </form>
   );

@@ -7,8 +7,12 @@ import { requireTeacher } from "@/lib/auth/guards";
 import { getTopics } from "@/lib/bank-data";
 import { db } from "@/lib/db";
 import { getTestAccess } from "@/lib/tests/access";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Bankdan savol qo'shish" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Bankdan savol qo'shish") };
+}
 
 // Testni bankdan yig'ish (FEATURES.md, B qism): qo'lda yoki qoidalar bo'yicha
 export default async function TestBankPage({

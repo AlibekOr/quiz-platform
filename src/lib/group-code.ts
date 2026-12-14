@@ -50,6 +50,7 @@ export function groupCode(input: {
   seq: number;
   groupName: string;
 }): string {
-  const region = input.regionName === null ? "" : firstInitial(input.regionName);
+  const region =
+    input.regionName === null ? "" : firstInitial(input.regionName);
   return `${region}${personInitials(input.teacherFullName)}-${input.seq}-${firstInitial(input.groupName)}`;
 }

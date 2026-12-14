@@ -4,6 +4,8 @@ import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import type { CurrentUser } from "@/lib/auth/guards";
 import { db } from "@/lib/db";
+import { pickLocalized } from "@/lib/i18n/locale";
+import { getLocale, getT } from "@/lib/i18n/server";
 import { testState } from "@/lib/tests/schedule";
 import { formatDateTime, formatDuration, formatMoment } from "@/lib/time";
 
@@ -13,6 +15,8 @@ import { formatDateTime, formatDuration, formatMoment } from "@/lib/time";
  * to'g'ri javoblar select qilinmaydi. Chaqiruvchi avval finalizeExpiredAttempts qiladi
  */
 export async function StudentTests({ student }: { student: CurrentUser }) {
+  const t = await getT();
+  const locale = await getLocale();
   const now = new Date();
   const [tests, results] = await Promise.all([
     student.groupId
@@ -35,7 +39,9 @@ export async function StudentTests({ student }: { student: CurrentUser }) {
           select: {
             id: true,
             title: true,
+            titleRu: true,
             description: true,
+            descriptionRu: true,
             durationMin: true,
             allowRetake: true,
             isActive: true,
@@ -61,97 +67,112 @@ export async function StudentTests({ student }: { student: CurrentUser }) {
         durationSec: true,
         finishedAt: true,
         isFirst: true,
-        test: { select: { title: true } },
+        test: { select: { title: true, titleRu: true } },
       },
     }),
   ]);
   // Avval ochiqlar, keyin eng yaqin ochiladiganlar
-  const upcomingFirst = (t: (typeof tests)[number]) =>
-    testState(t, now) === "upcoming" ? (t.startsAt?.getTime() ?? 0) : 0;
+  const upcomingFirst = (test: (typeof tests)[number]) =>
+    testState(test, now) === "upcoming" ? (test.startsAt?.getTime() ?? 0) : 0;
   tests.sort((a, b) => upcomingFirst(a) - upcomingFirst(b));
 
   return (
     <>
       <section className="flex flex-col gap-3">
         <div className="flex items-baseline justify-between gap-2">
-          <h2 className="text-lg font-semibold">Mavjud testlar</h2>
+          <h2 className="text-lg font-semibold">{t("Mavjud testlar")}</h2>
           {student.groupId && (
             <Link
               prefetch={false}
               href="/tests/leaderboard"
               className="text-muted-foreground text-sm hover:underline"
             >
-              Test reytingi
+              {t("Test reytingi")}
             </Link>
           )}
         </div>
         {!student.groupId ? (
           <p className="text-muted-foreground">
-            Siz hali guruhga biriktirilmagansiz. O&apos;qituvchingizga murojaat
-            qiling.
+            {t(
+              "Siz hali guruhga biriktirilmagansiz. O'qituvchingizga murojaat qiling.",
+            )}
           </p>
         ) : tests.length === 0 ? (
-          <p className="text-muted-foreground">Hozircha faol test yo&apos;q.</p>
+          <p className="text-muted-foreground">
+            {t("Hozircha faol test yo'q.")}
+          </p>
         ) : (
           <ul className="flex flex-col gap-3">
-            {tests.map((t) => {
-              const inProgress = t.attempts.find(
+            {tests.map((test) => {
+              const title = pickLocalized(locale, test.title, test.titleRu);
+              const description = test.description
+                ? pickLocalized(locale, test.description, test.descriptionRu)
+                : null;
+              const inProgress = test.attempts.find(
                 (a) => a.status === "IN_PROGRESS",
               );
-              const lastDone = t.attempts.find(
+              const lastDone = test.attempts.find(
                 (a) => a.status !== "IN_PROGRESS",
               );
-              const upcoming = !inProgress && testState(t, now) === "upcoming";
+              const upcoming =
+                !inProgress && testState(test, now) === "upcoming";
               const info = {
-                id: t.id,
-                title: t.title,
-                durationMin: t.durationMin,
-                questionCount: t._count.questions,
+                id: test.id,
+                title,
+                durationMin: test.durationMin,
+                questionCount: test._count.questions,
                 // Davomiylik tugashidan oldin yopilsa, o'quvchi oldindan ogohlantiriladi
                 closesAt:
-                  t.endsAt &&
-                  now.getTime() + t.durationMin * 60_000 > t.endsAt.getTime()
-                    ? formatMoment(t.endsAt, now)
+                  test.endsAt &&
+                  now.getTime() + test.durationMin * 60_000 >
+                    test.endsAt.getTime()
+                    ? formatMoment(test.endsAt, now, t)
                     : null,
               };
               return (
                 <li
-                  key={t.id}
+                  key={test.id}
                   className="flex flex-col gap-3 rounded-lg border p-4 sm:flex-row sm:items-center sm:justify-between"
                 >
                   <div className="flex min-w-0 flex-col gap-1">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="font-medium">{t.title}</span>
+                      <span className="font-medium">{title}</span>
                       {inProgress ? (
-                        <Badge>Davom etmoqda</Badge>
-                      ) : upcoming && t.startsAt ? (
+                        <Badge>{t("Davom etmoqda")}</Badge>
+                      ) : upcoming && test.startsAt ? (
                         <Badge variant="outline">
-                          Ochiladi: {formatMoment(t.startsAt, now)}
+                          {t("Ochiladi: {when}", {
+                            when: formatMoment(test.startsAt, now, t),
+                          })}
                         </Badge>
                       ) : lastDone ? (
                         <Badge variant="secondary">
-                          Tugatilgan: {lastDone.score}/{lastDone.maxScore}
+                          {t("Tugatilgan: {score}/{max}", {
+                            score: lastDone.score ?? 0,
+                            max: lastDone.maxScore ?? 0,
+                          })}
                         </Badge>
                       ) : (
-                        <Badge variant="outline">Boshlanmagan</Badge>
+                        <Badge variant="outline">{t("Boshlanmagan")}</Badge>
                       )}
                     </div>
                     <p className="text-muted-foreground text-sm">
-                      {t._count.questions} ta savol · {t.durationMin} daqiqa
-                      {t.endsAt &&
+                      {t("{n} ta savol", { n: test._count.questions })} ·{" "}
+                      {t("{n} daqiqa", { n: test.durationMin })}
+                      {test.endsAt &&
                         !upcoming &&
-                        ` · ${formatMoment(t.endsAt, now)} gacha ochiq`}
-                      {t.description && ` · ${t.description}`}
+                        ` · ${t("{when} gacha ochiq", { when: formatMoment(test.endsAt, now, t) })}`}
+                      {description && ` · ${description}`}
                     </p>
                   </div>
                   <div className="flex shrink-0 flex-wrap gap-2">
                     {inProgress ? (
                       <Link
                         prefetch={false}
-                        href={`/test/${t.id}`}
+                        href={`/test/${test.id}`}
                         className={buttonVariants()}
                       >
-                        Davom ettirish
+                        {t("Davom ettirish")}
                       </Link>
                     ) : upcoming ? null : lastDone ? (
                       <>
@@ -160,12 +181,12 @@ export async function StudentTests({ student }: { student: CurrentUser }) {
                           href={`/result/${lastDone.id}`}
                           className={buttonVariants({ variant: "outline" })}
                         >
-                          Natija
+                          {t("Natija")}
                         </Link>
-                        {t.allowRetake && (
+                        {test.allowRetake && (
                           <StartTestButton
                             test={info}
-                            label="Qayta ishlash"
+                            label={t("Qayta ishlash")}
                             isRetake
                           />
                         )}
@@ -173,7 +194,7 @@ export async function StudentTests({ student }: { student: CurrentUser }) {
                     ) : (
                       <StartTestButton
                         test={info}
-                        label="Boshlash"
+                        label={t("Boshlash")}
                         isRetake={false}
                       />
                     )}
@@ -187,7 +208,7 @@ export async function StudentTests({ student }: { student: CurrentUser }) {
 
       {results.length > 0 && (
         <section className="flex flex-col gap-3">
-          <h2 className="text-lg font-semibold">Natijalarim</h2>
+          <h2 className="text-lg font-semibold">{t("Natijalarim")}</h2>
           <ul className="divide-y rounded-lg border">
             {results.map((r) => (
               <li key={r.id}>
@@ -197,11 +218,11 @@ export async function StudentTests({ student }: { student: CurrentUser }) {
                   className="hover:bg-muted/50 flex flex-col gap-1 p-3 sm:flex-row sm:items-center sm:justify-between"
                 >
                   <span className="font-medium">
-                    {r.test.title}
+                    {pickLocalized(locale, r.test.title, r.test.titleRu)}
                     {!r.isFirst && (
                       <span className="text-muted-foreground font-normal">
                         {" "}
-                        · qayta urinish
+                        · {t("qayta urinish")}
                       </span>
                     )}
                   </span>

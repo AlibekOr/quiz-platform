@@ -17,8 +17,12 @@ import { getRegionOptions } from "@/lib/cached-data";
 import { db } from "@/lib/db";
 import { groupLabel } from "@/lib/group-label";
 import { studentListWhere } from "@/lib/students/search";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "O'quvchilar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("O'quvchilar") };
+}
 
 const LIMIT = 300;
 

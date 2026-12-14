@@ -14,6 +14,7 @@ import {
   type ReviewInput,
   type RiskSettingsInput,
 } from "@/lib/validators/risk";
+import { msg } from "@/lib/i18n/locale";
 
 // Xavf ostidagi o'quvchilar: "Ko'rib chiqildi" (doiradagi xodim) va sozlamalar (o'qituvchi)
 
@@ -57,7 +58,7 @@ export async function markReviewed(
     },
   });
   revalidate();
-  return { ok: true, message: "Ko'rib chiqildi deb belgilandi" };
+  return { ok: true, message: msg("Ko'rib chiqildi deb belgilandi") };
 }
 
 export async function saveRiskSettings(
@@ -74,6 +75,6 @@ export async function saveRiskSettings(
   revalidate();
   return {
     ok: true,
-    message: "Sozlamalar saqlandi (ro'yxat 5 daqiqa ichida yangilanadi)",
+    message: msg("Sozlamalar saqlandi (ro'yxat 5 daqiqa ichida yangilanadi)"),
   };
 }

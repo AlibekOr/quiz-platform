@@ -5,8 +5,12 @@ import { requireRole } from "@/lib/auth/guards";
 import { getScope, groupScopeWhere } from "@/lib/auth/scope";
 import { db } from "@/lib/db";
 import { resolveLeaderboard } from "@/lib/leaderboard-access";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Reyting" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Reyting") };
+}
 
 function one(value: string | string[] | undefined): string | null {
   return (Array.isArray(value) ? value[0] : value) ?? null;
@@ -17,6 +21,7 @@ export default async function LeaderboardPage({
 }: PageProps<"/leaderboard">) {
   const user = await requireRole(["ADMIN", "TEACHER", "MANAGER", "STUDENT"]);
   const params = await searchParams;
+  const t = await getT();
   const data = await resolveLeaderboard(user, {
     scope: one(params.scope),
     groupId: one(params.groupId),
@@ -36,10 +41,9 @@ export default async function LeaderboardPage({
   return (
     <>
       <div>
-        <h1 className="text-2xl font-semibold">Reyting</h1>
+        <h1 className="text-2xl font-semibold">{t("Reyting")}</h1>
         <p className="text-muted-foreground text-sm">
-          Joriy semestrda to&apos;plangan ballar bo&apos;yicha o&apos;quvchilar
-          o&apos;rni.
+          {t("Joriy semestrda to'plangan ballar bo'yicha o'quvchilar o'rni.")}
         </p>
       </div>
       <LeaderboardView

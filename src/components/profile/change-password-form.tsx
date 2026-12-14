@@ -13,17 +13,23 @@ import {
   changePasswordSchema,
   type ChangePasswordInput,
 } from "@/lib/validators/auth";
+import { useT } from "@/lib/i18n/client";
+import { msg } from "@/lib/i18n/locale";
 
 const FIELDS = [
   {
     name: "currentPassword",
-    label: "Joriy parol",
+    label: msg("Joriy parol"),
     autoComplete: "current-password",
   },
-  { name: "newPassword", label: "Yangi parol", autoComplete: "new-password" },
+  {
+    name: "newPassword",
+    label: msg("Yangi parol"),
+    autoComplete: "new-password",
+  },
   {
     name: "confirmPassword",
-    label: "Yangi parolni takrorlang",
+    label: msg("Yangi parolni takrorlang"),
     autoComplete: "new-password",
   },
 ] as const;
@@ -35,6 +41,7 @@ const EMPTY: ChangePasswordInput = {
 };
 
 export function ChangePasswordForm() {
+  const t = useT();
   const [pending, startTransition] = useTransition();
   const form = useForm({
     resolver: zodResolver(changePasswordSchema),
@@ -46,7 +53,7 @@ export function ChangePasswordForm() {
     startTransition(async () => {
       const result = await changeOwnPassword(values);
       if (result.ok) {
-        toast.success(result.message);
+        if (result.message) toast.success(t(result.message));
         form.reset(EMPTY);
       } else {
         applyServerErrors(form, result);
@@ -64,7 +71,7 @@ export function ChangePasswordForm() {
         <FormField
           key={f.name}
           id={f.name}
-          label={f.label}
+          label={t(f.label)}
           error={errors[f.name]?.message}
         >
           <Input
@@ -78,7 +85,7 @@ export function ChangePasswordForm() {
       ))}
       <FormError message={errors.root?.server?.message} />
       <Button type="submit" disabled={pending} className="self-start">
-        {pending ? "Saqlanmoqda..." : "Parolni o'zgartirish"}
+        {pending ? t("Saqlanmoqda...") : t("Parolni o'zgartirish")}
       </Button>
     </form>
   );

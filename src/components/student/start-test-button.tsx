@@ -15,6 +15,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { TAB_LEAVE_LIMIT } from "@/lib/tests/integrity";
 import { enterFullscreen, exitFullscreen } from "./use-fullscreen";
+import { useT } from "@/lib/i18n/client";
 
 export function StartTestButton({
   test,
@@ -32,6 +33,7 @@ export function StartTestButton({
   label: string;
   isRetake: boolean;
 }) {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const [pending, startTransition] = useTransition();
 
@@ -43,7 +45,7 @@ export function StartTestButton({
       const result = await startAttempt(test.id);
       if (!result.ok) {
         exitFullscreen();
-        toast.error(result.error);
+        toast.error(t(result.error));
         setOpen(false);
       }
     });
@@ -64,33 +66,44 @@ export function StartTestButton({
             <AlertDialogDescription render={<div />}>
               <ul className="flex list-disc flex-col gap-1 pl-4 text-left">
                 <li>
-                  Vaqt: <b>{test.durationMin} daqiqa</b>, savollar:{" "}
-                  <b>{test.questionCount} ta</b>
+                  {t("Vaqt:")} <b>{t("{n} daqiqa", { n: test.durationMin })}</b>
+                  , {t("savollar:")}{" "}
+                  <b>{t("{n} ta", { n: test.questionCount })}</b>
                 </li>
                 {test.closesAt && (
                   <li>
-                    Test <b>{test.closesAt}</b> da yopiladi: vaqtingiz shu bilan
-                    cheklanadi.
+                    {t(
+                      "Test {time} da yopiladi: vaqtingiz shu bilan cheklanadi.",
+                      { time: test.closesAt },
+                    )}
                   </li>
                 )}
                 <li>
-                  Boshlaganingizdan keyin vaqt to&apos;xtamaydi, sahifani
-                  yopsangiz ham.
+                  {t(
+                    "Boshlaganingizdan keyin vaqt to'xtamaydi, sahifani yopsangiz ham.",
+                  )}
                 </li>
                 <li>
-                  Javoblar avtomatik saqlanadi. Vaqt tugasa, test o&apos;zi
-                  topshiriladi.
+                  {t(
+                    "Javoblar avtomatik saqlanadi. Vaqt tugasa, test o'zi topshiriladi.",
+                  )}
                 </li>
                 <li>
-                  Test to&apos;liq ekranda ishlanadi. Boshqa tab yoki ilovaga
-                  o&apos;tmang:{" "}
-                  <b>{TAB_LEAVE_LIMIT} marta chiqsangiz, test yopiladi</b> va
-                  o&apos;qituvchi buni ko&apos;radi.
+                  {t(
+                    "Test to'liq ekranda ishlanadi. Boshqa tab yoki ilovaga o'tmang:",
+                  )}{" "}
+                  <b>
+                    {t("{n} marta chiqsangiz, test yopiladi", {
+                      n: TAB_LEAVE_LIMIT,
+                    })}
+                  </b>{" "}
+                  {t("va o'qituvchi buni ko'radi.")}
                 </li>
                 {isRetake && (
                   <li>
-                    Qayta urinish reytingga kirmaydi — faqat birinchi natija
-                    hisoblanadi.
+                    {t(
+                      "Qayta urinish reytingga kirmaydi — faqat birinchi natija hisoblanadi.",
+                    )}
                   </li>
                 )}
               </ul>
@@ -98,10 +111,10 @@ export function StartTestButton({
           </AlertDialogHeader>
           <AlertDialogFooter>
             <AlertDialogCancel disabled={pending}>
-              Bekor qilish
+              {t("Bekor qilish")}
             </AlertDialogCancel>
             <Button onClick={start} disabled={pending}>
-              {pending ? "Boshlanmoqda..." : "Boshlash"}
+              {pending ? t("Boshlanmoqda...") : t("Boshlash")}
             </Button>
           </AlertDialogFooter>
         </AlertDialogContent>

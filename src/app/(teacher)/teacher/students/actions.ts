@@ -47,6 +47,7 @@ import {
   type StudentUpdateInput,
   type TransferInput,
 } from "@/lib/validators/student";
+import { msg } from "@/lib/i18n/locale";
 
 const idSchema = z.string().min(1);
 
@@ -93,12 +94,12 @@ export async function createStudent(
   const { fullName, username, groupId, password, ...profile } = parsed.data;
 
   if (!(await groupExists(groupId)))
-    return { ok: false, error: "Guruh topilmadi" };
+    return { ok: false, error: msg("Guruh topilmadi") };
   if (!canAccessGroup(scope, groupId)) return FORBIDDEN;
   if (await usernameTaken(username)) {
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: { username: ["Bunday login allaqachon mavjud"] },
     };
   }
@@ -120,14 +121,14 @@ export async function createStudent(
     if (isUniqueViolation(e)) {
       return {
         ok: false,
-        error: "Maydonlarni tekshiring",
+        error: msg("Maydonlarni tekshiring"),
         fieldErrors: { username: ["Bunday login allaqachon mavjud"] },
       };
     }
     throw e;
   }
   revalidate();
-  return { ok: true, message: "O'quvchi qo'shildi" };
+  return { ok: true, message: msg("O'quvchi qo'shildi") };
 }
 
 export async function updateStudent(
@@ -144,7 +145,7 @@ export async function updateStudent(
   if (await usernameTaken(username, id)) {
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: { username: ["Bunday login allaqachon mavjud"] },
     };
   }
@@ -160,18 +161,18 @@ export async function updateStudent(
       },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "O'quvchi topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("O'quvchi topilmadi") };
     if (isUniqueViolation(e)) {
       return {
         ok: false,
-        error: "Maydonlarni tekshiring",
+        error: msg("Maydonlarni tekshiring"),
         fieldErrors: { username: ["Bunday login allaqachon mavjud"] },
       };
     }
     throw e;
   }
   revalidate();
-  return { ok: true, message: "O'zgarishlar saqlandi" };
+  return { ok: true, message: msg("O'zgarishlar saqlandi") };
 }
 
 export async function resetStudentPassword(
@@ -194,10 +195,10 @@ export async function resetStudentPassword(
       },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "O'quvchi topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("O'quvchi topilmadi") };
     throw e;
   }
-  return { ok: true, message: "Parol yangilandi" };
+  return { ok: true, message: msg("Parol yangilandi") };
 }
 
 export async function setStudentActive(
@@ -215,7 +216,7 @@ export async function setStudentActive(
       data: { isActive: active },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "O'quvchi topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("O'quvchi topilmadi") };
     throw e;
   }
   revalidate();
@@ -234,14 +235,14 @@ export async function removeStudentFromGroup(
     where: { id, role: "STUDENT", archivedAt: null },
     select: { groupId: true },
   });
-  if (!student) return { ok: false, error: "O'quvchi topilmadi" };
-  if (!student.groupId) return { ok: false, error: "O'quvchi guruhsiz" };
+  if (!student) return { ok: false, error: msg("O'quvchi topilmadi") };
+  if (!student.groupId) return { ok: false, error: msg("O'quvchi guruhsiz") };
 
   await db.$transaction((tx) =>
     moveStudent(tx, { studentId: id, toGroupId: null, at: new Date() }),
   );
   revalidate();
-  return { ok: true, message: "Guruhdan chiqarildi" };
+  return { ok: true, message: msg("Guruhdan chiqarildi") };
 }
 
 /**
@@ -263,14 +264,14 @@ export async function transferStudents(
   if (!isValidDateStr(date)) {
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: { date: ["Sana noto'g'ri"] },
     };
   }
   if (date > todayInTashkent()) {
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: { date: ["Kelajakdagi sana bilan o'tkazib bo'lmaydi"] },
     };
   }
@@ -297,14 +298,16 @@ export async function transferStudents(
   if (!group)
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: { toGroupId: ["Guruh topilmadi"] },
     };
   if (students.length !== studentIds.length) {
     if (scope.kind === "limited") return FORBIDDEN;
     return {
       ok: false,
-      error: "Ba'zi o'quvchilar topilmadi yoki arxivda. Sahifani yangilang",
+      error: msg(
+        "Ba'zi o'quvchilar topilmadi yoki arxivda. Sahifani yangilang",
+      ),
     };
   }
 
@@ -321,7 +324,7 @@ export async function transferStudents(
     if (last && last > date) {
       return {
         ok: false,
-        error: "Maydonlarni tekshiring",
+        error: msg("Maydonlarni tekshiring"),
         fieldErrors: {
           date: [
             `${s.fullName} guruhlari tarixida oxirgi o'zgarish ${formatDate(last)} da. O'tkazish sanasi undan oldin bo'lmasin`,
@@ -386,7 +389,7 @@ export async function setStudentArchived(
         : { archivedAt: null },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "O'quvchi topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("O'quvchi topilmadi") };
     throw e;
   }
   revalidate();
@@ -403,9 +406,9 @@ export async function deleteStudent(studentId: string): Promise<ActionResult> {
     where: { id, role: "STUDENT" },
     select: { archivedAt: true },
   });
-  if (!student) return { ok: false, error: "O'quvchi topilmadi" };
+  if (!student) return { ok: false, error: msg("O'quvchi topilmadi") };
   if (!student.archivedAt) {
-    return { ok: false, error: "Avval o'quvchini arxivlang" };
+    return { ok: false, error: msg("Avval o'quvchini arxivlang") };
   }
 
   // Attempt'da cascade yo'q — avval qo'lda o'chiriladi (javoblar cascade bilan ketadi)
@@ -417,11 +420,11 @@ export async function deleteStudent(studentId: string): Promise<ActionResult> {
       }),
     ]);
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "O'quvchi topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("O'quvchi topilmadi") };
     throw e;
   }
   revalidate();
-  return { ok: true, message: "O'quvchi butunlay o'chirildi" };
+  return { ok: true, message: msg("O'quvchi butunlay o'chirildi") };
 }
 
 // ---------- Excel import ----------
@@ -518,7 +521,7 @@ export async function importStudents(
   if (rows.some((r) => r.errors.length > 0)) {
     return {
       ok: false,
-      error: "Ba'zi qatorlarda xato bor. Hech kim qo'shilmadi",
+      error: msg("Ba'zi qatorlarda xato bor. Hech kim qo'shilmadi"),
       rows: withoutPasswords(rows),
     };
   }
@@ -566,7 +569,7 @@ export async function importStudents(
     if (isUniqueViolation(e)) {
       return {
         ok: false,
-        error: "Ba'zi loginlar shu orada band qilindi. Qayta tekshiring",
+        error: msg("Ba'zi loginlar shu orada band qilindi. Qayta tekshiring"),
       };
     }
     throw e;

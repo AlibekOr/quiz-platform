@@ -1,6 +1,7 @@
 import { z } from "zod";
 import type { Difficulty } from "@/lib/bank";
 import { checkQuestionOptions, questionFields } from "@/lib/validators/test";
+import { msg } from "@/lib/i18n/locale";
 
 // Savollar banki (FEATURES.md, B qism)
 
@@ -9,7 +10,7 @@ const idSchema = z.string().min(1).max(64);
 export const MAX_TAGS = 10;
 
 export const difficultySchema = z.enum(["EASY", "MEDIUM", "HARD"], {
-  error: "Qiyinlikni tanlang",
+  error: msg("Qiyinlikni tanlang"),
 });
 
 export const topicInputSchema = z.object({
@@ -70,7 +71,7 @@ export const bankQuestionFormSchema = z
   .object({
     text: z.string(),
     type: z.enum(["SINGLE", "MULTIPLE"]),
-    points: z.number({ error: "Ball son bo'lsin" }),
+    points: z.number({ error: msg("Ball son bo'lsin") }),
     options: z.array(z.object({ text: z.string(), isCorrect: z.boolean() })),
     topicId: z.string().min(1, "Mavzuni tanlang"),
     difficulty: difficultySchema,
@@ -108,7 +109,7 @@ export const pickInputSchema = z.object({
         topicId: z.string().min(1, "Mavzuni tanlang"),
         difficulty: difficultySchema.nullable(),
         count: z
-          .number({ error: "Son kiriting" })
+          .number({ error: msg("Son kiriting") })
           .int("Butun son bo'lsin")
           .min(1, "Kamida 1 ta")
           .max(100, "Ko'pi bilan 100 ta"),

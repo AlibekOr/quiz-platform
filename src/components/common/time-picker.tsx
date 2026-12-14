@@ -20,6 +20,7 @@ import {
 } from "@/lib/clock";
 import { cn } from "@/lib/utils";
 import { PICKER_TRIGGER_CLASS, type PickerProps } from "./date-picker";
+import { useT } from "@/lib/i18n/client";
 
 // Vaqt tanlash ("14:00"): soat siferblati oynasi, 24 soatlik (tashqi halqa 1–12,
 // ichki 13–00). Avval soat, keyin daqiqa (5 daqiqa qadam); bosib yoki sudrab tanlanadi.
@@ -44,6 +45,7 @@ function Dial({
   /** Barmoq qo'yib yuborilganda (soatdan keyin daqiqaga o'tish) */
   onDone: () => void;
 }) {
+  const t = useT();
   const ref = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
 
@@ -87,7 +89,7 @@ function Dial({
       ref={ref}
       role="slider"
       tabIndex={0}
-      aria-label={mode === "hour" ? "Soat" : "Daqiqa"}
+      aria-label={mode === "hour" ? t("Soat") : t("Daqiqa")}
       aria-valuemin={0}
       aria-valuemax={mode === "hour" ? 23 : 59}
       aria-valuenow={value}
@@ -210,6 +212,7 @@ export function TimePicker({
   value: string;
   onChange: (value: string) => void;
 }) {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const [mode, setMode] = useState<ClockMode>("hour");
   const [hour, setHour] = useState(12);
@@ -255,18 +258,18 @@ export function TimePicker({
         style={{ padding: 20, borderRadius: 24 }}
       >
         <DialogTitle className="text-muted-foreground text-xs font-medium">
-          Vaqtni tanlang
+          {t("Vaqtni tanlang")}
         </DialogTitle>
         <div className="flex items-center justify-center gap-2">
           <Segment
-            label="Soat"
+            label={t("Soat")}
             active={mode === "hour"}
             value={hour}
             onClick={() => setMode("hour")}
           />
           <span style={{ fontSize: "2.25rem", lineHeight: 1 }}>:</span>
           <Segment
-            label="Daqiqa"
+            label={t("Daqiqa")}
             active={mode === "minute"}
             value={minute}
             onClick={() => setMode("minute")}
@@ -287,7 +290,7 @@ export function TimePicker({
             className="text-primary h-9 px-3 font-semibold"
             onClick={() => setOpen(false)}
           >
-            Bekor qilish
+            {t("Bekor qilish")}
           </Button>
           <Button
             type="button"
@@ -298,7 +301,7 @@ export function TimePicker({
               setOpen(false);
             }}
           >
-            Tanlash
+            {t("Tanlash")}
           </Button>
         </div>
       </DialogContent>

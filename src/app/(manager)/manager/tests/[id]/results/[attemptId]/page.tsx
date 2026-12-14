@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import { AttemptView } from "@/components/staff/tests/attempt-view";
 import { requireManager } from "@/lib/auth/guards";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Urinish" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Urinish") };
+}
 
 // Umumiy ko'rinish: o'qituvchi va menejer (ruxsat va doira view ichida tekshiriladi)
 export default async function Page({

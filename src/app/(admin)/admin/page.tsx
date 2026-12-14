@@ -15,8 +15,12 @@ import { requireAdmin } from "@/lib/auth/guards";
 import { getTeacherStats, STATS_COLUMNS } from "@/lib/admin-stats";
 import { getRegionOptions } from "@/lib/cached-data";
 import { db } from "@/lib/db";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Statistika" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Statistika") };
+}
 
 function param(value: string | string[] | undefined): string {
   return (Array.isArray(value) ? value[0] : value)?.trim() ?? "";

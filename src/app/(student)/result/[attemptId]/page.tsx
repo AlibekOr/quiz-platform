@@ -16,10 +16,15 @@ import {
   PASS_PERCENT,
   type Mark,
 } from "@/lib/grading";
+import { msg, pickLocalized, type TFunction } from "@/lib/i18n/locale";
+import { getLocale, getT } from "@/lib/i18n/server";
 import { getTestRank } from "@/lib/leaderboard";
 import { cn } from "@/lib/utils";
 
-export const metadata: Metadata = { title: "Natija" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Natija") };
+}
 
 async function loadAttempt(attemptId: string, userId: string) {
   // userId sharti: faqat o'z natijasi. Begona attempt uchun 404 (mavjudligi oshkor qilinmaydi)
@@ -41,6 +46,7 @@ async function loadAttempt(attemptId: string, userId: string) {
       test: {
         select: {
           title: true,
+          titleRu: true,
           showAnswers: true,
           durationMin: true,
           allowRetake: true,
@@ -55,6 +61,8 @@ export default async function ResultPage({
 }: PageProps<"/result/[attemptId]">) {
   const student = await requireStudent();
   const { attemptId } = await params;
+  const t = await getT();
+  const locale = await getLocale();
 
   let attempt = await loadAttempt(attemptId, student.id);
   if (!attempt) notFound();
@@ -85,10 +93,11 @@ export default async function ResultPage({
         select: {
           id: true,
           text: true,
+          textRu: true,
           points: true,
           options: {
             orderBy: { order: "asc" },
-            select: { id: true, text: true, isCorrect: true },
+            select: { id: true, text: true, textRu: true, isCorrect: true },
           },
           answers: {
             where: { attemptId: attempt.id },
@@ -106,41 +115,47 @@ export default async function ResultPage({
   return (
     <>
       <div className="flex flex-col gap-1">
-        <p className="text-muted-foreground text-sm">Natija</p>
+        <p className="text-muted-foreground text-sm">{t("Natija")}</p>
         <h1 className="text-2xl font-semibold break-words">
-          {attempt.test.title}
+          {pickLocalized(locale, attempt.test.title, attempt.test.titleRu)}
         </h1>
       </div>
 
       {attempt.status === "EXPIRED" && (
         <p className="rounded-lg border border-amber-500/50 bg-amber-500/10 p-3 text-sm">
-          Vaqt tugagani uchun test saqlangan javoblar bo&apos;yicha avtomatik
-          topshirildi.
+          {t(
+            "Vaqt tugagani uchun test saqlangan javoblar bo'yicha avtomatik topshirildi.",
+          )}
         </p>
       )}
 
       {attempt.closedForLeaving && (
         <p className="border-destructive/50 bg-destructive/10 rounded-lg border p-3 text-sm">
-          Test yopildi: siz {attempt.tabLeaves} marta test oynasidan chiqdingiz.
-          Natija saqlangan javoblar bo&apos;yicha hisoblandi va o&apos;qituvchi
-          buni ko&apos;radi.
+          {t(
+            "Test yopildi: siz {n} marta test oynasidan chiqdingiz. Natija saqlangan javoblar bo'yicha hisoblandi va o'qituvchi buni ko'radi.",
+            { n: attempt.tabLeaves },
+          )}
         </p>
       )}
 
       <MarkBanner
         mark={markFromPercent(scorePercent)}
         canRetake={attempt.test.allowRetake}
+        t={t}
       />
 
       <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <Stat label="Ball" value={`${score}/${maxScore}`} />
-        <Stat label="Foiz" value={`${scorePercent}%`} />
-        <Stat label="Vaqt" value={formatDuration(attempt.durationSec ?? 0)} />
+        <Stat label={t("Ball")} value={`${score}/${maxScore}`} />
+        <Stat label={t("Foiz")} value={`${scorePercent}%`} />
         <Stat
-          label="O'rin"
+          label={t("Vaqt")}
+          value={formatDuration(attempt.durationSec ?? 0)}
+        />
+        <Stat
+          label={t("O'rin")}
           value={rank ? `${rank.rank}/${rank.total}` : "—"}
           hint={
-            attempt.isFirst ? undefined : "Qayta urinish reytingga kirmaydi"
+            attempt.isFirst ? undefined : t("Qayta urinish reytingga kirmaydi")
           }
         />
       </dl>
@@ -151,27 +166,33 @@ export default async function ResultPage({
           href="/dashboard"
           className={buttonVariants({ variant: "outline" })}
         >
-          Testlarimga qaytish
+          {t("Testlarimga qaytish")}
         </Link>
         <Link
           prefetch={false}
           href={`/test/${attempt.testId}/leaderboard`}
           className={buttonVariants({ variant: "outline" })}
         >
-          Test reytingi
+          {t("Test reytingi")}
         </Link>
       </div>
 
       {review && (
         <section className="flex flex-col gap-3">
           <h2 className="text-lg font-semibold">
-            Savollar bo&apos;yicha tahlil
+            {t("Savollar bo'yicha tahlil")}
           </h2>
           <AttemptReview
-            selectedLabel="sizning javobingiz"
+            selectedLabel={t("sizning javobingiz")}
             questions={review.map((q) => ({
-              ...q,
-              options: optionOrderFor(attempt, q.id, q.options),
+              id: q.id,
+              points: q.points,
+              text: pickLocalized(locale, q.text, q.textRu),
+              options: optionOrderFor(attempt, q.id, q.options).map((o) => ({
+                id: o.id,
+                isCorrect: o.isCorrect,
+                text: pickLocalized(locale, o.text, o.textRu),
+              })),
               answer: q.answers[0] ?? null,
             }))}
           />
@@ -202,24 +223,32 @@ function Stat({
 const MARK_STYLES = {
   fail: {
     icon: CircleXIcon,
-    title: "Afsuski, siz testdan o'ta olmadingiz",
+    title: msg("Afsuski, siz testdan o'ta olmadingiz"),
     className: "border-destructive/50 bg-destructive/10 text-destructive",
   },
   4: {
     icon: CircleCheckIcon,
-    title: "Tabriklaymiz! Siz 4 bahoga o'tdingiz",
+    title: msg("Tabriklaymiz! Siz 4 bahoga o'tdingiz"),
     className:
       "border-amber-500/50 bg-amber-500/10 text-amber-700 dark:text-amber-400",
   },
   5: {
     icon: TrophyIcon,
-    title: "Ajoyib! Siz 5 bahoga o'tdingiz",
+    title: msg("Ajoyib! Siz 5 bahoga o'tdingiz"),
     className:
       "border-emerald-500/50 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400",
   },
 } as const;
 
-function MarkBanner({ mark, canRetake }: { mark: Mark; canRetake: boolean }) {
+function MarkBanner({
+  mark,
+  canRetake,
+  t,
+}: {
+  mark: Mark;
+  canRetake: boolean;
+  t: TFunction;
+}) {
   const { icon: Icon, title, className } = MARK_STYLES[mark];
   return (
     <div
@@ -228,10 +257,10 @@ function MarkBanner({ mark, canRetake }: { mark: Mark; canRetake: boolean }) {
     >
       <Icon className="mt-0.5 size-6 shrink-0" aria-hidden />
       <div className="flex flex-col gap-1">
-        <p className="text-lg font-semibold">{title}</p>
+        <p className="text-lg font-semibold">{t(title)}</p>
         {mark === "fail" && (
           <p className="text-sm">
-            O&apos;tish uchun kamida {PASS_PERCENT}% kerak.
+            {t("O'tish uchun kamida {n}% kerak.", { n: PASS_PERCENT })}
             {canRetake && (
               <>
                 {" "}
@@ -240,7 +269,7 @@ function MarkBanner({ mark, canRetake }: { mark: Mark; canRetake: boolean }) {
                   href="/dashboard"
                   className="font-medium underline"
                 >
-                  Qayta ishlab ko&apos;ring
+                  {t("Qayta ishlab ko'ring")}
                 </Link>
               </>
             )}

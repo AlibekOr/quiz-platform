@@ -21,6 +21,7 @@ import {
   resetPasswordSchema,
   type ResetPasswordInput,
 } from "@/lib/validators/student";
+import { msg } from "@/lib/i18n/locale";
 
 // Menejerlar (PLAN.md, 13-bosqich; ROLES.md §4). O'qituvchi faqat o'zi bilan ishlaydigan
 // (TeacherManager) menejerlarni ko'radi. Yaratish — o'z regioniga; ism/login/region, parol va
@@ -37,7 +38,7 @@ function revalidate() {
 
 const usernameTaken: ActionResult = {
   ok: false,
-  error: "Maydonlarni tekshiring",
+  error: msg("Maydonlarni tekshiring"),
   fieldErrors: { username: ["Bunday login allaqachon mavjud"] },
 };
 
@@ -64,7 +65,7 @@ async function regionError(
     return null;
   return {
     ok: false,
-    error: "Maydonlarni tekshiring",
+    error: msg("Maydonlarni tekshiring"),
     fieldErrors: {
       regionId: [regionId === null ? "Regionni tanlang" : "Region topilmadi"],
     },
@@ -112,7 +113,7 @@ export async function createManager(
     throw e;
   }
   revalidate();
-  return { ok: true, message: "Menejer qo'shildi" };
+  return { ok: true, message: msg("Menejer qo'shildi") };
 }
 
 /** Faqat o'zi yaratgan menejer; region — o'z regionlaridan biri */
@@ -138,12 +139,12 @@ export async function updateManager(
       data: { fullName, username, regionId },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Menejer topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Menejer topilmadi") };
     if (isUniqueViolation(e)) return usernameTaken;
     throw e;
   }
   revalidate();
-  return { ok: true, message: "O'zgarishlar saqlandi" };
+  return { ok: true, message: msg("O'zgarishlar saqlandi") };
 }
 
 export async function resetManagerPassword(
@@ -166,10 +167,10 @@ export async function resetManagerPassword(
       },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Menejer topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Menejer topilmadi") };
     throw e;
   }
-  return { ok: true, message: "Parol yangilandi" };
+  return { ok: true, message: msg("Parol yangilandi") };
 }
 
 /** Bloklangan menejerning ochiq sessiyasi ham ishlamay qoladi (guards.ts isActive tekshiradi) */
@@ -188,7 +189,7 @@ export async function setManagerActive(
       data: { isActive: active },
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Menejer topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Menejer topilmadi") };
     throw e;
   }
   revalidate();
@@ -241,7 +242,7 @@ export async function setManagerGroups(
     }),
   ]);
   revalidate();
-  return { ok: true, message: "Guruhlar saqlandi" };
+  return { ok: true, message: msg("Guruhlar saqlandi") };
 }
 
 /**
@@ -265,7 +266,7 @@ export async function linkManager(managerId: string): Promise<ActionResult> {
   revalidate();
   return {
     ok: true,
-    message: "Menejer qo'shildi. Endi unga guruh biriktiring",
+    message: msg("Menejer qo'shildi. Endi unga guruh biriktiring"),
   };
 }
 
@@ -287,5 +288,5 @@ export async function unlinkManager(managerId: string): Promise<ActionResult> {
     }),
   ]);
   revalidate();
-  return { ok: true, message: "Menejer bilan ishlash to'xtatildi" };
+  return { ok: true, message: msg("Menejer bilan ishlash to'xtatildi") };
 }

@@ -7,8 +7,12 @@ import { db } from "@/lib/db";
 import { passScore } from "@/lib/grades";
 import { groupLabel } from "@/lib/group-label";
 import { formatDate, fromDbDate, todayInTashkent } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Semestrlar" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Semestrlar") };
+}
 
 // Sozlamalar → Semestrlar: barcha o'z guruhlari semestrlari. Qo'shish va tahrirlash —
 // guruh sahifasida (semestr guruhga tegishli)

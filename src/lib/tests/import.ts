@@ -4,6 +4,7 @@ import {
   questionInputSchema,
   type QuestionInput,
 } from "@/lib/validators/test";
+import { msg } from "@/lib/i18n/locale";
 
 // Sof funksiyalar: klientda preview, serverda yakuniy tekshiruv uchun
 
@@ -70,13 +71,15 @@ export function parseJsonQuestions(source: string): ParseResult {
   try {
     data = JSON.parse(source);
   } catch {
-    return { error: "JSON formati noto'g'ri" };
+    return { error: msg("JSON formati noto'g'ri") };
   }
   if (!Array.isArray(data))
     return {
-      error: "JSON massiv bo'lishi kerak: [{ text, type, points, options }]",
+      error: msg(
+        "JSON massiv bo'lishi kerak: [{ text, type, points, options }]",
+      ),
     };
-  if (data.length === 0) return { error: "Faylda savollar yo'q" };
+  if (data.length === 0) return { error: msg("Faylda savollar yo'q") };
   if (data.length > MAX_IMPORT_QUESTIONS) {
     return {
       error: `Bir martada ko'pi bilan ${MAX_IMPORT_QUESTIONS} ta savol import qilinadi`,
@@ -125,7 +128,7 @@ export function parseJsonQuestions(source: string): ParseResult {
 export function sheetToQuestions(
   sheet: readonly (readonly unknown[])[],
 ): ParseResult {
-  if (sheet.length === 0) return { error: "Fayl bo'sh" };
+  if (sheet.length === 0) return { error: msg("Fayl bo'sh") };
 
   const header = sheet[0].map((c) => str(c).toLowerCase());
   const col = (name: string) => header.indexOf(name.toLowerCase());
@@ -191,6 +194,6 @@ export function sheetToQuestions(
     questions.push(result);
   }
 
-  if (questions.length === 0) return { error: "Faylda savollar yo'q" };
+  if (questions.length === 0) return { error: msg("Faylda savollar yo'q") };
   return { questions };
 }

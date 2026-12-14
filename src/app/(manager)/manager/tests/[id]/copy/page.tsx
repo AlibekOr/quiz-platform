@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import { TestCopyView } from "@/components/staff/tests/test-copy-view";
 import { requireManager } from "@/lib/auth/guards";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Boshqa testdan savol qo'shish" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Boshqa testdan savol qo'shish") };
+}
 
 // Umumiy ko'rinish: o'qituvchi va menejer (ruxsat va doira view ichida tekshiriladi)
 export default async function Page({

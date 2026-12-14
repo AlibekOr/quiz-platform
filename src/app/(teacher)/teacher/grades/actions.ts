@@ -20,6 +20,7 @@ import {
   type AdjustmentInput,
   type SemesterInput,
 } from "@/lib/validators/grades";
+import { msg } from "@/lib/i18n/locale";
 
 // Semestrlar va ball tuzatishlari: faqat o'qituvchi (TASKS.md, "Huquqlar")
 
@@ -36,7 +37,7 @@ function revalidateGrades() {
 
 const nameTaken: ActionResult = {
   ok: false,
-  error: "Maydonlarni tekshiring",
+  error: msg("Maydonlarni tekshiring"),
   fieldErrors: { name: ["Bu guruhda shunday nomli semestr bor"] },
 };
 
@@ -58,7 +59,7 @@ async function overlapError(
   if (!other) return null;
   return {
     ok: false,
-    error: "Maydonlarni tekshiring",
+    error: msg("Maydonlarni tekshiring"),
     fieldErrors: {
       startDate: [`"${other.name}" semestri bilan sanalar ustma-ust tushadi`],
     },
@@ -86,12 +87,12 @@ export async function createSemester(
   if (!canAccessGroup(scope, gid)) return FORBIDDEN;
 
   if ((await db.group.count({ where: { id: gid } })) === 0)
-    return { ok: false, error: "Guruh topilmadi" };
+    return { ok: false, error: msg("Guruh topilmadi") };
   const overlap = await overlapError(gid, parsed.data);
   if (overlap) return overlap;
   const templateMissing: ActionResult = {
     ok: false,
-    error: "Maydonlarni tekshiring",
+    error: msg("Maydonlarni tekshiring"),
     fieldErrors: { templateId: ["Shablonni tanlang"] },
   };
   if (!parsed.data.templateId) return templateMissing;
@@ -112,7 +113,7 @@ export async function createSemester(
     throw e;
   }
   revalidateGrades();
-  return { ok: true, message: "Semestr qo'shildi" };
+  return { ok: true, message: msg("Semestr qo'shildi") };
 }
 
 export async function updateSemester(
@@ -129,7 +130,7 @@ export async function updateSemester(
     where: { id },
     select: { groupId: true },
   });
-  if (!current) return { ok: false, error: "Semestr topilmadi" };
+  if (!current) return { ok: false, error: msg("Semestr topilmadi") };
   const overlap = await overlapError(current.groupId, parsed.data, id);
   if (overlap) return overlap;
   try {
@@ -138,12 +139,12 @@ export async function updateSemester(
       data: semesterData(parsed.data),
     });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Semestr topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Semestr topilmadi") };
     if (isUniqueViolation(e)) return nameTaken;
     throw e;
   }
   revalidateGrades();
-  return { ok: true, message: "Semestr saqlandi" };
+  return { ok: true, message: msg("Semestr saqlandi") };
 }
 
 /** Semestr bilan birga uning topshiriqlari, ballari va tuzatishlari o'chadi */
@@ -156,11 +157,11 @@ export async function deleteSemester(
   try {
     await db.semester.delete({ where: { id } });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Semestr topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Semestr topilmadi") };
     throw e;
   }
   revalidateGrades();
-  return { ok: true, message: "Semestr o'chirildi" };
+  return { ok: true, message: msg("Semestr o'chirildi") };
 }
 
 // ---------- O'quvchi: ball tuzatish ----------
@@ -183,11 +184,11 @@ export async function addPointAdjustment(
   const student = await db.user.count({
     where: { id: sid, role: "STUDENT", archivedAt: null },
   });
-  if (student === 0) return { ok: false, error: "O'quvchi topilmadi" };
+  if (student === 0) return { ok: false, error: msg("O'quvchi topilmadi") };
   if ((await db.semester.count({ where: { id: semesterId } })) === 0)
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: { semesterId: ["Semestr topilmadi"] },
     };
 
@@ -201,7 +202,7 @@ export async function addPointAdjustment(
     },
   });
   revalidateGrades();
-  return { ok: true, message: "Tuzatish qo'shildi" };
+  return { ok: true, message: msg("Tuzatish qo'shildi") };
 }
 
 export async function deletePointAdjustment(
@@ -213,15 +214,15 @@ export async function deletePointAdjustment(
     where: { id },
     select: { semesterId: true },
   });
-  if (!adjustment) return { ok: false, error: "Tuzatish topilmadi" };
+  if (!adjustment) return { ok: false, error: msg("Tuzatish topilmadi") };
   if (!(await semesterGroupInScope(scope, adjustment.semesterId)))
     return FORBIDDEN;
   try {
     await db.pointAdjustment.delete({ where: { id } });
   } catch (e) {
-    if (isNotFound(e)) return { ok: false, error: "Tuzatish topilmadi" };
+    if (isNotFound(e)) return { ok: false, error: msg("Tuzatish topilmadi") };
     throw e;
   }
   revalidateGrades();
-  return { ok: true, message: "Tuzatish o'chirildi" };
+  return { ok: true, message: msg("Tuzatish o'chirildi") };
 }

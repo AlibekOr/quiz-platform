@@ -9,8 +9,12 @@ import { passScore } from "@/lib/grades";
 import { currentSemesterId, getSemesterGrades } from "@/lib/grades-data";
 import { groupLabel } from "@/lib/group-label";
 import { formatDate, formatSchedule } from "@/lib/time";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Guruh" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Guruh") };
+}
 
 // ADMIN: guruh kartochkasi — o'quvchilar, jadval, joriy semestr baholari (faqat ko'rish)
 export default async function AdminGroupPage({

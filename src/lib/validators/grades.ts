@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { isValidDateStr } from "@/lib/time";
+import { msg } from "@/lib/i18n/locale";
 
 // Semestr ball tizimi (PLAN.md, 17-bosqich)
 
@@ -32,7 +33,7 @@ const selectedId = (message: string) =>
 
 const intField = (min: number, max: number) =>
   z
-    .number({ error: "Son kiriting" })
+    .number({ error: msg("Son kiriting") })
     .int("Butun son bo'lsin")
     .min(min, `Kamida ${min}`)
     .max(max, `Ko'pi bilan ${max}`);
@@ -60,7 +61,7 @@ export const semesterSchema = z
       ctx.addIssue({
         code: "custom",
         path: ["endDate"],
-        message: "Tugash sanasi boshlanishdan oldin bo'lmasin",
+        message: msg("Tugash sanasi boshlanishdan oldin bo'lmasin"),
       });
   });
 export type SemesterInput = z.input<typeof semesterSchema>;
@@ -85,7 +86,7 @@ const SINGLE_KIND_VALUES: readonly string[] = [
 
 const decimalField = (min: number, max: number) =>
   z
-    .number({ error: "Son kiriting" })
+    .number({ error: msg("Son kiriting") })
     .min(min, `Kamida ${min}`)
     .max(max, `Ko'pi bilan ${max}`)
     .refine((v) => Number.isInteger(v * 2), "Butun son yoki .5");
@@ -97,14 +98,14 @@ export const categorySchema = z
       .trim()
       .min(1, "Nomini kiriting")
       .max(40, "40 belgidan oshmasin"),
-    kind: z.enum(GRADE_KIND_VALUES, { error: "Turini tanlang" }),
+    kind: z.enum(GRADE_KIND_VALUES, { error: msg("Turini tanlang") }),
     /** null — chegarasiz */
     cap: decimalField(0, 1000).nullable(),
     itemMin: decimalField(0, 100),
     /** Topshiriq maksimal bali butun son (Assignment.maxPoints) */
     itemMax: intField(1, 100),
     step: z
-      .number({ error: "Qadamni tanlang" })
+      .number({ error: msg("Qadamni tanlang") })
       .refine((v) => v === 0.5 || v === 1, "Qadam 0,5 yoki 1"),
   })
   .superRefine((c, ctx) => {
@@ -112,20 +113,23 @@ export const categorySchema = z
       ctx.addIssue({
         code: "custom",
         path: ["itemMin"],
-        message: "Eng kam ball eng ko'pdan katta bo'lmasin",
+        message: msg("Eng kam ball eng ko'pdan katta bo'lmasin"),
       });
     // Og'zaki davomat varag'ida 0 / 0,5 / 1 tugmalari bilan qo'yiladi
-    if (c.kind === "ORAL" && (c.itemMin !== 0 || c.itemMax !== 1 || c.step !== 0.5))
+    if (
+      c.kind === "ORAL" &&
+      (c.itemMin !== 0 || c.itemMax !== 1 || c.step !== 0.5)
+    )
       ctx.addIssue({
         code: "custom",
         path: ["itemMax"],
-        message: "Og'zaki: har darsda 0 / 0,5 / 1",
+        message: msg("Og'zaki: har darsda 0 / 0,5 / 1"),
       });
     if (!Number.isInteger((c.itemMax - c.itemMin) / c.step))
       ctx.addIssue({
         code: "custom",
         path: ["step"],
-        message: "Oraliq qadamga bo'linsin",
+        message: msg("Oraliq qadamga bo'linsin"),
       });
   });
 
@@ -153,7 +157,7 @@ export const templateSchema = z
       ctx.addIssue({
         code: "custom",
         path: ["failBelow"],
-        message: "O'tish balidan kichik bo'lsin",
+        message: msg("O'tish balidan kichik bo'lsin"),
       });
     const names = new Set<string>();
     const kinds = new Set<string>();
@@ -163,14 +167,14 @@ export const templateSchema = z
         ctx.addIssue({
           code: "custom",
           path: ["categories", i, "name"],
-          message: "Nom takrorlanmasin",
+          message: msg("Nom takrorlanmasin"),
         });
       names.add(key);
       if (SINGLE_KIND_VALUES.includes(c.kind) && kinds.has(c.kind))
         ctx.addIssue({
           code: "custom",
           path: ["categories", i, "kind"],
-          message: "Bu turdan bitta bo'ladi",
+          message: msg("Bu turdan bitta bo'ladi"),
         });
       kinds.add(c.kind);
     });
@@ -232,7 +236,7 @@ export const oralScoresSchema = z.object({
       z.object({
         studentId: idSchema,
         points: z
-          .enum(["", "0", "0.5", "1"], { error: "0, 0.5 yoki 1" })
+          .enum(["", "0", "0.5", "1"], { error: msg("0, 0.5 yoki 1") })
           .transform((v) => (v === "" ? null : Number(v))),
       }),
     )
@@ -243,7 +247,7 @@ export type OralScoresInput = z.input<typeof oralScoresSchema>;
 export const adjustmentSchema = z.object({
   semesterId: selectedId("Semestrni tanlang"),
   points: z
-    .number({ error: "Son kiriting" })
+    .number({ error: msg("Son kiriting") })
     .min(-1000, "Kamida -1000")
     .max(1000, "Ko'pi bilan 1000")
     .refine((v) => Number.isInteger(v * 2), "Butun son yoki .5")

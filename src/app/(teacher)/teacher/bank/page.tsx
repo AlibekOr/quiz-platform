@@ -2,8 +2,12 @@ import type { Metadata } from "next";
 import { BankView } from "@/components/teacher/bank/bank-view";
 import { requireTeacherScope } from "@/lib/auth/staff";
 import { db } from "@/lib/db";
+import { getT } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Savollar banki" };
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getT();
+  return { title: t("Savollar banki") };
+}
 
 // O'qituvchining shaxsiy banki (FEATURES.md, B qism)
 export default async function BankPage({

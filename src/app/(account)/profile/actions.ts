@@ -3,11 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { validationFailed, type ActionResult } from "@/lib/action-result";
 import { changePassword, saveOwnContacts } from "@/lib/auth/account";
-import {
-  requireRole,
-  requireStudent,
-  requireUser,
-} from "@/lib/auth/guards";
+import { requireRole, requireStudent, requireUser } from "@/lib/auth/guards";
 import {
   clearLoginFailures,
   isLoginLocked,
@@ -23,6 +19,7 @@ import {
   type OwnContactsInput,
   type UpdateProfileInput,
 } from "@/lib/validators/auth";
+import { msg } from "@/lib/i18n/locale";
 
 // O'z profili (/profile). Har bir action foydalanuvchini sessiyadan oladi — boshqa
 // odamning id'si qabul qilinmaydi
@@ -41,7 +38,7 @@ export async function updateOwnProfile(
   });
   // Sarlavhadagi ism ham yangilansin
   revalidatePath("/", "layout");
-  return { ok: true, message: "Ism-familiya saqlandi" };
+  return { ok: true, message: msg("Ism-familiya saqlandi") };
 }
 
 /** O'quvchi o'z telefoni va Telegramini saqlaydi (+998XXXXXXXXX, @username) */
@@ -54,7 +51,7 @@ export async function updateOwnContacts(
 
   await saveOwnContacts(student.id, parsed.data);
   revalidatePath("/profile");
-  return { ok: true, message: "Aloqa ma'lumotlari saqlandi" };
+  return { ok: true, message: msg("Aloqa ma'lumotlari saqlandi") };
 }
 
 /**
@@ -74,8 +71,9 @@ export async function changeOwnPassword(
   if (await isLoginLocked(limitKey)) {
     return {
       ok: false,
-      error:
+      error: msg(
         "Juda ko'p noto'g'ri urinish. 15 daqiqadan keyin qayta urinib ko'ring",
+      ),
     };
   }
 
@@ -84,7 +82,7 @@ export async function changeOwnPassword(
     await recordLoginFailure(limitKey);
     return {
       ok: false,
-      error: "Maydonlarni tekshiring",
+      error: msg("Maydonlarni tekshiring"),
       fieldErrors: { currentPassword: ["Joriy parol noto'g'ri"] },
     };
   }
@@ -96,6 +94,8 @@ export async function changeOwnPassword(
   });
   return {
     ok: true,
-    message: "Parol o'zgartirildi. Boshqa qurilmalardagi sessiyalar tugatildi",
+    message: msg(
+      "Parol o'zgartirildi. Boshqa qurilmalardagi sessiyalar tugatildi",
+    ),
   };
 }

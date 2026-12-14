@@ -399,11 +399,7 @@ function AddToTestDialog({
         {tests.length === 0 ? (
           <p className="text-sm">
             Sizda hali test yo&apos;q.{" "}
-            <Link
-              prefetch={false}
-              href="/teacher/tests"
-              className="underline"
-            >
+            <Link prefetch={false} href="/teacher/tests" className="underline">
               Testlar
             </Link>{" "}
             sahifasida test yarating.
