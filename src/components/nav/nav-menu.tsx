@@ -50,6 +50,7 @@ import {
 } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 import { LanguageSwitcher } from "./language-switcher";
+import { ThemeSwitcher } from "./theme-switcher";
 
 /**
  * prefetch — Link oldindan yuklansinmi. Har bir prefetch — Vercel'da alohida funksiya
@@ -523,6 +524,7 @@ export function NavMenu({
           />
         ))}
         <LanguageSwitcher className="px-3 py-1" />
+        <ThemeSwitcher className="px-3 py-1" />
         <form action={logout}>
           <button type="submit" className={ITEM_CLASS}>
             <LogOutIcon className="size-4" />

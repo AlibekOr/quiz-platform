@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { ThemeProvider } from "next-themes";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Toaster } from "@/components/ui/sonner";
 import { I18nProvider } from "@/lib/i18n/client";
@@ -47,7 +48,12 @@ export const metadata: Metadata = {
   appleWebApp: { capable: true, title: "Testlar", statusBarStyle: "default" },
 };
 
-export const viewport: Viewport = { themeColor: "#ffffff" };
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
+  ],
+};
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
   const locale = await getLocale();
@@ -55,12 +61,16 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang={locale}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      // next-themes <html> ga "dark" klassini gidratatsiyadan oldin qo'yadi
+      suppressHydrationWarning
     >
       <body className="flex min-h-full flex-col">
-        <I18nProvider locale={locale} dict={await clientDict("common")}>
-          {children}
-        </I18nProvider>
-        <Toaster richColors position="top-center" />
+        <ThemeProvider attribute="class" disableTransitionOnChange>
+          <I18nProvider locale={locale} dict={await clientDict("common")}>
+            {children}
+          </I18nProvider>
+          <Toaster richColors position="top-center" />
+        </ThemeProvider>
         {/* Vercel: tashriflar va tezlik statistikasi (cookie yo'q, shaxsiy ma'lumot yig'ilmaydi) */}
         <Analytics />
         <SpeedInsights />

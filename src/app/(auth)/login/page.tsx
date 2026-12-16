@@ -11,6 +11,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { LanguageSwitcher } from "@/components/nav/language-switcher";
+import { ThemeSwitcher } from "@/components/nav/theme-switcher";
 import { getT } from "@/lib/i18n/server";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from "@/lib/site";
 
@@ -47,6 +48,7 @@ export default async function LoginPage() {
         </CardContent>
       </Card>
       <LanguageSwitcher className="w-full max-w-56" />
+      <ThemeSwitcher className="w-full max-w-56" />
     </main>
   );
 }
