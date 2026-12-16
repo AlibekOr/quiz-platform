@@ -22,6 +22,7 @@
     "db:seed:admin": "tsx prisma/seed.ts --admin-only",
     "db:import-tests": "tsx prisma/import-tests.ts",
     "db:build-finals": "tsx prisma/build-finals.ts",
+    "db:apply-translations": "tsx prisma/apply-translations.ts",
     "db:studio": "prisma studio"
   },
   "dependencies": {
