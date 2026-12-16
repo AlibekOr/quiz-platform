@@ -7,8 +7,17 @@ import { useLocale } from "@/lib/i18n/client";
 import { LOCALE_NAMES, LOCALES } from "@/lib/i18n/locale";
 import { cn } from "@/lib/utils";
 
-/** O'zbekcha / Русский almashtirgich: tanlov cookie'da saqlanadi, sahifa yangilanadi */
-export function LanguageSwitcher({ className }: { className?: string }) {
+/**
+ * O'zbekcha / Русский almashtirgich: tanlov cookie'da saqlanadi, sahifa yangilanadi.
+ * compact — test sahifasi sarlavhasi uchun (UZ / RU, ikonkasiz)
+ */
+export function LanguageSwitcher({
+  className,
+  compact = false,
+}: {
+  className?: string;
+  compact?: boolean;
+}) {
   const current = useLocale();
   const [pending, startTransition] = useTransition();
 
@@ -18,7 +27,9 @@ export function LanguageSwitcher({ className }: { className?: string }) {
       aria-label="Til / Язык"
       className={cn("flex items-center gap-2", className)}
     >
-      <LanguagesIcon className="text-muted-foreground size-4 shrink-0" />
+      {!compact && (
+        <LanguagesIcon className="text-muted-foreground size-4 shrink-0" />
+      )}
       <div className="bg-muted flex flex-1 rounded-md p-0.5">
         {LOCALES.map((locale) => (
           <button
@@ -37,7 +48,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
                 : "text-muted-foreground hover:text-foreground",
             )}
           >
-            {LOCALE_NAMES[locale]}
+            {compact ? locale.toUpperCase() : LOCALE_NAMES[locale]}
           </button>
         ))}
       </div>

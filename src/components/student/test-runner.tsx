@@ -37,6 +37,7 @@ import {
 } from "./use-fullscreen";
 import { useNow } from "./use-now";
 import { useTabGuard } from "./use-tab-guard";
+import { LanguageSwitcher } from "@/components/nav/language-switcher";
 import { useT } from "@/lib/i18n/client";
 
 export type RunnerQuestion = {
@@ -221,6 +222,8 @@ export function TestRunner({
         </div>
         <div className="flex items-center gap-3">
           <SaveIndicator status={autosave.status} />
+          {/* Til almashganda sahifa joyida yangilanadi: javoblar, joriy savol va taymer saqlanadi */}
+          <LanguageSwitcher compact />
           <span
             role="timer"
             aria-label={t("Qolgan vaqt")}
