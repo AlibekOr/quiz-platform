@@ -195,11 +195,12 @@ export async function copyBankToTest(
     select: {
       id: true,
       text: true,
+      textRu: true,
       type: true,
       points: true,
       options: {
         orderBy: { order: "asc" },
-        select: { text: true, isCorrect: true },
+        select: { text: true, textRu: true, isCorrect: true },
       },
     },
   });
@@ -213,6 +214,7 @@ export async function copyBankToTest(
         data: {
           testId,
           text: q.text,
+          textRu: q.textRu,
           type: q.type,
           points: q.points,
           order: start + i,
@@ -229,6 +231,8 @@ export async function copyBankToTest(
 
 type NewBankQuestion = {
   question: QuestionInput;
+  /** Ruscha tarjima (testdan bankka saqlanganda): savol va variantlar tartibida */
+  ru?: { text: string | null; options: (string | null)[] };
   topicId: string;
   difficulty: Difficulty;
   explanation?: string | null;
@@ -267,6 +271,7 @@ async function addToBank(
           topicId: item.topicId,
           difficulty: item.difficulty,
           text: item.question.text.trim(),
+          textRu: item.ru?.text?.trim() || null,
           type: item.question.type,
           points: item.question.points,
           explanation: item.explanation ?? null,
@@ -274,6 +279,7 @@ async function addToBank(
           options: {
             create: item.question.options.map((o, oi) => ({
               text: o.text.trim(),
+              textRu: item.ru?.options[oi]?.trim() || null,
               isCorrect: o.isCorrect,
               order: oi,
             })),
@@ -303,17 +309,25 @@ export async function saveTestToBank(
     orderBy: { order: "asc" },
     select: {
       text: true,
+      textRu: true,
       type: true,
       points: true,
       options: {
         orderBy: { order: "asc" },
-        select: { text: true, isCorrect: true },
+        select: { text: true, textRu: true, isCorrect: true },
       },
     },
   });
   return addToBank(
     ownerId,
-    questions.map((question) => ({ question, ...target })),
+    questions.map((question) => ({
+      question,
+      ru: {
+        text: question.textRu,
+        options: question.options.map((o) => o.textRu),
+      },
+      ...target,
+    })),
   );
 }
 

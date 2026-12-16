@@ -720,6 +720,7 @@ model BankQuestion {
   topicId     String
   topic       Topic        @relation(fields: [topicId], references: [id], onDelete: NoAction)
   text        String
+  textRu      String? // ruscha tarjima (ixtiyoriy); testga nusxa bilan o'tadi
   type        QuestionType @default(SINGLE)
   difficulty  Difficulty   @default(MEDIUM)
   points      Int          @default(1)
@@ -739,6 +740,7 @@ model BankOption {
   bankQuestionId String
   bankQuestion   BankQuestion @relation(fields: [bankQuestionId], references: [id], onDelete: Cascade)
   text           String
+  textRu         String?
   isCorrect      Boolean      @default(false)
   order          Int
 }

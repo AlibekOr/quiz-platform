@@ -262,6 +262,43 @@ describe("takroriy savollar", () => {
     });
   });
 
+  it("ruscha tarjima testdan bankka va bankdan yangi testga o'tadi", async () => {
+    const from = await test("Manba");
+    await db.question.create({
+      data: {
+        testId: from,
+        text: "Savol",
+        textRu: "Вопрос",
+        order: 0,
+        options: {
+          create: [
+            { text: "Ha", textRu: "Да", isCorrect: true, order: 0 },
+            { text: "5", isCorrect: false, order: 1 },
+          ],
+        },
+      },
+    });
+    await saveTestToBank(alibek.id, from, { topicId: js, difficulty: "EASY" });
+    const bq = await db.bankQuestion.findFirstOrThrow({
+      where: { text: "Savol" },
+      select: { id: true },
+    });
+
+    const to = await test("Nusxa");
+    await copyBankToTest(alibek.id, to, [bq.id]);
+    const copied = await db.question.findFirstOrThrow({
+      where: { testId: to },
+      select: {
+        textRu: true,
+        options: { orderBy: { order: "asc" }, select: { textRu: true } },
+      },
+    });
+    expect(copied).toEqual({
+      textRu: "Вопрос",
+      options: [{ textRu: "Да" }, { textRu: null }],
+    });
+  });
+
   it("import: fayl ichidagi takror o'tkaziladi, yangi mavzu nomi bilan yaratiladi", async () => {
     const q = (text: string) => ({
       text,
