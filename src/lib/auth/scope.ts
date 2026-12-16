@@ -94,9 +94,7 @@ export function canAccessGroup(scope: Scope, groupId: string): boolean {
  * ustidan yozmaydi.
  */
 export function groupScopeWhere(scope: Scope): Prisma.GroupWhereInput {
-  return scope.kind === "all"
-    ? {}
-    : { AND: [{ id: { in: scope.groupIds } }] };
+  return scope.kind === "all" ? {} : { AND: [{ id: { in: scope.groupIds } }] };
 }
 
 /**
