@@ -1,0 +1,366 @@
+# 8 | g8-blok-29 | 8-sinf CS · Blok 29 — Qiyin | 8 класс CS · Блок 29 — Сложный | 40
+? Telefon kamerasi 12 megapiksel. Bu bitta rasmda taxminan nechta piksel borligini bildiradi?
+?? Камера телефона 12 мегапикселей. Сколько примерно пикселей в одном снимке?
++ 12 million | 12 миллионов
+- 12 ming | 12 тысяч
+- 1,2 million | 1,2 миллиона
+- 12 milliard | 12 миллиардов
+? Protsessor 3 GHz. U 1 soniyada taxminan nechta takt bajaradi?
+?? Процессор 3 ГГц. Сколько примерно тактов он выполняет за 1 секунду?
++ 3 milliard | 3 миллиарда
+- 3 ming | 3 тысячи
+- 3 million | 3 миллиона
+- 300 milliard | 300 миллиардов
+? Matn fayli: har bir belgi 1 bayt. 500 sahifa, har sahifada 2000 belgi. Fayl hajmi taxminan qancha?
+?? Текстовый файл: каждый символ — 1 байт. 500 страниц по 2000 символов. Каков примерно размер?
++ Taxminan 1 MB | Примерно 1 МБ
+- Taxminan 1 GB | Примерно 1 ГБ
+- Taxminan 2 KB | Примерно 2 КБ
+- Taxminan 500 KB va 2000 bayt | Примерно 500 КБ и 2000 байт
+? Kompyuter yoqilganda bir necha marta "bip" signali chiqib, ekran qora qoldi. Muammo ehtimoli yuqori qaysi bosqichda?
+?? При включении компьютер несколько раз пищит, экран остаётся чёрным. На каком этапе вероятнее проблема?
++ POST tekshiruvida (apparat qismida) | На проверке POST (в «железе»)
+- Brauzer kengaytmalarida va internet sozlamalarida, chunki sahifa ochilmayapti | В расширениях браузера и настройках интернета, раз страница не открывается
+- Elektron pochtada | В электронной почте
+- Antivirus bazasida | В базе антивируса
+? Bir xil fayl ikki marta yuklab olingan: "rasm.png" va "rasm (1).png". Bu qanday sodir bo'lgan?
+?? Один файл скачали дважды: «rasm.png» и «rasm (1).png». Как это произошло?
++ Nomlar to'qnashmasligi uchun brauzer raqam qo'shgan | Браузер добавил номер, чтобы имена не совпали
+- Fayl o'z-o'zidan ikkiga bo'lingan va endi ikkalasi yarim hajmga ega bo'lib qolgan | Файл сам разделился надвое, и теперь у обоих половина размера
+- Virus nusxalagan | Скопировал вирус
+- Fayl kengaytmasi o'zgargan | Изменилось расширение
+? Tarmoqda 30 ta kompyuter internetga bitta router orqali chiqadi. Tashqi saytlar ularni qanday ko'radi?
+?? 30 компьютеров выходят в интернет через один роутер. Как их видят внешние сайты?
++ Odatda bitta umumiy tashqi IP-manzil orqali | Обычно через один общий внешний IP
+- Har biri o'zining yagona va doimiy tashqi IP-manzili bilan alohida ko'rinadi | Каждый виден отдельно со своим постоянным внешним IP
+- Umuman ko'rinmaydi | Вообще не видны
+- Faqat MAC-manzil bilan | Только по MAC-адресу
+? DNS serverlar ishlamay qolsa, quyidagilardan qaysi biri baribir ishlashi mumkin?
+?? Если DNS-серверы перестали работать, что из перечисленного всё равно может работать?
++ IP-manzil bilan saytga kirish | Вход на сайт по IP-адресу
+- Domen nomini brauzerga yozib, istalgan saytni odatdagidek ochish | Открывать любой сайт, вводя доменное имя как обычно
+- Hech narsa | Ничего
+- Faqat elektron pochta domen bilan | Только почта по домену
+? Sayt "200 OK" javobini qaytardi. Bu nimani bildiradi?
+?? Сайт вернул ответ «200 OK». Что это значит?
++ So'rov muvaffaqiyatli bajarildi | Запрос выполнен успешно
+- Sahifa topilmadi va server foydalanuvchini boshqa saytga yo'naltirib yubordi | Страница не найдена, и сервер перенаправил на другой сайт
+- Ruxsat yo'q | Нет доступа
+- Server buzildi | Сервер сломался
+? Kimdir sizning nomingizdan soxta akkaunt ochib, do'stlaringizdan pul so'rayapti. Bu qanday hujum?
+?? Кто-то создал фейковый аккаунт от вашего имени и просит у друзей деньги. Что это за атака?
++ Shaxsni o'g'irlash (impersonatsiya) | Кража личности (имперсонация)
+- Kompyuter virusining diskni shifrlashi va to'lov talab qilishi (ransomware) | Шифрование диска вирусом с требованием выкупа (ransomware)
+- DDoS | DDoS
+- Spam filtri | Спам-фильтр
+? Xavfsizlik nuqtai nazaridan qaysi parol eng kuchli?
+?? Какой пароль самый надёжный с точки зрения безопасности?
++ tog-olma-7-yashil-Daryo!
+- Password2026
+- qwerty123456
+- 11111111111111111111111111
+? Algoritm: s = 0 → For i = 1 dan 100 gacha: s = s + i → Output s. Natija?
+?? Алгоритм: s = 0 → For i = 1 до 100: s = s + i → Output s. Результат?
++ 5050
+- 5000
+- 10000
+- 100
+// ok
+? Algoritm: n = 10 → c = 0 → While (n != 1): If (n % 2 == 0) n = n / 2, aks holda n = 3 * n + 1; c = c + 1 → Output c. Natija?
+?? Алгоритм: n = 10 → c = 0 → While (n != 1): If (n % 2 == 0) n = n / 2, иначе n = 3 * n + 1; c = c + 1 → Output c. Результат?
++ 6
+- 5
+- 10
+- 4
+? Algoritm: x = 2 → For i = 1 dan 3 gacha: x = x * x → Output x. Natija?
+?? Алгоритм: x = 2 → For i = 1 до 3: x = x * x → Output x. Результат?
++ 256
+- 8
+- 16
+- 1024
+? Algoritm: k = 0 → For i = 1 dan 4 gacha: For j = i dan 4 gacha: k = k + 1 → Output k. Natija?
+?? Алгоритм: k = 0 → For i = 1 до 4: For j = i до 4: k = k + 1 → Output k. Результат?
++ 10
+- 16
+- 4
+- 8
+? Algoritm: a = 7 → b = 3 → If (a > b AND NOT (a > 10)) Output "Ha", aks holda Output "Yo'q". Natija?
+?? Алгоритм: a = 7 → b = 3 → If (a > b AND NOT (a > 10)) Output "Ha", иначе Output "Yo'q". Результат?
++ Ha | Ha
+- Yo'q | Yo'q
+- Xato | Xato
+- 7 | 7
+? Eng kichigini topish: min = 100 → sonlar 45, 12, 78, 9, 30 → If (son < min) min = son → Output min. Natija?
+?? Поиск минимума: min = 100 → числа 45, 12, 78, 9, 30 → If (son < min) min = son → Output min. Результат?
++ 9
+- 12
+- 100
+- 30
+? Algoritm: a = 10 → b = 3 → While (a >= b): a = a - b → Output a. Natija (a ning qoldig'i)?
+?? Алгоритм: a = 10 → b = 3 → While (a >= b): a = a - b → Output a. Результат (остаток a)?
++ 1
+- 3
+- 0
+- 7
+? Algoritm: t = "" → For i = 3 dan 1 gacha (qadam -1): t = t & ToString(i) & "-" → Output t. Natija?
+?? Алгоритм: t = "" → For i = 3 до 1 (шаг -1): t = t & ToString(i) & "-" → Output t. Результат?
++ 3-2-1-
+- 1-2-3-
+- 3-2-1
+- 6-
+? Dasturchi "For i = 1 dan 10 gacha: summa = 0, summa = summa + i" deb yozdi va natija 10 chiqdi. Xato nimada?
+?? Программист написал «For i = 1 до 10: summa = 0, summa = summa + i», и результат получился 10. В чём ошибка?
++ summa = 0 sikl ichida turibdi | summa = 0 стоит внутри цикла
+- For siklini 10 marta emas, 100 marta aylantirish kerak edi, shunda natija to'g'ri chiqadi | Цикл нужно было крутить 100 раз, а не 10, тогда результат будет верным
+- i o'zgaruvchisi String turida | Переменная i имеет тип String
+- Xato yo'q, natija to'g'ri | Ошибки нет, результат верный
+? Kalkulyator: amal tanlash uchun 4 ta alohida If o'rniga "If / aks holda If" zanjiri ishlatildi. Afzalligi nima?
+?? Калькулятор: вместо 4 отдельных If использовали цепочку «If / иначе If». В чём преимущество?
++ Mos shart topilgach, qolganlari tekshirilmaydi | После совпадения остальные условия не проверяются
+- Dastur bir vaqtning o'zida barcha 4 ta amalni bajarib, natijalarni birga chiqaradi | Программа выполняет сразу все 4 операции и выводит результаты вместе
+- Hech qanday farqi yo'q | Никакой разницы
+- Bo'lish ishlamaydi | Деление не работает
+? Talaba baholash tizimiga 120 ball kiritildi (maks 100). To'g'ri dastur qanday harakat qiladi?
+?? В систему оценивания ввели балл 120 (макс 100). Как поступит правильная программа?
++ Xato haqida xabar berib, qayta so'raydi | Сообщит об ошибке и запросит снова
+- 120 ni qabul qilib, "A'lo" bahoni qo'yadi, chunki ball qancha ko'p bo'lsa shuncha yaxshi | Примет 120 и поставит «Отлично», ведь чем больше балл, тем лучше
+- 100 deb hisoblaydi va hech narsa demaydi | Посчитает как 100 и промолчит
+- Dasturni yopadi | Закроет программу
+? Bankomat: kunlik yechish limiti 1 000 000. Bugun 700 000 yechildi. Hozir 400 000 so'ralsa nima bo'ladi?
+?? Банкомат: дневной лимит снятия 1 000 000. Сегодня уже снято 700 000. Что будет при запросе 400 000?
++ Rad etiladi: limitdan 100 000 oshadi | Отказ: превышение лимита на 100 000
+- Beriladi, chunki kunlik limit har bir operatsiyaga alohida hisoblanadi va qo'shilmaydi | Выдаст: лимит считается на каждую операцию отдельно и не суммируется
+- 300 000 beriladi va xabar chiqmaydi | Выдаст 300 000 молча
+- Karta bloklanadi | Карта заблокируется
+? Google Sheets: =ROUND(7,456; 1) nima beradi?
+?? Google Sheets: что даст =ROUND(7,456; 1)?
++ 7,5
+- 7,4
+- 7
+- 7,46
+? Google Sheets: A1 = 5. A2 ga =A1+1 yozilib, u A3, A4 ga pastga ko'chirildi (A3 = A2+1 ...). A4 da nima bo'ladi?
+?? Google Sheets: A1 = 5. В A2 записали =A1+1 и протянули вниз до A4 (A3 = A2+1 ...). Что будет в A4?
++ 8
+- 6
+- 5
+- 9
+? Bulutda "Owner" huquqidagi foydalanuvchi akkauntini yopsa, unga tegishli ulashilgan fayllar bilan nima bo'lishi mumkin?
+?? Если пользователь с правами «Owner» закроет аккаунт, что может стать с его расшаренными файлами?
++ Boshqalar ham kira olmay qolishi mumkin | Другие тоже могут потерять доступ
+- Fayllar avtomatik ravishda eng ko'p ko'rgan foydalanuvchiga meros bo'lib o'tadi va saqlanadi | Файлы автоматически переходят тому, кто их чаще смотрел, и сохраняются
+- Hech narsa o'zgarmaydi | Ничего не изменится
+- Fayllar ikki baravar kattalashadi | Файлы увеличатся вдвое
+? Git: branch "feature" da 3 ta commit qilindi, keyin "git checkout main" va "git merge feature". Natija qanday?
+?? Git: в ветке «feature» сделали 3 коммита, затем «git checkout main» и «git merge feature». Каков результат?
++ 3 ta commit main ga qo'shiladi | 3 коммита попадут в main
+- feature branchdagi barcha commitlar yo'qolib, main avvalgi holatda qoladi | Все коммиты feature пропадут, а main останется прежним
+- main branch yo'qoladi | Ветка main исчезнет
+- Faqat birinchi commit qo'shiladi | Добавится только первый коммит
+? Git'da merge konflikti chiqdi. Faylda "<<<<<<<", "=======", ">>>>>>>" belgilari paydo bo'ldi. Ular nimani ko'rsatadi?
+?? В Git возник конфликт слияния, в файле появились «<<<<<<<», «=======», «>>>>>>>». Что они показывают?
++ Ikki branchning to'qnashgan qismlarini | Конфликтующие части двух веток
+- Faylning shifrlangan qismlari, ularni faqat maxsus kalit bilan ochish mumkin | Зашифрованные части файла, открываемые только специальным ключом
+- Virus belgilari | Признаки вируса
+- Commit xabarlari | Сообщения коммитов
+? DevOps'da "CI/CD" nimani anglatadi?
+?? Что означает «CI/CD» в DevOps?
++ Kodni avtomatik tekshirish va chiqarish | Автоматическая проверка и выпуск кода
+- Kompyuter ichidagi protsessor va disklarning (CPU va CD) yangi turi | Новый тип процессоров и дисков (CPU и CD) в компьютере
+- Ijtimoiy tarmoq nomi | Название соцсети
+- Fayl kengaytmasi | Расширение файла
+? Kiberxavfsizlikda "eng kam huquq" (least privilege) tamoyili nimani bildiradi?
+?? Что означает принцип «наименьших привилегий» (least privilege) в кибербезопасности?
++ Har kimga faqat kerakli huquq beriladi | Каждому даются только необходимые права
+- Barcha xodimlarga administrator huquqi berilib, ular hamma narsani o'zgartira oladi | Всем сотрудникам даются права администратора, чтобы они могли всё менять
+- Parol kerak emas | Пароль не нужен
+- Faqat bitta kompyuter ishlatiladi | Используется один компьютер
+? Shifoxona qog'oz kartalardan elektron tizimga o'tdi, lekin internet tez-tez uziladi. Eng muhim qo'shimcha chora qaysi?
+?? Больница перешла с бумажных карт на электронную систему, но интернет часто пропадает. Какая дополнительная мера важнее всего?
++ Oflayn ishlash va zaxira ulanish | Офлайн-режим и резервное подключение
+- Barcha kompyuterlarni o'chirib, yana qog'oz kartalarga to'liq qaytish va tizimdan voz kechish | Выключить все компьютеры, полностью вернуться к бумаге и отказаться от системы
+- Monitorlarni kattalashtirish | Поставить мониторы побольше
+- Xodimlarni kamaytirish | Сократить персонал
+
+# 8 | g8-blok-30 | 8-sinf CS · Blok 30 — Qiyin | 8 класс CS · Блок 30 — Сложный | 40
+? 4K video (3840 × 2160) 1080p (1920 × 1080) ga nisbatan necha baravar ko'p pikselga ega?
+?? Во сколько раз больше пикселей у 4K (3840 × 2160), чем у 1080p (1920 × 1080)?
++ 4 baravar | В 4 раза
+- 2 baravar | В 2 раза
+- 8 baravar | В 8 раз
+- 1,5 baravar | В 1,5 раза
+? Telefon batareyasi 4000 mAh. Telefon soatiga o'rtacha 400 mAh sarflasa, taxminan necha soat ishlaydi?
+?? Батарея телефона 4000 мАч. Если телефон тратит в среднем 400 мАч в час, сколько он проработает?
++ 10 soat | 10 часов
+- 4 soat | 4 часа
+- 40 soat | 40 часов
+- 1,6 soat | 1,6 часа
+? 32 bitli tizim ko'pi bilan taxminan 4 GB RAM bilan ishlay oladi. Buning sababi nima?
+?? 32-битная система может работать максимум примерно с 4 ГБ ОЗУ. В чём причина?
++ 2³² ta manzil ≈ 4 milliard bayt | 2³² адресов ≈ 4 миллиарда байт
+- 32 bitli tizimlar faqat 32 ta dasturni ochishga ruxsat beradi va qolgan xotira bloklanadi | 32-битные системы разрешают открыть только 32 программы, остальная память блокируется
+- Monitor kichik bo'lgani uchun | Из-за маленького монитора
+- Internet sekinligi uchun | Из-за медленного интернета
+? SSD 500 MB/s tezlikda ishlaydi. 20 GB fayl taxminan qancha vaqtda nusxalanadi? (1 GB = 1000 MB)
+?? SSD работает со скоростью 500 МБ/с. Примерно за сколько скопируется файл 20 ГБ? (1 ГБ = 1000 МБ)
++ 40 soniya | 40 секунд
+- 4 soniya | 4 секунды
+- 400 soniya | 400 секунд
+- 10 daqiqa | 10 минут
+? Saytning IP-manzili o'zgardi, lekin brauzeringiz hali eski manzilga murojaat qilyapti. Ehtimoliy sababi nima?
+?? IP-адрес сайта сменился, а браузер всё ещё обращается к старому. Вероятная причина?
++ Eski DNS javobi keshda saqlangan | Старый ответ DNS сохранён в кеше
+- Saytning domeni avtomatik ravishda boshqa egaga o'tib ketgan va endi uni qaytarib bo'lmaydi | Домен сайта автоматически перешёл другому владельцу и вернуть его нельзя
+- Klaviatura buzilgan | Сломалась клавиатура
+- Monitor eski | Старый монитор
+? Port raqami 443 odatda qaysi protokol uchun ishlatiladi?
+?? Для какого протокола обычно используется порт 443?
++ HTTPS
+- HTTP (shifrlanmagan) | HTTP (без шифрования)
+- Elektron pochta POP3 protokoli | Почтовый протокол POP3
+- Bluetooth
+? Bitta veb-sahifa ochilganda brauzer odatda nechta so'rov yuboradi?
+?? Сколько запросов обычно отправляет браузер при открытии одной веб-страницы?
++ Ko'p: HTML, CSS, rasm va skriptlar uchun | Много: за HTML, CSS, картинками и скриптами
+- Har doim aniq bitta so'rov, chunki sahifa bitta fayl bo'lib keladi | Всегда ровно один, ведь страница приходит одним файлом
+- Hech qanday so'rov yubormaydi | Не отправляет запросов
+- Faqat DNS so'rovi | Только DNS-запрос
+? DDoS hujumi nima?
+?? Что такое DDoS-атака?
++ Ko'p qurilmadan so'rov yuborib, serverni ishdan chiqarish | Перегрузка сервера запросами с множества устройств
+- Bitta foydalanuvchining parolini telefon orqali so'rab olish va undan foydalanish | Выманивание пароля одного пользователя по телефону и его использование
+- Fayllarni arxivlash | Архивация файлов
+- Antivirusni yangilash | Обновление антивируса
+? Begona ilova sizdan Google akkauntingiz parolini o'zining oynasida kiritishni so'radi. To'g'ri yo'l qaysi?
+?? Стороннее приложение просит ввести пароль от Google прямо в своём окне. Как правильно?
++ Faqat rasmiy "Google orqali kirish" oynasidan foydalanish | Входить только через официальное окно «Войти через Google»
+- Parolni to'g'ridan-to'g'ri ilovaga yozib berish, chunki ilova uni albatta xavfsiz saqlaydi | Вписать пароль прямо в приложение — оно точно сохранит его безопасно
+- Parolni ilova egasiga Telegram orqali yuborish | Отправить пароль владельцу приложения в Telegram
+- Parolni o'zgartirib, keyin yuborish | Сменить пароль и затем отправить
+? Shifrlangan xabarni faqat kalitga ega odam o'qiy olishi qaysi tushunchaga to'g'ri keladi?
+?? Какому понятию соответствует то, что зашифрованное сообщение может прочитать только владелец ключа?
++ Maxfiylik (konfidensiallik) | Конфиденциальность
+- Ochiqlik va hamma uchun erkin foydalanish imkoniyati | Открытость и свободный доступ для всех
+- Tezkorlik | Быстродействие
+- Arxivlash | Архивация
+? Algoritm: n = 5 → For i = 1 dan n gacha: Output n - i + 1. Qaysi ketma-ketlik chiqadi?
+?? Алгоритм: n = 5 → For i = 1 до n: Output n - i + 1. Какая последовательность выведется?
++ 5 4 3 2 1
+- 1 2 3 4 5
+- 5 5 5 5 5
+- 4 3 2 1 0
+? Algoritm: a = 0 → b = 1 → For i = 1 dan 6 gacha: t = a + b, a = b, b = t → Output a. Natija?
+?? Алгоритм: a = 0 → b = 1 → For i = 1 до 6: t = a + b, a = b, b = t → Output a. Результат?
++ 8
+- 5
+- 13
+- 6
+// ok
+? Algoritm: s = 0 → For i = 1 dan 5 gacha: If (i % 2 == 1) s = s + i, aks holda s = s - i → Output s. Natija?
+?? Алгоритм: s = 0 → For i = 1 до 5: If (i % 2 == 1) s = s + i, иначе s = s - i → Output s. Результат?
++ 3
+- 15
+- 9
+- -3
+// ok
+? Algoritm: n = 36 → k = 0 → For i = 1 dan n gacha: If (n % i == 0) k = k + 1 → Output k. Natija?
+?? Алгоритм: n = 36 → k = 0 → For i = 1 до n: If (n % i == 0) k = k + 1 → Output k. Результат?
++ 9
+- 6
+- 36
+- 8
+? Algoritm: x = 1 → c = 0 → While (x < 1000): x = x * 10, c = c + 1 → Output c. Natija?
+?? Алгоритм: x = 1 → c = 0 → While (x < 1000): x = x * 10, c = c + 1 → Output c. Результат?
++ 3
+- 4
+- 1000
+- 2
+? Algoritm: p = "parol" → If (Len(p) >= 8) Output "Kuchli", aks holda If (Len(p) >= 5) Output "O'rta", aks holda Output "Kuchsiz". Natija?
+?? Алгоритм: p = "parol" → If (Len(p) >= 8) Output "Kuchli", иначе If (Len(p) >= 5) Output "O'rta", иначе Output "Kuchsiz". Результат?
++ O'rta | O'rta
+- Kuchli | Kuchli
+- Kuchsiz | Kuchsiz
+- parol | parol
+? Qaysi sikl kamida bir marta albatta bajariladi, hatto shart boshidanoq False bo'lsa ham?
+?? Какой цикл обязательно выполнится хотя бы раз, даже если условие изначально False?
++ Do ... While
+- While ... (oldindan shart) | While ... (предусловие)
+- For (1 dan 0 gacha) | For (от 1 до 0)
+- Hech qaysi | Никакой
+? Dastur: Input a (Integer) → Output 10 / a. Qaysi kiritilgan qiymat dasturni ishdan chiqaradi?
+?? Программа: Input a (Integer) → Output 10 / a. Какое введённое значение сломает программу?
++ 0
+- 1
+- -5
+- 10
+? Mantiqiy ifoda: NOT (A AND B) qachon False bo'ladi?
+?? Когда логическое выражение NOT (A AND B) равно False?
++ A va B ikkalasi True bo'lganda | Когда A и B оба True
+- A va B ikkalasi False bo'lganda, chunki inkor hamma narsani teskari qiladi | Когда A и B оба False, ведь отрицание всё переворачивает
+- Faqat A True bo'lganda | Только когда A True
+- Hech qachon | Никогда
+? Kalkulyator "Davom etasizmi? (ha/yo'q)" deb so'raydi. Foydalanuvchi "HA" yozdi, dastur esa to'xtadi. Sabab nima?
+?? Калькулятор спрашивает «Продолжить? (ha/yo'q)». Пользователь ввёл «HA», а программа остановилась. Причина?
++ "HA" ≠ "ha": katta-kichik harf farqlanadi | «HA» ≠ «ha»: регистр различается
+- Foydalanuvchi juda tez yozgani uchun dastur javobni qabul qilishga ulgurmadi | Пользователь печатал слишком быстро, и программа не успела принять ответ
+- Kompyuter xotirasi to'lgan | Память компьютера заполнена
+- Xato yo'q | Ошибки нет
+? Talaba baholash: 30 talabadan 6 tasi "a'lo" oldi. "A'lo" olganlar foizi qancha?
+?? Оценивание: из 30 студентов 6 получили «отлично». Каков процент отличников?
++ 20%
+- 6%
+- 30%
+- 18%
+? Mini bankomat: har yechishda 1% komissiya olinadi. 200 000 yechilsa, balansdan jami qancha kamayadi?
+?? Мини-банкомат: за каждое снятие берётся комиссия 1%. Сколько всего спишется с баланса при снятии 200 000?
++ 202 000
+- 200 000
+- 220 000
+- 198 000
+? Google Sheets: =COUNTIF(A1:A10; ">=60") nimani hisoblaydi?
+?? Google Sheets: что считает =COUNTIF(A1:A10; ">=60")?
++ 60 va undan katta qiymatlar sonini | Количество значений от 60 и выше
+- A1:A10 dagi barcha qiymatlar yig'indisini va ulardan 60 ni ayirib natijani | Сумму всех значений A1:A10 минус 60
+- Eng katta qiymatni | Наибольшее значение
+- Bo'sh katakchalarni | Пустые ячейки
+? Google Sheets: =VLOOKUP qanday vazifani bajaradi?
+?? Google Sheets: какую задачу выполняет =VLOOKUP?
++ Jadvaldan kalit bo'yicha qiymat topadi | Ищет значение в таблице по ключу
+- Jadvaldagi barcha qatorlarni teskari tartibda joylashtirib, ularni rangga bo'yaydi | Переворачивает все строки таблицы и раскрашивает их
+- Matnni tarjima qiladi | Переводит текст
+- Grafik chizadi | Строит график
+? Git: noto'g'ri faylni "git add" qildingiz, lekin hali commit qilmadingiz. Uni staging'dan qanday chiqarasiz?
+?? Git: вы сделали «git add» не тому файлу, но ещё не закоммитили. Как убрать его из staging?
++ git restore --staged fayl | git restore --staged файл
+- git push origin fayl | git push origin файл
+- git init fayl | git init файл
+- git clone fayl --all-branches | git clone файл --all-branches
+? Jamoaviy loyihada har kim to'g'ridan-to'g'ri main branchga push qilmasligi uchun nima qilinadi?
+?? Что делают, чтобы в командном проекте никто не пушил напрямую в main?
++ Branch + pull request + ko'rib chiqish | Ветка + pull request + ревью
+- Hamma bitta umumiy kompyuterdan, bitta akkaunt va bitta parol bilan ishlaydi | Все работают с одного компьютера, одного аккаунта и пароля
+- Git ishlatilmaydi | Git не используется
+- Repo public qilinadi | Репозиторий делают публичным
+? Kompaniya xodimlari ishni uydan bulut orqali qilishmoqda. Ma'lumot xavfsizligi uchun eng muhim talab qaysi?
+?? Сотрудники компании работают из дома через облако. Какое требование важнее всего для безопасности данных?
++ 2FA va kirish huquqlarini boshqarish | 2FA и управление правами доступа
+- Barcha fayllarni "havolasi bor har kim tahrirlay oladi" rejimida ochiq qoldirish | Оставить все файлы открытыми для редактирования «всем, у кого есть ссылка»
+- Katta monitor sotib olish | Купить большой монитор
+- Internetni o'chirish | Отключить интернет
+? Ma'lumotlar bilan ishlashda "Big Data" deganda nima tushuniladi?
+?? Что понимают под «Big Data» при работе с данными?
++ Juda katta va tez o'sadigan ma'lumotlar hajmi | Очень большие и быстро растущие объёмы данных
+- Monitor ekranida juda katta shriftda yozilgan va uzoqdan ko'rinadigan matn | Текст очень крупным шрифтом на мониторе, видимый издалека
+- Bitta katta fayl | Один большой файл
+- Katta kompyuter | Большой компьютер
+? Brauzer manzil satriga "192.168.1.1" yozilsa, odatda nima ochiladi?
+?? Что обычно откроется, если ввести в адресной строке «192.168.1.1»?
++ Uy routerining sozlamalar sahifasi | Страница настроек домашнего роутера
+- Google qidiruv tizimining O'zbekistondagi rasmiy bosh sahifasi | Официальная главная страница Google в Узбекистане
+- Kompyuterning BIOS oynasi | Окно BIOS компьютера
+- Elektron pochta | Электронная почта
+? Algoritm: a = 3 → b = 5 → c = 0 → If (a > b) c = a - b, aks holda c = b - a → Output c * 10. Natija?
+?? Алгоритм: a = 3 → b = 5 → c = 0 → If (a > b) c = a - b, иначе c = b - a → Output c * 10. Результат?
++ 20
+- -20
+- 80
+- 2

@@ -1,0 +1,363 @@
+# 9 | g9-blok-22 | 9-sinf UX/UI · Blok 22 — Oson | 9 класс UX/UI · Блок 22 — Лёгкий | 40
+? <ol start="5"><li>A</li><li>B</li></ol> kodida "B" qaysi raqam bilan ko'rsatiladi?
+?? Каким номером будет показан пункт «B» в коде <ol start="5"><li>A</li><li>B</li></ol>?
++ 6
+- 2
+- 5
+- 7
+? <ol type="A"> ro'yxati elementlari qanday belgilanadi?
+?? Как маркируются пункты списка <ol type="A">?
++ A, B, C | A, B, C
+- 1, 2, 3 | 1, 2, 3
+- i, ii, iii | i, ii, iii
+- ●, ●, ● (nuqtalar) | ●, ●, ● (точки)
+? Elektron pochta manzili kiritiladigan maydon uchun eng mos input turi qaysi?
+?? Какой тип input лучше всего подходит для поля ввода e-mail?
++ type="email"
+- type="text-mail"
+- type="address"
+- type="message"
+? <input type="number" min="1" max="10" step="3"> maydonida qaysi qiymat to'g'ri hisoblanadi?
+?? Какое значение допустимо в поле <input type="number" min="1" max="10" step="3">?
++ 7
+- 6
+- 12
+- 0
+? <input maxlength="4"> maydoniga foydalanuvchi ko'pi bilan nechta belgi yoza oladi?
+?? Сколько символов максимум сможет ввести пользователь в <input maxlength="4">?
++ 4
+- 3
+- 5
+- Cheklanmagan | Без ограничений
+? <input type="checkbox" checked> sahifa ochilganda qanday holatda bo'ladi?
+?? В каком состоянии будет <input type="checkbox" checked> при открытии страницы?
++ Belgilangan | Отмеченным
+- Belgilanmagan va o'zgartirib bo'lmaydigan (bloklangan) | Неотмеченным и заблокированным для изменений
+- Ko'rinmaydigan | Невидимым
+- Xato beradi | Выдаст ошибку
+? Surgich (slayder) ko'rinishidagi son kiritish maydoni qaysi?
+?? Какое поле ввода числа выглядит как ползунок (слайдер)?
++ type="range"
+- type="slider"
+- type="scroll"
+- type="number-line"
+? <label for="ism"> qaysi elementga bog'lanadi?
+?? К какому элементу привязывается <label for="ism">?
++ id="ism" bo'lgan elementga | К элементу с id="ism"
+- name="ism" bo'lgan barcha elementlarga birdaniga | Ко всем элементам с name="ism" сразу
+- class="ism" bo'lgan elementga | К элементу с class="ism"
+- Sahifadagi birinchi inputga | К первому input на странице
+? "Biz bilan bog'laning" havolasi bosilganda pochta dasturi ochilishi uchun href qanday yoziladi?
+?? Как записать href, чтобы при нажатии «Свяжитесь с нами» открылась почтовая программа?
++ mailto:info@site.uz
+- email:info@site.uz
+- http://info@site.uz
+- send-to:info@site.uz
+? Telefon raqamiga qo'ng'iroq qilish havolasi qaysi?
+?? Какая ссылка позволяет позвонить по номеру телефона?
++ <a href="tel:+998901234567">
+- <a href="call:+998901234567">
+- <a phone="+998901234567">
+- <a href="phone://+998901234567">
+? Bir sahifadagi "kontakt" bo'limiga (id="kontakt") o'tuvchi havola qaysi?
+?? Какая ссылка ведёт к разделу «kontakt» (id="kontakt") на той же странице?
++ <a href="#kontakt">
+- <a href="kontakt">
+- <a href=".kontakt">
+- <a href="/id/kontakt">
+? <textarea rows="5"> nimani belgilaydi?
+?? Что задаёт <textarea rows="5">?
++ Maydon 5 qator balandlikda ko'rinadi | Поле видно высотой в 5 строк
+- Foydalanuvchi ko'pi bilan 5 ta so'z yoza oladi, keyin maydon yopiladi | Пользователь может ввести максимум 5 слов, затем поле закроется
+- 5 ta maydon yaratadi | Создаёт 5 полей
+- Matn 5 px bo'ladi | Текст будет 5 px
+? <select> ichidagi har bir variant qaysi teg bilan yoziladi?
+?? Каким тегом записывается каждый вариант внутри <select>?
++ <option>
+- <item>
+- <li>
+- <choice>
+? <select> ichidan bir vaqtda bir nechta variant tanlash imkonini beruvchi atribut qaysi?
+?? Какой атрибут позволяет выбрать в <select> сразу несколько вариантов?
++ multiple
+- several
+- many
+- checkboxes
+? <fieldset> guruhining sarlavhasi qaysi teg bilan yoziladi?
+?? Каким тегом пишется заголовок группы <fieldset>?
++ <legend>
+- <title>
+- <caption>
+- <header>
+? <a href="dars.pdf" download> havolasi bosilganda nima bo'ladi?
+?? Что произойдёт при нажатии на ссылку <a href="dars.pdf" download>?
++ Fayl yuklab olinadi | Файл скачается
+- Fayl serverdan butunlay o'chiriladi va boshqa hech kim uni ocha olmaydi | Файл удалится с сервера, и никто больше не сможет его открыть
+- Fayl chop etiladi | Файл распечатается
+- Sahifa yopiladi | Страница закроется
+? Rasm asli 400 × 300 px. Unga faqat width="200" berilsa, balandligi qancha bo'ladi?
+?? Исходное фото 400 × 300 px. Если задать только width="200", какой будет высота?
++ 150 px
+- 300 px
+- 200 px
+- 100 px
+? Kodda qanday xato bor: <ul><p>Olma</p></ul>?
+?? Какая ошибка в коде <ul><p>Olma</p></ul>?
++ <ul> ichida <li> bo'lishi kerak | Внутри <ul> должен быть <li>
+- <p> tegi HTML5 da butunlay taqiqlangan va uni hech qayerda ishlatib bo'lmaydi | Тег <p> полностью запрещён в HTML5 и нигде не применяется
+- Xato yo'q | Ошибки нет
+- <ul> yopilmagan | <ul> не закрыт
+? Persona yaratishdan oldin nima qilinadi?
+?? Что делают перед созданием персоны?
++ Foydalanuvchi tadqiqoti | Исследование пользователей
+- Tayyor saytning kodini yozib, uni serverga joylab chiqish | Пишут код готового сайта и размещают его на сервере
+- Logotip chiziladi | Рисуют логотип
+- Shrift sotib olinadi | Покупают шрифт
+? Intervyuda "Bizning ilovamiz qulaymi?" savoli nima uchun yaxshi emas?
+?? Почему вопрос «Наше приложение удобное?» плох для интервью?
++ U yo'naltiruvchi va yopiq savol | Он наводящий и закрытый
+- Unda juda ko'p texnik atamalar bor va foydalanuvchi uni umuman tushunmaydi | В нём слишком много технических терминов, и пользователь его не поймёт
+- U juda uzun | Он слишком длинный
+- Unda savol belgisi bor | В нём есть вопросительный знак
+? Wireframe chizishning eng tez usuli qaysi?
+?? Какой способ рисовать вайрфрейм самый быстрый?
++ Qog'oz va qalam bilan eskiz | Набросок на бумаге карандашом
+- Darhol to'liq rangli dizaynni Illustrator'da tayyorlab, animatsiyalar qo'shish | Сразу готовить полноцветный дизайн в Illustrator с анимациями
+- Haqiqiy kod yozish | Писать настоящий код
+- 3D model qilish | Делать 3D-модель
+? Mobil ilova ekranining wireframe'ini chizishda qaysi o'lcham ko'proq mos keladi?
+?? Какой размер больше подходит для вайрфрейма экрана мобильного приложения?
++ 375 × 812 piksel | 375 × 812 пикселей
+- 1920 × 1080 piksel | 1920 × 1080 пикселей
+- 800 × 600 piksel | 800 × 600 пикселей
+- 3840 × 2160 piksel | 3840 × 2160 пикселей
+? Ranglar g'ildiragida qizilning qarama-qarshisida qaysi rang turadi?
+?? Какой цвет на цветовом круге находится напротив красного?
++ Yashil | Зелёный
+- Sariq | Жёлтый
+- Binafsha | Фиолетовый
+- To'q sariq | Оранжевый
+? Kodda qanday xato bor: <h1>Sarlavha<h1>?
+?? Какая ошибка в коде <h1>Sarlavha<h1>?
++ Yopuvchi teg </h1> bo'lishi kerak | Закрывающий тег должен быть </h1>
+- <h1> faqat <head> ichida ishlatilishi kerak, <body> ichida emas | <h1> должен быть только внутри <head>, а не в <body>
+- Xato yo'q | Ошибки нет
+- Matn juda qisqa | Текст слишком короткий
+? RGB ranglarni qo'shishda qizil (#FF0000) va yashil (#00FF00) yorug'ligi birlashsa qaysi rang hosil bo'ladi?
+?? Какой цвет получится при сложении красного (#FF0000) и зелёного (#00FF00) света в RGB?
++ Sariq (#FFFF00) | Жёлтый (#FFFF00)
+- Jigarrang (#8B4513) | Коричневый (#8B4513)
+- Qora (#000000) | Чёрный (#000000)
+- Binafsha (#800080) | Фиолетовый (#800080)
+? Sarlavha 32 px, asosiy matn 16 px. Sarlavha matndan necha baravar katta?
+?? Заголовок 32 px, основной текст 16 px. Во сколько раз заголовок больше текста?
++ 2 baravar | В 2 раза
+- 16 baravar | В 16 раз
+- 1,5 baravar | В 1,5 раза
+- 4 baravar | В 4 раза
+? Figma'da Frame qo'shish uchun klaviaturadagi tezkor tugma qaysi?
+?? Какая горячая клавиша в Figma добавляет Frame?
++ F
+- R
+- T
+- Ctrl + Shift + K
+? Figma'da Text (matn) vositasining tezkor tugmasi qaysi?
+?? Какая горячая клавиша у инструмента Text в Figma?
++ T
+- X
+- F
+- Ctrl + Shift + G
+? Figma'da to'rtburchak (Rectangle) chizish tugmasi qaysi?
+?? Какая клавиша в Figma рисует прямоугольник (Rectangle)?
++ R
+- P
+- O
+- Shift + Ctrl + L
+? Logotip tayyorlashda eng birinchi bosqich qaysi?
+?? Какой этап при создании логотипа самый первый?
++ Brend haqida ma'lumot to'plash va eskizlar | Сбор информации о бренде и эскизы
+- Tayyor logotipni darhol bosmaxonaga yuborib, ko'p nusxada chop ettirish | Сразу отправить готовый логотип в типографию и напечатать тираж
+- Logotipni sotish | Продать логотип
+- Faylni o'chirish | Удалить файл
+
+# 9 | g9-blok-23 | 9-sinf UX/UI · Blok 23 — Oson | 9 класс UX/UI · Блок 23 — Лёгкий | 40
+? <ol reversed> atributi ro'yxatni qanday ko'rsatadi?
+?? Как атрибут <ol reversed> показывает список?
++ Raqamlar kamayish tartibida | Номера по убыванию
+- Ro'yxat elementlarini alifbo bo'yicha saralab, eng uzunini birinchi qo'yadi | Сортирует пункты по алфавиту, ставя самый длинный первым
+- Ro'yxatni yashiradi | Скрывает список
+- Matnni teskari yozadi | Пишет текст задом наперёд
+? Ichma-ich (ichki) ro'yxat yaratish uchun yangi <ul> qayerga yoziladi?
+?? Куда пишут новый <ul>, чтобы создать вложенный список?
++ Tashqi ro'yxatning <li> elementi ichiga | Внутрь элемента <li> внешнего списка
+- </ul> yopilgandan keyin, sahifaning eng oxiriga, <body> tashqarisiga | После закрытия </ul>, в самый конец страницы, за пределы <body>
+- <head> ichiga | Внутрь <head>
+- <title> ichiga | Внутрь <title>
+? Jadvalda 3 ta <tr> bor, har birida 4 ta <td>. Jadvalda nechta katak bor?
+?? В таблице 3 строки <tr>, в каждой по 4 <td>. Сколько всего ячеек?
++ 12
+- 7
+- 3
+- 16
+? 4 ustunli jadval qatorida <td colspan="3"> bor. Shu qatorga yana nechta oddiy <td> kerak?
+?? В строке таблицы из 4 столбцов есть <td colspan="3">. Сколько ещё обычных <td> нужно в этой строке?
++ 1
+- 3
+- 0
+- 4
+? <td rowspan="2"> nima qiladi?
+?? Что делает <td rowspan="2">?
++ Katakni 2 qator bo'ylab cho'zadi | Растягивает ячейку на 2 строки
+- Katakni 2 ustun bo'ylab cho'zadi va yonidagi katakni o'chiradi | Растягивает ячейку на 2 столбца и удаляет соседнюю
+- 2 ta yangi jadval yaratadi | Создаёт 2 новые таблицы
+- Matnni 2 marta takrorlaydi | Повторяет текст 2 раза
+? Rasm yuklanmasa, uning o'rnida nima ko'rinadi?
+?? Что будет показано вместо картинки, если она не загрузилась?
++ alt atributidagi matn | Текст из атрибута alt
+- title atributidagi matn va sahifadagi barcha boshqa rasmlar ham yo'qoladi | Текст из title, и все остальные картинки тоже пропадут
+- Sahifa yopiladi | Страница закроется
+- Hech narsa, sahifa xato beradi | Ничего, страница выдаст ошибку
+? Bosilganda katta rasm ochilishi uchun kichik rasmni havolaga aylantirish qanday yoziladi?
+?? Как сделать маленькую картинку ссылкой, чтобы по нажатию открывалась большая?
++ <a href="katta.jpg"><img src="kichik.jpg"></a>
+- <img src="kichik.jpg" href="katta.jpg" link="true" target="big">
+- <img link="katta.jpg">
+- <a><img href="katta.jpg"></a>
+? Rasm fayli "img" papkasida, HTML fayl esa bitta yuqori papkada. To'g'ri src qaysi?
+?? Картинка лежит в папке «img», а HTML-файл — на уровень выше. Какой src правильный?
++ img/logo.png
+- logo.png/img
+- ../logo.png
+- C:/img/logo.png
+? HTML faylda "../" yo'li nimani bildiradi?
+?? Что означает путь «../» в HTML-файле?
++ Bitta yuqoridagi papka | Папку на уровень выше
+- Joriy papkaning ichidagi barcha papkalar va ulardagi barcha fayllar | Все папки внутри текущей и все их файлы
+- Internet manzili | Интернет-адрес
+- Diskning boshi | Начало диска
+? "&lt;p&gt;" yozuvi sahifada qanday ko'rinadi?
+?? Как запись «&lt;p&gt;» будет выглядеть на странице?
++ <p> matni ko'rinadi | Виден текст <p>
+- Yangi paragraf ochiladi va undan keyingi barcha matn katta harflarda chiqadi | Откроется новый абзац, и весь следующий текст станет заглавным
+- Hech narsa ko'rinmaydi | Ничего не будет видно
+- Xato chiqadi | Будет ошибка
+? <br> tegiga yopuvchi teg (</br>) kerakmi?
+?? Нужен ли тегу <br> закрывающий тег (</br>)?
++ Yo'q, u bo'sh element | Нет, это пустой элемент
+- Ha, har bir <br> albatta </br> bilan yopilishi shart, aks holda sahifa ochilmaydi | Да, каждый <br> обязательно закрывается </br>, иначе страница не откроется
+- Faqat <head> ichida | Только внутри <head>
+- Faqat jadvalda | Только в таблице
+? Videoni ovozsiz holda avtomatik boshlash uchun qaysi atributlar juftligi kerak?
+?? Какая пара атрибутов нужна, чтобы видео запускалось автоматически без звука?
++ autoplay muted
+- play silent
+- start nosound
+- auto volume="0%"
+? Shrift o'lchami 16 px, line-height 1.5. Bir qatorning balandligi necha piksel?
+?? Размер шрифта 16 px, line-height 1.5. Какова высота одной строки в пикселях?
++ 24 px
+- 16 px
+- 17,5 px
+- 32 px
+? Maqola nashr qilingan sanani mashinalar ham tushunadigan qilib yozish uchun qaysi teg ishlatiladi?
+?? Каким тегом записывают дату публикации так, чтобы её понимали и машины?
++ <time datetime="2026-12-15">
+- <date value="2026-12-15">
+- <day>2026-12-15</day>
+- <calendar when="2026-12-15">
+? Qisqartmani (masalan, HTML) to'liq nomini ko'rsatib yozish uchun qaysi teg bor?
+?? Какой тег позволяет записать аббревиатуру (например, HTML) с расшифровкой?
++ <abbr title="HyperText Markup Language">HTML</abbr>
+- <short full="HyperText Markup Language">HTML</short>
+- <acr>HTML</acr>
+- <code full="...">HTML</code>
+? Kontakt ma'lumotlari (manzil, telefon) uchun mo'ljallangan semantik teg qaysi?
+?? Какой семантический тег предназначен для контактной информации (адрес, телефон)?
++ <address>
+- <contact>
+- <info>
+- <location>
+? Foydalanuvchi intervyusidan keyin olingan ko'p yozuvlarni guruhlash usuli qanday ataladi?
+?? Как называется способ группировки множества заметок после интервью с пользователями?
++ Affinity diagram (yaqinlik diagrammasi) | Affinity diagram (диаграмма сходства)
+- Gantt diagrammasi (loyiha vaqt jadvali va topshiriqlar muddati) | Диаграмма Ганта (график проекта и сроки задач)
+- Blok-sxema | Блок-схема
+- Pie chart | Круговая диаграмма
+? So'rovnomada 200 kishidan 150 tasi "dastur qulay" dedi. Bu necha foiz?
+?? В опросе 150 человек из 200 сказали «программа удобна». Сколько это процентов?
++ 75%
+- 50%
+- 150%
+- 25%
+? Wireframe'da matn o'rnida qo'yiladigan "Lorem ipsum" nima?
+?? Что такое «Lorem ipsum» в вайрфрейме вместо текста?
++ Vaqtinchalik to'ldiruvchi matn | Временный текст-заполнитель
+- Saytning yakuniy, mijoz tasdiqlagan rasmiy matni va shiori | Финальный утверждённый текст и слоган сайта
+- Shrift nomi | Название шрифта
+- Rang kodi | Код цвета
+? Balsamiq'da tugma qanday ko'rinishda chiziladi?
+?? Как выглядит кнопка, нарисованная в Balsamiq?
++ Qo'lda chizilganga o'xshash | Как нарисованная от руки
+- Haqiqiy fotosuratdek, soyalari va 3D effektlari bilan, to'liq rangli | Как настоящее фото, с тенями, 3D-эффектами и полноцветная
+- Faqat matn sifatida | Только как текст
+- Ko'rinmaydi | Невидимой
+? Iliq (warm) ranglarga qaysilar kiradi?
+?? Какие цвета относятся к тёплым?
++ Qizil, sariq, to'q sariq | Красный, жёлтый, оранжевый
+- Ko'k, havorang, binafsha va to'q ko'k | Синий, голубой, фиолетовый и тёмно-синий
+- Faqat oq | Только белый
+- Faqat kulrang | Только серый
+? Sans-serif shriftlarga misol qaysi?
+?? Пример шрифтов без засечек (sans-serif)?
++ Arial, Roboto | Arial, Roboto
+- Times New Roman, Georgia | Times New Roman, Georgia
+- Courier New | Courier New
+- Comic Sans va qo'l yozuvi uslubidagi shriftlar | Comic Sans и рукописные шрифты
+? Figma'da elementlarni guruhlash tezkor tugmasi qaysi (Windows)?
+?? Какая горячая клавиша в Figma группирует элементы (Windows)?
++ Ctrl + G
+- Ctrl + R
+- Ctrl + D
+- Alt + Shift + Q
+? Figma'da elementni nusxalab, darhol yoniga qo'yish (Duplicate) birikmasi qaysi?
+?? Каким сочетанием в Figma дублировать элемент (Duplicate)?
++ Ctrl + D
+- Ctrl + G
+- Ctrl + B
+- Ctrl + Shift + P
+? Sketch'da yangi Artboard qo'shish tugmasi qaysi?
+?? Какая клавиша в Sketch добавляет новый Artboard?
++ A
+- B
+- Z
+- Ctrl + Alt + W
+? InVision'da dizaynni mijozga ko'rsatish uchun nima yuboriladi?
+?? Что отправляют клиенту, чтобы показать дизайн в InVision?
++ Prototip havolasi | Ссылку на прототип
+- Barcha dizayn fayllari va shriftlar solingan fleshka, pochta orqali | Флешку со всеми файлами дизайна и шрифтами, по почте
+- Dasturning parolini | Пароль от программы
+- Kompyuterni | Компьютер
+? Illustrator'da yangi hujjat ochilganda "Artboard" nima?
+?? Что такое «Artboard» в новом документе Illustrator?
++ Ish maydoni (sahifa) | Рабочая область (страница)
+- Bo'yoq va cho'tkalar to'plami, ular faqat rassomlar uchun | Набор красок и кистей, только для художников
+- Fayl formati | Формат файла
+- Shrift | Шрифт
+? Logotip kichik o'lchamda (masalan, 16 × 16 px ikonkada) ham tanilishi uchun nima muhim?
+?? Что важно, чтобы логотип узнавался и в малом размере (например, иконка 16 × 16 px)?
++ Soddalik | Простота
+- Juda ko'p mayda detallar, ingichka chiziqlar va uzun matn | Очень много мелких деталей, тонкие линии и длинный текст
+- Ko'p rang | Много цветов
+- 3D effekt | 3D-эффект
+? HEX #FFFFFF rangi RGB'da qanday yoziladi?
+?? Как цвет HEX #FFFFFF записывается в RGB?
++ rgb(255, 255, 255)
+- rgb(0, 0, 0)
+- rgb(100, 100, 100)
+- rgb(255, 0, 255, 255)
+? <form method="get"> bilan yuborilgan ma'lumotlar qayerda ko'rinadi?
+?? Где видны данные, отправленные формой <form method="get">?
++ Manzil satrida (URL'da) | В адресной строке (в URL)
+- Faqat server ichida yashirin holda va ularni foydalanuvchi hech qachon ko'ra olmaydi | Только скрыто на сервере, пользователь их никогда не увидит
+- Printerda | На принтере
+- Hech qayerda | Нигде

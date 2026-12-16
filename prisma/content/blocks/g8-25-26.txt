@@ -1,0 +1,374 @@
+# 8 | g8-blok-25 | 8-sinf CS · Blok 25 — O'rta | 8 класс CS · Блок 25 — Средний | 40
+? Win + I birikmasi nimani ochadi?
+?? Что открывает сочетание Win + I?
++ Windows sozlamalarini | Параметры Windows
+- Internet brauzerini yangi oynada va maxfiy rejimda | Браузер в новом окне в режиме инкогнито
+- Kalkulyatorni | Калькулятор
+- Savatni | Корзину
+// ok
+? Ctrl + 0 brauzerda nima qiladi?
+?? Что делает Ctrl + 0 в браузере?
++ Sahifa masshtabini 100% ga qaytaradi | Возвращает масштаб страницы к 100%
+- Sahifadagi barcha matnni 0 o'lchamga tushirib, uni butunlay yashiradi | Уменьшает весь текст до нуля и полностью скрывает его
+- Birinchi tabga o'tadi | Переходит на первую вкладку
+- Brauzerni yopadi | Закрывает браузер
+// ok
+? Ctrl + W brauzerda nima qiladi?
+?? Что делает Ctrl + W в браузере?
++ Joriy tabni yopadi | Закрывает текущую вкладку
+- Butun kompyuterni qayta yuklab, barcha dasturlarni yangidan ochadi | Перезагружает компьютер и заново открывает все программы
+- So'zni qidiradi | Ищет слово
+- Yangi oyna ochadi | Открывает новое окно
+? Kompyuter "Uyqu" (Sleep) rejimiga o'tganda nima bo'ladi?
+?? Что происходит, когда компьютер уходит в «Сон» (Sleep)?
++ Kam quvvat sarflaydi, ochiq ishlar saqlanib turadi | Потребляет мало энергии, открытая работа сохраняется
+- Butunlay o'chadi va saqlanmagan barcha hujjatlar yo'qolib ketadi | Полностью выключается, и все несохранённые документы пропадают
+- Operatsion tizim qayta o'rnatiladi | Переустанавливается ОС
+- Internet tezlashadi | Ускоряется интернет
+? Kompyuterdagi USB 3.0 porti odatda qanday belgisi bilan ajralib turadi?
+?? Чем обычно отличается порт USB 3.0 на компьютере?
++ Ichki qismi ko'k rangda | Синий цвет внутри
+- Uning yonida doim qizil chiroq yonib turadi va u faqat zaryadlash uchun | Рядом всегда горит красная лампа, и он только для зарядки
+- U kvadrat shaklda | Он квадратной формы
+- Uning simi yo'q | У него нет провода
+// ok
+? 500 GB hajmli diskda 60% joy band. Necha GB bo'sh?
+?? Диск 500 ГБ занят на 60%. Сколько ГБ свободно?
++ 200 GB | 200 ГБ
+- 300 GB | 300 ГБ
+- 60 GB | 60 ГБ
+- 440 GB | 440 ГБ
+? Papkada 3 ta fayl bor: 1,5 MB, 2,5 MB va 1 MB. Papka hajmi qancha?
+?? В папке 3 файла: 1,5 МБ, 2,5 МБ и 1 МБ. Каков размер папки?
++ 5 MB | 5 МБ
+- 4 MB | 4 МБ
+- 3 MB | 3 МБ
+- 3,75 MB | 3,75 МБ
+? "proyekt.zip" faylini ochib ichidagi fayllarni olish jarayoni qanday ataladi?
+?? Как называется процесс извлечения файлов из «proyekt.zip»?
++ Arxivdan chiqarish (Extract) | Распаковка (Extract)
+- Formatlash va diskni tozalash | Форматирование и очистка диска
+- Defragmentatsiya | Дефрагментация
+- Shifrlash | Шифрование
+// ok
+? Brauzerda kirgan saytlar ro'yxatini ko'rish uchun qaysi birikma bosiladi?
+?? Каким сочетанием открыть историю посещённых сайтов в браузере?
++ Ctrl + H
+- Ctrl + J
+- Ctrl + K
+- Ctrl + Shift + Q
+// ok
+? Brauzerda yuklab olingan fayllar ro'yxatini ochish birikmasi qaysi?
+?? Каким сочетанием открыть список загрузок в браузере?
++ Ctrl + J
+- Ctrl + H
+- Ctrl + E
+- Ctrl + Shift + B
+? Domen ".edu" odatda qanday saytlarga tegishli bo'ladi?
+?? К каким сайтам обычно относится домен «.edu»?
++ Ta'lim muassasalariga | Учебным заведениям
+- Faqat sport klublari va futbol jamoalarining rasmiy sahifalariga | Только спортивным клубам и футбольным командам
+- O'yinlarga | Играм
+- Banklarga | Банкам
+? Brauzerda "Sertifikat xavfsiz emas" ogohlantirishi chiqdi. Nima qilish to'g'ri?
+?? В браузере появилось предупреждение «Сертификат небезопасен». Как правильно поступить?
++ Saytga shaxsiy ma'lumot kiritmaslik | Не вводить на сайте личные данные
+- Ogohlantirishni e'tiborsiz qoldirib, karta ma'lumotlarini darhol kiritish | Проигнорировать предупреждение и сразу ввести данные карты
+- Brauzerni o'chirish | Удалить браузер
+- Kompyuterni sotish | Продать компьютер
+? Do'stingizning akkaunti buzildi va undan sizga "Menga pul o'tkaz" degan xabar keldi. To'g'ri harakat?
+?? Аккаунт друга взломали, и вам пришло от него «Переведи мне деньги». Как правильно?
++ Do'stga telefon qilib tekshirish | Позвонить другу и проверить
+- Darhol pul o'tkazish, chunki xabar do'stning akkauntidan kelgan va u albatta haqiqiy | Сразу перевести деньги — сообщение пришло с аккаунта друга, значит настоящее
+- Karta raqamini yuborish | Отправить номер карты
+- Xabarni hammaga yuborish | Переслать всем
+? Kompyuterda kamera chirog'i o'z-o'zidan yonib turibdi, siz kamerani ishlatmayapsiz. Bu nimadan dalolat berishi mumkin?
+?? Индикатор камеры горит сам по себе, хотя вы её не используете. О чём это может говорить?
++ Zararli dastur kamerani ishlatayotgan bo'lishi mumkin | Вредоносная программа может использовать камеру
+- Kamera yangi va shunchaki chiroyli ko'rinishi uchun yonib turadi | Камера новая и просто светится для красоты и привлечения внимания
+- Internet tezligi yuqori | Высокая скорость интернета
+- Ekran yorqin | Экран яркий
+? Algoritm: a = 15 → b = 4 → Output a % b, a - b. Ekranga nima chiqadi?
+?? Алгоритм: a = 15 → b = 4 → Output a % b, a - b. Что будет выведено?
++ 3 11
+- 3 19
+- 11 3
+- 4 11
+? Algoritm: so'z = "kompyuter" → If (Len(so'z) > 5) Output "Uzun", aks holda Output "Qisqa". Natija?
+?? Алгоритм: so'z = "kompyuter" → If (Len(so'z) > 5) Output "Uzun", иначе Output "Qisqa". Результат?
++ Uzun | Uzun
+- Qisqa | Qisqa
+- 9 | 9
+- kompyuter | kompyuter
+? Algoritm: p = 1 → i = 1 → While (i <= 5): p = p * 2, i = i + 1 → Output p. Natija?
+?? Алгоритм: p = 1 → i = 1 → While (i <= 5): p = p * 2, i = i + 1 → Output p. Результат?
++ 32
+- 10
+- 16
+- 64
+? Algoritm: s = 0 → For i = 10 dan 1 gacha (qadam -3): s = s + i → Output s. Natija?
+?? Алгоритм: s = 0 → For i = 10 до 1 (шаг -3): s = s + i → Output s. Результат?
++ 22
+- 55
+- 19
+- 10
+? Algoritm: max = 0 → sonlar: 4, 9, 2 → har biri uchun If (son > max) max = son → Output max. Natija?
+?? Алгоритм: max = 0 → числа: 4, 9, 2 → для каждого If (son > max) max = son → Output max. Результат?
++ 9
+- 2
+- 4
+- 15
+// ok
+? Kalkulyator dasturida amal = "*" , a = 6, b = 7. Natija qanday?
+?? В программе-калькуляторе amal = "*", a = 6, b = 7. Каков результат?
++ 42
+- 13
+- 67
+- 1
+// ok
+? Talaba baholash: ball = 72. Shkala: >= 86 a'lo, >= 71 yaxshi, >= 56 qoniqarli. Qaysi baho?
+?? Оценивание студента: ball = 72. Шкала: >= 86 отлично, >= 71 хорошо, >= 56 удовлетворительно. Какая оценка?
++ Yaxshi | Хорошо
+- A'lo | Отлично
+- Qoniqarli | Удовлетворительно
+- Qoniqarsiz | Неудовлетворительно
+// ok
+? Bankomat: balans = 200 000. Avval 50 000 kiritildi, keyin 120 000 yechildi. Balans qancha?
+?? Банкомат: баланс = 200 000. Сначала внесли 50 000, затем сняли 120 000. Каков баланс?
++ 130 000
+- 30 000
+- 370 000
+- 80 000
+? Google Sheets da =MAX(3; 12; 7) nima beradi?
+?? Что даст =MAX(3; 12; 7) в Google Sheets?
++ 12
+- 3
+- 22
+- 7
+? Google Sheets da =COUNT(A1:A5) nimani hisoblaydi (agar katakchalarda sonlar bo'lsa)?
+?? Что считает =COUNT(A1:A5) в Google Sheets (если в ячейках числа)?
++ Sonli katakchalar sonini | Количество ячеек с числами
+- Barcha sonlarning yig'indisini va o'rtachasini birgalikda | Сумму и среднее всех чисел вместе
+- Eng katta sonni | Наибольшее число
+- Matnlarni | Тексты
+? Bulut xizmatida 15 GB joy bor: 6 GB rasmlar, 4 GB videolar. Yana qancha joy bor?
+?? В облаке 15 ГБ: 6 ГБ фото, 4 ГБ видео. Сколько места ещё осталось?
++ 5 GB | 5 ГБ
+- 10 GB | 10 ГБ
+- 9 GB | 9 ГБ
+- 25 GB | 25 ГБ
+? GitHub da loyihadagi xato yoki taklif haqida yozish bo'limi qanday ataladi?
+?? Как называется раздел GitHub для сообщений об ошибках или предложениях по проекту?
++ Issues
+- Commits
+- Branches
+- Settings → Danger Zone
+? Commit identifikatori (hash) nima uchun kerak?
+?? Для чего нужен идентификатор коммита (хеш)?
++ Har bir commitni aniq ajratish uchun | Чтобы точно различать каждый коммит
+- Repositoriyga kirish paroli sifatida ishlatish va uni boshqalarga yuborish uchun | Использовать как пароль от репозитория и пересылать другим
+- Fayl hajmini bilish uchun | Узнать размер файла
+- Internetni tezlashtirish uchun | Ускорить интернет
+? Sun'iy intellekt asosidagi tarjimon (masalan, Google Translate) qaysi yo'nalishga misol?
+?? Пример какого направления — переводчик на основе ИИ (например, Google Translate)?
++ AI (sun'iy intellekt) | ИИ (искусственный интеллект)
+- DevOps va serverlarni avtomatik boshqarish | DevOps и автоматическое управление серверами
+- Kompyuter yig'ish | Сборка компьютеров
+- Printer ta'mirlash | Ремонт принтеров
+? Ijtimoiy tarmoqda rasmga do'stingizni belgilashdan (tag) oldin nima qilish to'g'ri?
+?? Что правильно сделать, прежде чем отметить друга (tag) на фото в соцсети?
++ Undan ruxsat so'rash | Спросить у него разрешения
+- Hech narsa so'ramay belgilab, rasmni hammaga ochiq qilib qo'yish | Отметить, ничего не спрашивая, и сделать фото общедоступным
+- Rasmni o'chirish | Удалить фото
+- Uning parolini so'rash | Спросить его пароль
+? Elektron kitoblar (e-book) qog'oz kitoblarga nisbatan qaysi afzallikka ega?
+?? Какое преимущество электронных книг перед бумажными?
++ Bir qurilmada ko'p kitob saqlanadi | На одном устройстве хранится много книг
+- Ularni o'qish uchun elektr toki ham, qurilma ham umuman kerak emas | Для чтения не нужны ни электричество, ни устройство
+- Har doim bepul | Всегда бесплатны
+- Ko'zni dam oldiradi | Дают отдых глазам
+
+# 8 | g8-blok-26 | 8-sinf CS · Blok 26 — O'rta | 8 класс CS · Блок 26 — Средний | 40
+? Ctrl + End birikmasi hujjatda nima qiladi?
+?? Что делает Ctrl + End в документе?
++ Kursorni hujjat oxiriga o'tkazadi | Переносит курсор в конец документа
+- Hujjatni saqlamasdan yopib, dasturdan butunlay chiqadi | Закрывает документ без сохранения и выходит из программы
+- Oxirgi so'zni o'chiradi | Удаляет последнее слово
+- Sahifa raqamini qo'yadi | Ставит номер страницы
+? Matnda so'zni sichqoncha bilan ikki marta bosish nima qiladi?
+?? Что делает двойной щелчок мышью по слову в тексте?
++ Shu so'zni belgilaydi | Выделяет это слово
+- So'zni o'chirib, uning o'rniga avtomatik sinonim qo'yadi | Удаляет слово и вставляет вместо него синоним
+- Hujjatni yopadi | Закрывает документ
+- Shriftni o'zgartiradi | Меняет шрифт
+? Ctrl + A dan keyin Delete bosilsa nima bo'ladi?
+?? Что произойдёт, если нажать Ctrl + A, а затем Delete?
++ Barcha belgilangan matn o'chadi | Удалится весь выделенный текст
+- Faqat oxirgi harf o'chib, qolgan matn joyida qoladi | Удалится только последняя буква, остальной текст останется
+- Hujjat saqlanadi | Документ сохранится
+- Hech narsa | Ничего
+? Kompyuter ovozi o'chiq. Birinchi navbatda nimani tekshirasiz?
+?? У компьютера нет звука. Что проверите в первую очередь?
++ Ovoz balandligi va Mute holatini | Громкость и состояние Mute
+- Monitor kabelini va videokartani qaytadan o'rnatib chiqishni | Кабель монитора и переустановку видеокарты
+- Printer qog'ozini | Бумагу в принтере
+- Wi-Fi parolini | Пароль от Wi-Fi
+? Monitor ekranida "No signal" yozuvi chiqdi. Eng ehtimolli sabab qaysi?
+?? На мониторе надпись «No signal». Какая причина наиболее вероятна?
++ Kabel ulanmagan | Не подключён кабель
+- Klaviaturada Caps Lock yoqilgan va harflar katta bo'lib qolgan | На клавиатуре включён Caps Lock, и буквы стали заглавными
+- Internet tezligi past | Низкая скорость интернета
+- Antivirus eski | Устаревший антивирус
+? Noutbukning batareyasi 20% qoldi. Batareyani tejash uchun nima qilish mumkin?
+?? Заряд ноутбука 20%. Что можно сделать, чтобы сэкономить батарею?
++ Ekran yorqinligini kamaytirish | Уменьшить яркость экрана
+- Ekran yorqinligini eng yuqoriga qo'yib, barcha dasturlarni bir vaqtda ochish | Поставить яркость на максимум и открыть все программы сразу
+- Ovozni oshirish | Увеличить громкость
+- Klaviaturani ajratish | Отсоединить клавиатуру
+? Windows "Vazifalar dispetcheri" da qaysi ma'lumot ko'rinadi?
+?? Какая информация видна в «Диспетчере задач» Windows?
++ Dasturlarning protsessor va xotira sarfi | Нагрузка программ на процессор и память
+- Internetdagi barcha saytlarning reytingi va ularga kirgan odamlar soni | Рейтинг всех сайтов интернета и число посетителей
+- Fayllarning ichidagi matn | Текст внутри файлов
+- Wi-Fi paroli | Пароль от Wi-Fi
+? Telefon xotirasi to'lib qoldi. Qaysi yo'l eng to'g'ri?
+?? Память телефона заполнена. Какой путь самый правильный?
++ Keraksiz fayllarni o'chirib, rasmlarni bulutga ko'chirish | Удалить ненужное и перенести фото в облако
+- Telefonni qayta yoqib, xotira o'z-o'zidan bo'shab qolishini kutish | Перезагрузить телефон и ждать, что память освободится сама
+- Ekranni tozalash | Протереть экран
+- Zaryadlovchini almashtirish | Заменить зарядку
+? Video qo'ng'iroqda internet sekinlashdi va tasvir qotdi. Nima yordam berishi mumkin?
+?? Во время видеозвонка интернет замедлился, изображение зависло. Что может помочь?
++ Kamerani o'chirib, faqat ovozda qolish | Выключить камеру и остаться только со звуком
+- Videoni eng yuqori sifatga (4K) o'tkazish va boshqa yuklashlarni ham boshlash | Переключить видео на 4K и начать ещё загрузки
+- Mikrofonni o'chirish | Выключить микрофон
+- Ekranni burish | Повернуть экран
+? Bitta xonada 5 ta qurilma Wi-Fi'ga ulangan. Ulardan biri katta fayl yuklayapti. Boshqalarga qanday ta'sir qiladi?
+?? В комнате к Wi-Fi подключено 5 устройств, одно из них качает большой файл. Как это влияет на остальных?
++ Ularning internet tezligi pasayishi mumkin | Их скорость интернета может снизиться
+- Boshqa qurilmalarning internet tezligi aksincha ikki baravar oshadi | Скорость остальных устройств, наоборот, вырастет вдвое
+- Hech qanday ta'sir yo'q, har bir qurilmaga alohida internet keladi | Никак, у каждого устройства отдельный интернет
+- Ular o'chib qoladi | Они выключатся
+? Pochta qutingizga "Hisobingiz yopiladi, 24 soat ichida parolni tasdiqlang" degan xat keldi. Bu ko'pincha nima?
+?? Пришло письмо «Ваш аккаунт закроют, подтвердите пароль за 24 часа». Чем это чаще всего является?
++ Fishing xati | Фишинговое письмо
+- Rasmiy va xavfsiz xabar, darhol havolaga o'tib parolni kiritish kerak | Официальное безопасное сообщение, нужно сразу перейти и ввести пароль
+- Reklama | Реклама
+- Spam emas | Не спам
+? Parolni tiklash (Forgot password) havolasi kelgan, lekin siz parolni tiklashni so'ramagansiz. Nima qilasiz?
+?? Пришла ссылка «Сбросить пароль», хотя вы не запрашивали сброс. Что вы сделаете?
++ Havolani bosmay, akkaunt xavfsizligini tekshiraman | Не нажму ссылку, проверю безопасность аккаунта
+- Havolani bosib, yangi parol sifatida eski parolimni kiritaman va hammasini qoldiraman | Нажму ссылку и введу старый пароль как новый, оставив всё как было
+- Xatni do'stlarga yuboraman | Перешлю письмо друзьям
+- Telefonni o'chiraman | Выключу телефон
+? Ilovada "Ikki bosqichli tasdiqlash" yoqilgan. Kimdir parolingizni bilib olsa ham nima bo'ladi?
+?? В приложении включена двухэтапная проверка. Что будет, если кто-то узнает ваш пароль?
++ Kodsiz kira olmaydi | Без кода войти не сможет
+- Bemalol kiradi, chunki parol bo'lsa bas, ikkinchi bosqich hech narsani himoya qilmaydi | Спокойно войдёт: пароля достаточно, второй этап ничего не защищает
+- Telefoningiz o'chadi | Ваш телефон выключится
+- Akkaunt yo'qoladi | Аккаунт исчезнет
+// ok
+? Algoritm: a = 2 → For i = 1 dan 4 gacha: a = a + i → Output a. Natija?
+?? Алгоритм: a = 2 → For i = 1 до 4: a = a + i → Output a. Результат?
++ 12
+- 10
+- 6
+- 14
+? Algoritm: x = 100 → While (x >= 10): x = x / 10 → Output x. Natija?
+?? Алгоритм: x = 100 → While (x >= 10): x = x / 10 → Output x. Результат?
++ 1
+- 10
+- 0.1
+- 100
+? Algoritm: son = -4 → If (son < 0) son = son * (-1) → Output son. Natija?
+?? Алгоритм: son = -4 → If (son < 0) son = son * (-1) → Output son. Результат?
++ 4
+- -4
+- 0
+- 16
+// ok
+? Algoritm: c = 0 → For i = 1 dan 20 gacha: If (i % 5 == 0) c = c + 1 → Output c. Natija?
+?? Алгоритм: c = 0 → For i = 1 до 20: If (i % 5 == 0) c = c + 1 → Output c. Результат?
++ 4
+- 5
+- 20
+- 3
+? Algoritm: urinish = 0 → 3 marta noto'g'ri parol kiritildi, har safar urinish = urinish + 1 → If (urinish >= 3) Output "Bloklandi". Nima chiqadi?
+?? Алгоритм: urinish = 0 → трижды введён неверный пароль, каждый раз urinish = urinish + 1 → If (urinish >= 3) Output "Bloklandi". Что будет выведено?
++ Bloklandi | Bloklandi
+- 0 | 0
+- 2 | 2
+- Hech narsa chiqmaydi | Ничего не выведется
+? Qaysi ifoda "a soni 10 dan katta va 20 dan kichik" shartini to'g'ri yozadi?
+?? Какое выражение верно записывает условие «a больше 10 и меньше 20»?
++ a > 10 AND a < 20
+- a > 10 OR a < 20
+- a < 10 AND a > 20
+- a > 20 AND a < 10
+// ok
+? (5 > 2) OR (1 > 3) ifodasi nimaga teng?
+?? Чему равно (5 > 2) OR (1 > 3)?
++ True
+- False
+- Xato (error) | Ошибка (error)
+- 5
+? Kalkulyatorga a = 8, b = 0, amal = "/" kiritildi. To'g'ri dastur nima chiqaradi?
+?? В калькулятор ввели a = 8, b = 0, amal = "/". Что выведет правильная программа?
++ Nolga bo'lish mumkin emas | Делить на ноль нельзя
+- 0, chunki har qanday sonni nolga bo'lsak natija har doim nol bo'ladi | 0, ведь любое число, делённое на ноль, всегда даёт ноль
+- 8 | 8
+- 80 | 80
+? Mini bankomat: balans = 50 000, foydalanuvchi -10 000 yechmoqchi. To'g'ri dastur nima qiladi?
+?? Мини-банкомат: баланс 50 000, пользователь хочет снять -10 000. Что сделает правильная программа?
++ "Noto'g'ri summa" deydi | Скажет «Неверная сумма»
+- Balansga 10 000 qo'shib, natijada 60 000 ni ko'rsatadi va xursand qiladi | Прибавит 10 000 к балансу и покажет 60 000
+- 40 000 qoldiradi | Оставит 40 000
+- Dasturni o'chiradi | Удалит программу
+? Google Sheets da =A1&" "&B1 formulasi A1 = "Ali", B1 = "Karimov" bo'lsa nima beradi?
+?? Что даст формула =A1&" "&B1 в Google Sheets, если A1 = "Ali", B1 = "Karimov"?
++ Ali Karimov
+- AliKarimov
+- A1 B1
+- Xato (#ERROR) | Ошибка (#ERROR)
+? Bulutdagi faylga "Havolani olish" (Get link) ni bosib, "Restricted" holatini tanlasangiz nima bo'ladi?
+?? Если в облаке нажать «Получить ссылку» и выбрать «Restricted», что будет?
++ Faqat qo'shilgan odamlar ocha oladi | Открыть смогут только добавленные люди
+- Havolani olgan internetdagi istalgan odam faylni ochib, uni tahrirlay oladi | Любой в интернете со ссылкой сможет открыть и редактировать файл
+- Fayl o'chadi | Файл удалится
+- Fayl hammaga yuboriladi | Файл разошлётся всем
+? Trello taxtasida vazifa "Jarayonda" ustunidan "Bajarildi" ga o'tkazildi. Bu nimani bildiradi?
+?? В Trello задачу перенесли из «В процессе» в «Готово». Что это означает?
++ Vazifa tugadi | Задача выполнена
+- Vazifa bekor qilinib, taxtadan va arxivdan butunlay o'chirib tashlandi | Задача отменена и полностью удалена с доски и из архива
+- Vazifa boshlanmagan | Задача не начата
+- Vazifa boshqa odamga berildi | Задача передана другому
+? Bir nechta commitdan keyin oxirgi commitga qaytish va ishlamay qolgan o'zgarishni bekor qilish uchun nima yordam beradi?
+?? Что помогает после нескольких коммитов вернуться к предыдущему и отменить неудачное изменение?
++ Git commitlar tarixi | История коммитов Git
+- Faylni Savatga tashlab, kompyuterni qayta yoqish va kutish | Выбросить файл в Корзину, перезагрузить компьютер и ждать
+- Ekranni suratga olish | Сделать скриншот
+- Parolni almashtirish | Сменить пароль
+? Robotlar bilan ishlaydigan, sensorlardan ma'lumot olib harakat qiladigan yo'nalish qaysi?
+?? Какое направление занимается роботами, которые действуют по данным датчиков?
++ Robototexnika | Робототехника
+- Kopirayting va reklama matnlari yozish | Копирайтинг и написание рекламных текстов
+- Buxgalteriya | Бухгалтерия
+- Tarjimonlik | Переводческое дело
+? Telefon ilovasi har kuni qadamlaringizni sanaydi va hisobot beradi. Bu qaysi texnologiyaga misol?
+?? Приложение каждый день считает ваши шаги и даёт отчёт. Пример какой технологии?
++ Sensor ma'lumotlarini qayta ishlash | Обработки данных датчиков
+- Faqat qog'oz kundalik yuritish va qo'lda hisoblash | Только ведения бумажного дневника и ручного счёта
+- Fishing | Фишинга
+- Spam | Спама
+? Internetdagi videoni o'z kanalingizga muallif ruxsatisiz qayta yuklash nimani buzadi?
+?? Что нарушает повторная загрузка чужого видео на свой канал без разрешения автора?
++ Mualliflik huquqini | Авторское право
+- Faqat internet tezligi qoidalarini va provayder bilan tuzilgan shartnomani | Только правила скорости интернета и договор с провайдером
+- Hech narsani | Ничего
+- Elektr ta'minotini | Электроснабжение
+? Maktab ma'lumotlari bazasi buzilib, o'quvchilarning telefon raqamlari tarqaldi. Bu qanday hodisa?
+?? Школьную базу данных взломали, и телефоны учеников утекли. Как называется это происшествие?
++ Ma'lumotlarning sizib chiqishi | Утечка данных
+- Raqamli transformatsiyaning muvaffaqiyatli yakunlanishi va tizimning yangilanishi | Успешное завершение цифровой трансформации и обновление системы
+- Avtomatlashtirish | Автоматизация
+- Zaxira nusxa | Резервная копия

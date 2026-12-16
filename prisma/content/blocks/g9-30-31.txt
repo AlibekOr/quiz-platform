@@ -1,0 +1,364 @@
+# 9 | g9-blok-30 | 9-sinf UX/UI · Blok 30 — Qiyin | 9 класс UX/UI · Блок 30 — Сложный | 40
+? Kod: <ul><li>1</li><ul><li>2</li></ul></ul>. Nima uchun bu noto'g'ri tuzilma?
+?? Код: <ul><li>1</li><ul><li>2</li></ul></ul>. Почему это неправильная структура?
++ Ichki <ul> <li> ichida bo'lishi kerak | Вложенный <ul> должен быть внутри <li>
+- Bitta sahifada ikkita <ul> ishlatish HTML standarti bo'yicha butunlay taqiqlangan | Два <ul> на одной странице полностью запрещены стандартом HTML
+- Raqam yozib bo'lmaydi | Нельзя писать цифры
+- To'g'ri | Правильно
+? <p> tegi ichiga <div> joylashtirilsa brauzer odatda nima qiladi?
+?? Что обычно делает браузер, если внутрь <p> поместить <div>?
++ <p> ni avtomatik yopadi, tuzilma buziladi | Автоматически закрывает <p>, структура ломается
+- <div> ni avtomatik ravishda <span> ga aylantirib, hech qanday muammo chiqarmaydi | Автоматически превращает <div> в <span> без каких-либо проблем
+- Sahifa ochilmaydi | Страница не откроется
+- Hech narsa | Ничего
+? Rasm 1000 px kenglikda, lekin u 100 px ko'rinadigan kichik ikonka sifatida ishlatilyapti. Asosiy muammo nima?
+?? Картинка шириной 1000 px используется как маленькая иконка 100 px. Главная проблема?
++ Keraksiz katta fayl sahifani sekinlashtiradi | Лишне большой файл замедляет страницу
+- Kichik ko'rsatilgan katta rasm har doim xira chiqadi va uni umuman ko'rib bo'lmaydi | Большая картинка в малом размере всегда мутная и её не видно
+- Rang o'zgaradi | Меняется цвет
+- Muammo yo'q | Проблемы нет
+? <img> ga width va height atributlarini yozish nima uchun foydali (CSS bo'lsa ham)?
+?? Чем полезно указывать width и height у <img> (даже при наличии CSS)?
++ Yuklanishda sahifa "sakrashi" (layout shift) kamayadi | Меньше «прыжков» страницы при загрузке (layout shift)
+- Rasmning sifati ikki baravar oshadi va fayl hajmi avtomatik kichrayadi | Качество картинки растёт вдвое, а размер файла автоматически уменьшается
+- Rasm yashirinadi | Картинка скрывается
+- Foydasi yo'q | Пользы нет
+? <input type="date" min="2026-01-01" max="2026-12-31"> qaysi sanani tanlashga ruxsat bermaydi?
+?? Какую дату НЕ разрешит выбрать <input type="date" min="2026-01-01" max="2026-12-31">?
++ 2027-01-05
+- 2026-06-15
+- 2026-01-01
+- 2026-12-31
+? <select> ichida variantlarni guruhlash uchun qaysi teg ishlatiladi?
+?? Каким тегом группируют варианты внутри <select>?
++ <optgroup>
+- <group-option>
+- <fieldset>
+- <section>
+? Ko'zi ojiz foydalanuvchi jadvalni tushunishi uchun eng muhim narsa qaysi?
+?? Что важнее всего, чтобы незрячий пользователь понял таблицу?
++ <th> sarlavhalari va <caption> | Заголовки <th> и <caption>
+- Jadval kataklarini turli ranglarga bo'yash va chegaralarni qalinlashtirish | Раскрасить ячейки разными цветами и сделать толстые границы
+- Jadvalni rasm qilib qo'yish | Вставить таблицу картинкой
+- Kichik shrift | Мелкий шрифт
+? role="button" atributi qaysi holatda ishlatiladi?
+?? В каком случае используется атрибут role="button"?
++ Tugma vazifasini bajaruvchi <div>'ni ekran o'quvchiga tushuntirish | Чтобы объяснить скринридеру, что <div> работает как кнопка
+- Har qanday elementni avtomatik ravishda bosiladigan va klaviaturada ishlaydigan qilish uchun, boshqa hech narsa kerak emas | Чтобы любой элемент автоматически стал кликабельным и работал с клавиатуры, без доп. кода
+- Rasmni yashirish | Скрыть картинку
+- Hech qachon | Никогда
+? Tadqiqotda "Jobs To Be Done" intervyusida asosiy savol qanday?
+?? Какой главный вопрос в интервью по «Jobs To Be Done»?
++ "Bu mahsulotni qaysi vazifani bajarish uchun 'yolladingiz'?" | «Для какой задачи вы "наняли" этот продукт?»
+- "Bizning logotipimiz sizga yoqdimi va uning rangini o'zgartirish kerakmi?" | «Нравится ли вам наш логотип и нужно ли менять его цвет?»
+- "Necha yoshdasiz?" | «Сколько вам лет?»
+- "Ismingiz nima?" | «Как вас зовут?»
+? Foydalanuvchi intervyusida "Oxirgi marta buni qanday qilgansiz?" savolining kuchi nimada?
+?? В чём сила вопроса «Как вы делали это в последний раз?» на интервью?
++ Taxmin emas, real tajriba haqida gapirtiradi | Заставляет говорить о реальном опыте, а не о догадках
+- Foydalanuvchini noqulay ahvolga solib, uni tezroq rozi qilishga yordam beradi | Ставит пользователя в неудобное положение, чтобы он быстрее согласился
+- Vaqtni tejaydi | Экономит время
+- Kuchi yo'q | Силы нет
+? Persona'lar soni juda ko'p (masalan, 15 ta) bo'lsa qanday muammo chiqadi?
+?? Какая проблема, если персон слишком много (например, 15)?
++ Jamoa kimga dizayn qilishni bilmay qoladi | Команда перестаёт понимать, для кого дизайн
+- Har bir persona uchun alohida sayt yaratish qonun bilan majburiy bo'lib qoladi | По закону придётся делать отдельный сайт под каждую персону
+- Fayl kichrayadi | Файл уменьшается
+- Muammo yo'q | Проблемы нет
+? Wireframe'ni mijozga ko'rsatishda "bu dizayn emas, tuzilma" deb oldindan aytish nima uchun muhim?
+?? Почему важно заранее сказать клиенту «это не дизайн, а структура», показывая вайрфрейм?
++ Muhokama rang emas, tuzilma haqida bo'lishi uchun | Чтобы обсуждали структуру, а не цвета
+- Mijoz kulrang ranglarni yoqtirmaydi va shuning uchun loyihani bekor qilishi mumkin | Клиент не любит серый и поэтому может отменить проект
+- Vaqt yo'qligi uchun | Из-за нехватки времени
+- Shart emas | Необязательно
+? Kontrast nisbati 2:1 bo'lgan tugma matni WCAG AA bo'yicha oddiy matn uchun qanday baholanadi?
+?? Как оценивается текст кнопки с контрастом 2:1 для обычного текста по WCAG AA?
++ Yetarli emas (4.5:1 kerak) | Недостаточно (нужно 4.5:1)
+- Ideal, chunki 2:1 eng yuqori kontrast darajasi hisoblanadi | Идеально, ведь 2:1 — самый высокий уровень контраста
+- Yetarli | Достаточно
+- Baholanmaydi | Не оценивается
+? Asosiy rang #2563EB. Hover holati uchun odatda qanday rang tanlanadi?
+?? Основной цвет #2563EB. Какой цвет обычно берут для состояния hover?
++ Shu rangning biroz to'qroq tusi | Чуть более тёмный оттенок того же цвета
+- Butunlay boshqa, qarama-qarshi rang (masalan, yorqin to'q sariq), foydalanuvchini hayratga solish uchun | Совсем другой, противоположный цвет (ярко-оранжевый), чтобы удивить
+- Oq | Белый
+- Shaffof | Прозрачный
+? Tizimli dizaynda "semantic color" (masalan, color-error) ning foydasi nimada?
+?? В чём польза «semantic color» (например, color-error) в дизайн-системе?
++ Vazifaga qarab nomlangan rangni bir joyda o'zgartirish | Цвет назван по назначению и меняется в одном месте
+- Har bir rangga odam ismi berilib, uni eslab qolish osonlashadi va boshqa foyda yo'q | Каждому цвету дают имя человека, чтобы легче запомнить, другой пользы нет
+- Rang tasodifiy bo'ladi | Цвет случайный
+- Foydasi yo'q | Пользы нет
+? Figma'da komponent variantlari: Size (S, M, L), State (Default, Hover, Disabled), Icon (Ha, Yo'q). Jami nechta kombinatsiya?
+?? Варианты компонента Figma: Size (S, M, L), State (Default, Hover, Disabled), Icon (Да, Нет). Сколько всего комбинаций?
++ 18
+- 8
+- 9
+- 12
+? Figma'da Auto Layout gorizontal, "Space between" tanlangan, konteyner 300 px, ichida 3 ta 60 px element, padding 0. Elementlar orasidagi masofa qancha?
+?? Figma Auto Layout горизонтальный, выбран «Space between», контейнер 300 px, внутри 3 элемента по 60 px, padding 0. Каково расстояние между элементами?
++ 60 px
+- 40 px
+- 120 px
+- 0 px
+? Figma'da "Absolute position" belgisi Auto Layout ichidagi elementga qo'yilsa nima bo'ladi?
+?? Что будет, если элементу внутри Auto Layout в Figma включить «Absolute position»?
++ U oqimdan chiqib, erkin joylashadi | Он выходит из потока и позиционируется свободно
+- Element butun loyihaning barcha frame'larida bir vaqtda takrorlanib paydo bo'ladi | Элемент одновременно появится во всех frame проекта
+- Element o'chadi | Элемент удалится
+- Hech narsa | Ничего
+? Figma'da "Expression" bilan Variable'ni prototipda oshirish (count = count + 1) qanday harakat bilan qilinadi?
+?? Каким действием в прототипе Figma увеличить переменную выражением (count = count + 1)?
++ Set variable | Set variable
+- Navigate to va undan keyin fayl nomini qo'lda o'zgartirish | Navigate to, а затем вручную переименовать файл
+- Open link | Open link
+- Close overlay | Close overlay
+? Sketch'da Smart Layout nima beradi?
+?? Что даёт Smart Layout в Sketch?
++ Symbol mazmuniga qarab o'lchami avtomatik o'zgaradi | Размер Symbol меняется по содержимому автоматически
+- Fayldagi barcha Symbol'larni avtomatik o'chirib, ularning o'rniga rasmlar qo'yadi | Автоматически удаляет все Symbol и ставит вместо них картинки
+- Rang tanlaydi | Выбирает цвет
+- Matn tarjima qiladi | Переводит текст
+? InVision'da foydalanuvchi testida "click map" (bosish xaritasi) nimani ko'rsatadi?
+?? Что показывает «click map» в пользовательском тесте InVision?
++ Prototipda qayerlar bosilganini | Где нажимали в прототипе
+- Dizaynerning kompyuteridagi sichqonchaning texnik holati va batareyasini | Техническое состояние мыши дизайнера и заряд батареи
+- Faylning hajmini | Размер файла
+- Hech narsa | Ничего
+? Prototipda foydalanuvchilarning 60% "Keyingi" o'rniga logotipni bosdi. Bu nimadan dalolat beradi?
+?? В прототипе 60% пользователей нажали на логотип вместо «Далее». О чём это говорит?
++ "Keyingi" tugmasi yetarlicha ko'rinmaydi | Кнопка «Далее» недостаточно заметна
+- Logotip juda chiroyli va uni o'zgartirmaslik kerak, chunki foydalanuvchilar uni sevadi | Логотип очень красивый и менять его нельзя, ведь пользователи его любят
+- Foydalanuvchilar xato qilgan, dizayn to'g'ri | Пользователи ошиблись, дизайн верный
+- Hech narsadan | Ни о чём
+? Illustrator'da logotip uchun matnni Outline qilishdan oldin nima qilish tavsiya etiladi?
+?? Что рекомендуют сделать в Illustrator перед преобразованием текста логотипа в контуры (Outline)?
++ Matnli asl nusxani saqlab qo'yish | Сохранить исходник с текстом
+- Kompyuterdagi barcha shriftlarni o'chirib, faqat bittasini qoldirish | Удалить все шрифты на компьютере, кроме одного
+- Faylni chop etish | Распечатать файл
+- Hech narsa | Ничего
+? Logotip dizaynida "scalability" (masshtablilik) testi qanday o'tkaziladi?
+?? Как проводят тест логотипа на масштабируемость (scalability)?
++ Juda kichik va juda katta o'lchamda tekshiriladi | Проверяют в очень маленьком и очень большом размере
+- Logotipni faqat bitta, o'rtacha o'lchamda chop etib, uni devorga osib qo'yiladi | Печатают логотип в одном среднем размере и вешают на стену
+- Rangini o'zgartiriladi | Меняют цвет
+- O'tkazilmaydi | Не проводят
+? <video> ichidagi <track kind="subtitles"> nima uchun kerak?
+?? Для чего нужен <track kind="subtitles"> внутри <video>?
++ Videoga subtitr qo'shish | Добавить субтитры к видео
+- Videodagi musiqani boshqa qo'shiqqa almashtirib, ovozni kuchaytirish | Заменить музыку в видео на другую песню и усилить звук
+- Videoni o'chirish | Удалить видео
+- Kadr qo'yish | Поставить кадр
+? Sahifadagi barcha havolalar matni "Bu yerni bosing" bo'lsa, ekran o'quvchi foydalanuvchisiga qanday muammo bo'ladi?
+?? Какая проблема у пользователя скринридера, если все ссылки на странице называются «Нажмите здесь»?
++ Havolalar ro'yxatida qaysi biri qayerga olib borishi tushunarsiz | В списке ссылок непонятно, куда ведёт каждая
+- Havolalar ekran o'quvchida umuman o'qilmaydi va sahifa ovozsiz bo'lib qoladi | Скринридер вообще не читает ссылки, и страница становится беззвучной
+- Rang o'zgaradi | Меняется цвет
+- Muammo yo'q | Проблемы нет
+? "Skip to content" (kontentga o'tish) havolasi nima uchun qo'yiladi?
+?? Для чего ставят ссылку «Skip to content» (перейти к содержимому)?
++ Klaviatura foydalanuvchisi menyuni o'tkazib yuborishi uchun | Чтобы пользователь клавиатуры пропустил меню
+- Saytni boshqa tilga tarjima qilib, kontentni avtomatik o'qib berish uchun | Чтобы перевести сайт и автоматически зачитать контент
+- Reklama uchun | Для рекламы
+- Shart emas | Необязательно
+? <time datetime="2026-12-15T09:00"> va oddiy matn "15-dekabr, 9:00" farqi nimada?
+?? Чем <time datetime="2026-12-15T09:00"> отличается от простого текста «15 декабря, 9:00»?
++ Datetime'ni dasturlar (qidiruv, kalendar) aniq tushunadi | Datetime точно понимают программы (поиск, календарь)
+- <time> tegi sahifaga jonli soatni qo'shib, vaqtni har soniyada yangilab turadi | Тег <time> добавляет живые часы, обновляющиеся каждую секунду
+- Farqi yo'q | Разницы нет
+- Matn qizil bo'ladi | Текст становится красным
+? Bir ekranda 7 xil rangdagi tugmalar ishlatildi. Qaysi tamoyil buziladi?
+?? На одном экране кнопки 7 разных цветов. Какой принцип нарушен?
++ Izchillik va vizual ierarxiya | Согласованность и визуальная иерархия
+- Hech qaysi, ko'p rang foydalanuvchiga har doim qulaylik va tezlik beradi | Никакой, много цветов всегда даёт удобство и скорость
+- Faqat tezlik | Только скорость
+- Faqat xavfsizlik | Только безопасность
+
+? <th> ga abbr="Narx" atributi berilsa bu nimaga yordam beradi?
+?? Чему помогает атрибут abbr="Narx" у <th>?
++ Ekran o'quvchi uzun sarlavhani qisqa o'qiydi | Скринридер читает длинный заголовок коротко
+- Ustundagi barcha narxlarni avtomatik ravishda qo'shib, jami summani hisoblab beradi | Автоматически складывает все цены в столбце и считает итог
+- Ustunni yashiradi | Скрывает столбец
+- Rangini o'zgartiradi | Меняет цвет
+
+# 9 | g9-blok-31 | 9-sinf UX/UI · Blok 31 — Qiyin | 9 класс UX/UI · Блок 31 — Сложный | 40
+? <form> ichida <input type="text"> bitta bo'lsa va Enter bosilsa nima bo'ladi?
+?? Что произойдёт, если в <form> одно поле <input type="text"> и нажать Enter?
++ Forma yuboriladi | Форма отправится
+- Maydonga yangi qator qo'shiladi va matn ikki qatorga bo'linadi | В поле добавится новая строка, текст разделится на две
+- Hech narsa | Ничего
+- Sahifa yopiladi | Страница закроется
+? <input type="checkbox" name="til" value="uz"> va <input type="checkbox" name="til" value="ru"> ikkalasi belgilansa, server nimani oladi?
+?? Что получит сервер, если отмечены оба <input type="checkbox" name="til" value="uz"> и value="ru"?
++ Ikkala qiymatni: til=uz va til=ru | Оба значения: til=uz и til=ru
+- Faqat oxirgisini, chunki bir xil name bo'lsa birinchisi avtomatik o'chib ketadi | Только последнее, ведь при одинаковом name первое удаляется
+- Hech narsani | Ничего
+- Xato | Ошибку
+? Belgilanmagan checkbox forma yuborilganda serverga qanday boradi?
+?? Как неотмеченный чекбокс попадает на сервер при отправке формы?
++ Umuman yuborilmaydi | Вообще не отправляется
+- value="off" bo'lib, har doim matn sifatida yuboriladi | Отправляется как value="off", всегда текстом
+- 0 bo'lib yuboriladi | Отправляется как 0
+- Xato bo'ladi | Будет ошибка
+? <input readonly> va <input disabled> farqi nimada?
+?? Чем <input readonly> отличается от <input disabled>?
++ readonly qiymati yuboriladi, disabled niki yuborilmaydi | Значение readonly отправляется, disabled — нет
+- Ikkalasi ham maydonni butunlay yashiradi va sahifadan olib tashlaydi | Оба полностью скрывают поле и убирают его со страницы
+- Farqi yo'q | Разницы нет
+- disabled faqat rasm uchun | disabled только для картинок
+? Kodda: <a href="sahifa.html"><button>O'tish</button></a>. Nima uchun bu noto'g'ri?
+?? Код: <a href="sahifa.html"><button>O'tish</button></a>. Почему это неправильно?
++ Interaktiv element ichida boshqa interaktiv element bo'lmasligi kerak | Интерактивный элемент нельзя вкладывать в другой интерактивный
+- <button> faqat <form> ichida ishlaydi va boshqa joyda u umuman ko'rinmaydi | <button> работает только в <form> и в других местах не виден и потом исправлять ошибки
+- Havola bo'lishi mumkin emas | Ссылки быть не может
+- To'g'ri | Правильно
+? HTML validatori (masalan, validator.w3.org) nima uchun ishlatiladi?
+?? Для чего используется HTML-валидатор (например, validator.w3.org)?
++ Koddagi standartga zid xatolarni topish | Найти ошибки, нарушающие стандарт
+- Saytni internetga avtomatik joylab, uni qidiruv tizimida birinchi o'ringa chiqarish | Автоматически выложить сайт и вывести его на первое место в поиске
+- Rasm chizish | Рисовать картинки
+- Parol tekshirish | Проверять пароли
+? 100 kishilik so'rovnomada 30% "tez-tez", 50% "ba'zan", qolganlari "hech qachon" dedi. "Hech qachon" deganlar nechta?
+?? В опросе 100 человек: 30% «часто», 50% «иногда», остальные «никогда». Сколько ответили «никогда»?
++ 20
+- 80
+- 50
+- 30
+? Prototipda o'rtacha vazifa vaqti 120 soniyadan 80 soniyaga tushdi. Necha foizga yaxshilandi?
+?? Среднее время задания в прототипе снизилось со 120 до 80 секунд. На сколько процентов улучшение?
++ ≈33%
+- 40,0%
+- 50%
+- 66%
+? Usability testda topilgan muammo "jiddiy" va 5 kishidan 4 tasida uchradi. Uning ustuvorligi qanday bo'ladi?
+?? Найденная проблема «серьёзная» и встретилась у 4 из 5 человек. Каков её приоритет?
++ Eng yuqori | Наивысший
+- Eng past, chunki 5 kishilik test hech qachon ishonchli natija bermaydi | Самый низкий, ведь тест на 5 людях никогда не надёжен
+- O'rta | Средний
+- Tuzatish kerak emas | Исправлять не нужно
+? Tadqiqot natijalarini jamoaga taqdim etishda eng samarali usul qaysi?
+?? Какой способ представить команде результаты исследования самый эффективный?
++ Asosiy topilmalar, dalillar (iqtiboslar) va tavsiyalar | Ключевые выводы, доказательства (цитаты) и рекомендации
+- Barcha intervyularning to'liq audio yozuvlarini yuborib, jamoaga o'zlari tinglashini aytish | Отправить полные аудиозаписи интервью и сказать команде слушать самим
+- Faqat raqamlar | Только цифры
+- Hech narsa aytmaslik | Ничего не говорить
+? Mobil ilova uchun wireframe'da "thumb zone" (bosh barmoq zonasi) nimani hisobga oladi?
+?? Что учитывает «thumb zone» (зона большого пальца) во вайрфрейме мобильного приложения?
++ Bir qo'lda qulay yetadigan joylarni | Места, до которых удобно дотянуться одной рукой
+- Ekrandagi barmoq izlarining soni va ekranni qanchalik tez-tez tozalash kerakligini | Количество отпечатков на экране и как часто его протирать
+- Ekran rangini | Цвет экрана
+- Batareyani | Батарею
+? Rangni HEX'dan RGB'ga o'tkazish: #1E90FF — qizil (R) komponenti qancha?
+?? Перевод цвета из HEX в RGB: #1E90FF — каков красный (R) компонент?
++ 30
+- 1
+- 144
+- 255
+? Matn rangi va fon rangi bir xil yorqinlikda, lekin turli tusda (masalan, qizil matn yashil fonda). Qanday muammo bo'lishi mumkin?
+?? Цвет текста и фона одной яркости, но разного тона (например, красный текст на зелёном). Какая может быть проблема?
++ Kontrast past, rang ko'rishi buzilganlar o'qiy olmaydi | Низкий контраст, люди с нарушением цветовосприятия не прочтут
+- Matn har doim eng yaxshi o'qiladi, chunki qarama-qarshi ranglar kontrastni avtomatik oshiradi | Текст всегда читается лучше всего, ведь противоположные цвета автоматически повышают контраст
+- Hech qanday | Никакой
+- Fon yo'qoladi | Фон пропадает
+? Mobil va desktop uchun bitta asosiy matn o'lchami 16 px bo'lsa, mobil sarlavhalar odatda desktopdagiga nisbatan qanday bo'ladi?
+?? Если основной текст 16 px и на мобильном, и на десктопе, какими обычно делают мобильные заголовки по сравнению с десктопными?
++ Kichikroq | Меньше
+- Kattaroq, chunki telefon ekrani kichik bo'lgani uchun hamma narsani kattalashtirish kerak | Больше, ведь на маленьком экране всё нужно увеличивать
+- Bir xil, hech qachon o'zgarmaydi | Одинаковыми, никогда не меняются
+- Sarlavha kerak emas | Заголовок не нужен
+? Figma'da "Responsive" komponentni turli kenglikda sinash uchun eng tez usul qaysi?
+?? Какой самый быстрый способ в Figma проверить «адаптивный» компонент на разной ширине?
++ Frame o'lchamini tortib, Constraints/Auto Layout xatti-harakatini kuzatish | Потянуть размер frame и посмотреть поведение Constraints/Auto Layout
+- Komponentni har bir kenglik uchun qo'lda qaytadan chizib, ularni solishtirish | Вручную заново рисовать компонент под каждую ширину и сравнивать, а затем всё перепроверить
+- Faylni chop etish | Распечатать файл
+- Imkoni yo'q | Невозможно
+? Figma'da "Min width" va "Max width" Auto Layout'da nima beradi?
+?? Что дают «Min width» и «Max width» в Auto Layout Figma?
++ Element kengligi chegaralar ichida o'zgaradi | Ширина элемента меняется в заданных пределах
+- Element kengligini butunlay qulflab, uni hech qachon o'zgartirib bo'lmaydigan qiladi | Полностью блокирует ширину, её никогда нельзя изменить
+- Rangni tanlaydi | Выбирает цвет
+- Faylni kichraytiradi | Уменьшает файл
+? Figma'da "Detach instance" qilingan elementga asosiy komponent o'zgarishlari qanday ta'sir qiladi?
+?? Как изменения главного компонента влияют на элемент после «Detach instance» в Figma?
++ Ta'sir qilmaydi | Никак не влияют
+- Har bir o'zgarish ikki baravar kuchliroq bo'lib, avtomatik qo'llanadi | Каждое изменение применяется автоматически и вдвое сильнее
+- Element o'chadi | Элемент удаляется
+- Faqat rang o'zgaradi | Меняется только цвет
+? Figma prototipida foydalanuvchi tanlovini eslab qolish uchun (masalan, "Dark mode" yoqildi) nima ishlatiladi?
+?? Что использовать в прототипе Figma, чтобы запомнить выбор пользователя (например, включён «Dark mode»)?
++ Boolean variable va mode almashtirish | Boolean-переменная и переключение mode
+- Har safar yangi alohida fayl ochib, foydalanuvchiga uni tanlashni aytish | Каждый раз открывать отдельный файл и просить пользователя выбрать
+- Rasmni almashtirish | Замену картинки
+- Imkoni yo'q | Невозможно
+? Sketch'dan Figma'ga o'tishda .sketch faylini qanday ochish mumkin?
+?? Как открыть файл .sketch при переходе со Sketch на Figma?
++ Figma'da Import orqali | Через Import в Figma
+- Faylni .txt ga qayta nomlab, Notepad'da ochib, kodni qo'lda ko'chirish | Переименовать в .txt, открыть в Блокноте и вручную копировать код
+- Imkoni yo'q | Невозможно
+- Chop etib skanerlash | Распечатать и отсканировать
+? InVision'da "Screen flow" ko'rinishi nimani ko'rsatadi?
+?? Что показывает вид «Screen flow» в InVision?
++ Ekranlar va ular orasidagi bog'lanishlar sxemasini | Схему экранов и связей между ними
+- Foydalanuvchilarning shaxsiy ma'lumotlari va ularning telefon raqamlari ro'yxatini | Личные данные пользователей и список их телефонов
+- Rang palitrasini | Палитру цветов
+- Hech narsa | Ничего
+? Illustrator'da logotip uchun "Pixel Preview" rejimi nima uchun foydali?
+?? Чем полезен режим «Pixel Preview» в Illustrator для логотипа?
++ Ekranda piksellarda qanday ko'rinishini tekshirish | Проверить, как он выглядит в пикселях на экране
+- Logotipni avtomatik ravishda piksel-art uslubidagi o'yin qahramoniga aylantirish | Автоматически превратить логотип в героя игры в стиле пиксель-арт
+- Faylni siqish | Сжать файл
+- Rang o'zgartirish | Сменить цвет
+? Logotipni brend nomi bilan birga Telegram avatari (doira) ga qo'yishda nimani hisobga olish kerak?
+?? Что учесть, ставя логотип с названием бренда в аватар Telegram (круг)?
++ Doira ichida kesilmasligi | Чтобы не обрезался в круге
+- Avatar har doim kvadrat bo'ladi, shuning uchun hech narsa hisobga olinmaydi | Аватар всегда квадратный, поэтому ничего учитывать не нужно
+- Faqat rang | Только цвет
+- Fayl nomi | Имя файла
+? <noscript> tegi nima uchun kerak?
+?? Для чего нужен тег <noscript>?
++ JavaScript o'chiq bo'lsa ko'rinadigan matn | Текст, видимый при выключенном JavaScript
+- Sahifadagi barcha skriptlarni butunlay o'chirib, saytni tezlashtiradi | Полностью отключает все скрипты страницы и ускоряет сайт
+- Rasm qo'yadi | Вставляет картинку
+- Shrift yuklaydi | Загружает шрифт
+? <a href="fayl.pdf" target="_blank" download="dars"> bosilganda fayl qanday nom bilan saqlanadi (brauzer qo'llasa)?
+?? Под каким именем сохранится файл по ссылке <a href="fayl.pdf" target="_blank" download="dars"> (если браузер поддерживает)?
++ dars
+- fayl.pdf
+- _blank
+- download.pdf
+? Sahifa tuzilmasini tekshirishda brauzerning qaysi vositasi eng qulay?
+?? Какой инструмент браузера удобнее всего для проверки структуры страницы?
++ DevTools (F12) → Elements | DevTools (F12) → Elements
+- Brauzer tarixi va yuklab olingan fayllar ro'yxati (Ctrl + H, Ctrl + J) | История браузера и список загрузок (Ctrl + H, Ctrl + J)
+- Xatcho'plar | Закладки
+- Sozlamalar | Настройки
+? Bir xil foydalanuvchi oqimi (user flow) uchun 2 ta dizayn bor: A — 5 qadam, B — 3 qadam, boshqasi bir xil. Odatda qaysi biri afzal?
+?? Для одного user flow два дизайна: A — 5 шагов, B — 3 шага, остальное одинаково. Какой обычно предпочтительнее?
++ B
+- A
+- Farqi yo'q | Разницы нет
+- Ikkalasi ham yomon | Оба плохие
+? Mikro-matn (microcopy) misoli qaysi?
+?? Пример микротекста (microcopy)?
++ Parol maydoni ostida "Kamida 8 belgi" | «Минимум 8 символов» под полем пароля
+- Kompaniya tarixi haqidagi 5 sahifalik maqola va uning rasmlari | Статья на 5 страниц об истории компании с фотографиями
+- Logotip | Логотип
+- Rang kodi | Код цвета
+? Wireframe'da forma maydonlari soni 10 tadan 5 taga qisqartirildi. Bu odatda nimaga olib keladi?
+?? Во вайрфрейме число полей формы сократили с 10 до 5. К чему это обычно приводит?
++ Formani to'ldirish ko'payadi | Форму заполняют чаще
+- Foydalanuvchilar formani umuman to'ldirmay qo'yadi, chunki maydonlar kam bo'lsa ishonch yo'qoladi | Пользователи перестают заполнять форму, ведь при малом числе полей пропадает доверие
+- Hech narsa o'zgarmaydi | Ничего не меняется
+- Sayt sekinlashadi | Сайт замедляется
+? Figma'da 375 px kenglikdagi mobil frame uchun 4 ustunli grid, margin 16 px, gutter 16 px. Bitta ustun kengligi qancha?
+?? Мобильный frame Figma 375 px, сетка из 4 колонок, поля 16 px, gutter 16 px. Какова ширина одной колонки?
++ 73,75 px
+- 93,75 px
+- 79 px
+- 70 px
+? <meta name="theme-color" content="#2563EB"> mobil brauzerda nima qiladi?
+?? Что делает <meta name="theme-color" content="#2563EB"> в мобильном браузере?
++ Brauzer panelini shu rangga bo'yaydi | Окрашивает панель браузера в этот цвет
+- Sahifadagi barcha matnni ko'k rangga aylantirib, fonni oq qiladi | Делает весь текст страницы синим, а фон белым
+- Hech narsa | Ничего
+- Rasmni o'chiradi | Удаляет картинку

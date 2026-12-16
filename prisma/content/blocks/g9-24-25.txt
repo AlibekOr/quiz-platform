@@ -1,0 +1,363 @@
+# 9 | g9-blok-24 | 9-sinf UX/UI · Blok 24 — Oson + O'rta | 9 класс UX/UI · Блок 24 — Лёгкий + Средний | 40
+? Usability testda 10 kishidan 7 tasi vazifani muvaffaqiyatli bajardi. Task success rate qancha?
+?? На юзабилити-тесте 7 из 10 человек выполнили задание. Каков task success rate?
++ 70%
+- 7%
+- 30%
+- 17%
+? 5 nafar foydalanuvchi vazifani 40, 60, 50, 30 va 70 soniyada bajardi. O'rtacha vaqt qancha?
+?? 5 пользователей выполнили задание за 40, 60, 50, 30 и 70 секунд. Каково среднее время?
++ 50 soniya | 50 секунд
+- 70 soniya | 70 секунд
+- 250 soniya | 250 секунд
+- 30 soniya | 30 секунд
+? Nielsen evristikasi: "Tizim holatining ko'rinishi" qaysi misolda bajarilgan?
+?? Эвристика Нильсена «Видимость состояния системы» соблюдена в каком примере?
++ Fayl yuklanayotganda foiz ko'rsatkichi | Индикатор процентов при загрузке файла
+- Tugma bosilgandan keyin hech qanday o'zgarish ko'rinmaydi va foydalanuvchi kutadi | После нажатия кнопки ничего не меняется, и пользователь ждёт
+- Menyu yashirilgan | Меню спрятано
+- Xato xabari yo'q | Нет сообщения об ошибке
+? "Eslab qolish o'rniga tanib olish" (Recognition rather than recall) tamoyiliga qaysi misol mos?
+?? Какой пример соответствует принципу «Узнавание вместо припоминания»?
++ So'nggi qidiruvlar ro'yxatini ko'rsatish | Показ списка недавних поисков
+- Foydalanuvchidan har safar barcha buyruqlarni yoddan klaviaturada yozishni talab qilish | Требовать от пользователя каждый раз вводить все команды по памяти
+- Menyuni yashirish | Спрятать меню
+- Tugmalarni olib tashlash | Убрать кнопки
+? "Moslik va standartlar" tamoyiliga ko'ra savat (korzinka) ikonkasi odatda qayerda bo'ladi?
+?? Где по принципу «Согласованность и стандарты» обычно находится иконка корзины в магазине?
++ Yuqori o'ng burchakda | В правом верхнем углу
+- Sahifaning eng pastida, footer ichida, mualliflik huquqi yozuvi ostida | В самом низу страницы, в футере, под строкой копирайта
+- Matn o'rtasida | Посреди текста
+- Hech qayerda | Нигде
+? Rasm uchun alt matnining eng yaxshi namunasi qaysi?
+?? Какой пример текста alt для картинки лучший?
++ "Qizil velosiped minayotgan bola" | «Мальчик на красном велосипеде»
+- "rasm1.jpg yuklab olingan fayl, internetdan olingan, o'lchami katta" | «rasm1.jpg скачанный файл, взят из интернета, большой размер»
+- "rasm" | «картинка»
+- "" (bo'sh) | «» (пусто)
+? Tugmaning qaysi holati klaviatura bilan Tab bosib kelinganda ko'rsatiladi?
+?? Какое состояние кнопки показывается, когда на неё перешли клавишей Tab?
++ Focus
+- Disabled (o'chirilgan) | Disabled (отключённое)
+- Visited
+- Loading va kutish holati | Loading и ожидание
+? 8pt grid tizimida qaysi oraliq qiymati mos kelmaydi?
+?? Какое значение отступа НЕ соответствует системе сетки 8pt?
++ 13 px
+- 16 px
+- 24 px
+- 32 px
+? Sahifa kengligi 1200 px, 12 ustunli grid, gutterlar yo'q. Har bir ustun necha piksel?
+?? Ширина страницы 1200 px, сетка из 12 колонок без промежутков. Сколько пикселей в каждой колонке?
++ 100 px
+- 120 px
+- 12 px
+- 1000 px
+? Kerning nima?
+?? Что такое кернинг?
++ Ikki harf orasidagi masofa | Расстояние между двумя буквами
+- Qatorlar orasidagi masofa va paragraflar orasidagi bo'sh joy | Расстояние между строками и пустое место между абзацами
+- Shrift rangi | Цвет шрифта
+- Matn qalinligi | Толщина текста
+? Leading (yoki line-height) nima?
+?? Что такое интерлиньяж (leading, line-height)?
++ Qatorlar orasidagi masofa | Расстояние между строками
+- Ikki harf orasidagi masofa va so'zlar orasidagi bo'sh joy | Расстояние между двумя буквами и пробелы между словами
+- Sarlavha o'lchami | Размер заголовка
+- Shrift nomi | Название шрифта
+? Formada "Ism" yorlig'i o'z maydoniga yaqin, boshqa maydondan uzoqroq turishi qaysi Gestalt tamoyili?
+?? Какой это принцип гештальта: подпись «Имя» стоит ближе к своему полю, чем к другому?
++ Yaqinlik (proximity) | Близость (proximity)
+- Simmetriya va oltin kesim nisbatiga asoslangan muvozanat | Симметрия и баланс на основе золотого сечения
+- Kontrast | Контраст
+- Ritm | Ритм
+? Ekran o'quvchi (screen reader) foydalanuvchisi uchun eng muhim HTML amaliyoti qaysi?
+?? Какая практика HTML важнее всего для пользователя скринридера?
++ Semantik teglar va alt matnlar | Семантические теги и тексты alt
+- Barcha ma'lumotni faqat rasmlar ichida, matnsiz, chiroyli qilib berish | Давать всю информацию только картинками, без текста, но красиво
+- Juda ko'p animatsiya | Очень много анимации
+- Kichik shrift | Мелкий шрифт
+? Figma'da Auto Layout: padding 16 px, ichida 3 ta tugma, ular orasidagi gap 8 px, har bir tugma kengligi 100 px (gorizontal). Konteyner kengligi qancha?
+?? Figma Auto Layout: padding 16 px, внутри 3 кнопки по 100 px, gap 8 px (горизонтально). Какова ширина контейнера?
++ 348 px
+- 316 px
+- 332 px
+- 300 px
+? Figma'da komponentning ikkita xususiyati bor: Holat (Default, Hover, Pressed) va O'lcham (S, M, L). Jami nechta variant bo'lishi mumkin?
+?? У компонента Figma два свойства: Состояние (Default, Hover, Pressed) и Размер (S, M, L). Сколько всего может быть вариантов?
++ 9
+- 6
+- 5
+- 3
+? Figma'da Ctrl + Alt + K (Windows) birikmasi nima qiladi?
+?? Что делает сочетание Ctrl + Alt + K в Figma (Windows)?
++ Komponent yaratadi | Создаёт компонент
+- Faylni PDF qilib eksport qilib, uni avtomatik pochtaga yuboradi | Экспортирует файл в PDF и автоматически отправляет по почте
+- Elementni o'chiradi | Удаляет элемент
+- Rangni nusxalaydi | Копирует цвет
+? Figma'da Shift + A birikmasi nima qiladi?
+?? Что делает сочетание Shift + A в Figma?
++ Auto Layout qo'shadi | Добавляет Auto Layout
+- Barcha qatlamlarni tanlab, ularni bitta rasmga birlashtirib yuboradi | Выделяет все слои и сливает их в одну картинку
+- Faylni saqlaydi | Сохраняет файл
+- Matn qo'shadi | Добавляет текст
+? Figma prototipida overlay (ustiga chiqadigan oyna) qachon ishlatiladi?
+?? Когда в прототипе Figma используют overlay (всплывающее окно)?
++ Modal oyna yoki menyu ochish uchun | Чтобы открыть модальное окно или меню
+- Butun loyihani yangi faylga ko'chirish va eski faylni yopish uchun | Чтобы перенести весь проект в новый файл и закрыть старый
+- Shrift o'rnatish uchun | Чтобы установить шрифт
+- Rasmni siqish uchun | Чтобы сжать картинку
+? Sketch'da Shared Styles nima beradi?
+?? Что дают Shared Styles в Sketch?
++ Bitta uslubni ko'p elementda boshqarish | Управление одним стилем на многих элементах
+- Fayl hajmini 10 baravar oshirib, sifatini yaxshilaydi | Увеличивают размер файла в 10 раз для качества
+- Matnni tarjima qiladi | Переводят текст
+- Elementlarni o'chiradi | Удаляют элементы
+? InVision'da "Inspect" rejimi kim uchun foydali?
+?? Для кого полезен режим «Inspect» в InVision?
++ Dasturchilar uchun: o'lcham, rang, shriftni ko'radi | Для разработчиков: видят размеры, цвета, шрифты
+- Faqat mijozning buxgalteri uchun: to'lov hisob-fakturasini ko'radi | Только для бухгалтера клиента: видит счёт на оплату
+- Hech kim uchun | Ни для кого
+- Faqat printer uchun | Только для принтера
+? Illustrator'da Eyedropper (I) vositasi nima qiladi?
+?? Что делает инструмент Eyedropper (I) в Illustrator?
++ Boshqa obyektning rang va uslubini oladi | Берёт цвет и стиль другого объекта
+- Rasmdagi ko'zlarni avtomatik topib, ularni bo'yab, effekt beradi | Автоматически находит глаза на фото и раскрашивает их
+- Faylni saqlaydi | Сохраняет файл
+- Matn yozadi | Пишет текст
+? Logotip uchun nima uchun ko'pincha 2–3 tadan ko'p bo'lmagan rang tanlanadi?
+?? Почему для логотипа часто выбирают не больше 2–3 цветов?
++ Esda qolishi va chop etish oson | Легче запомнить и напечатать
+- Ko'p rangli logotiplarni qonun bo'yicha ro'yxatdan o'tkazib bo'lmaydi | Многоцветные логотипы по закону нельзя зарегистрировать
+- Ranglar qimmat | Цвета дорогие
+- Kompyuter ko'p rangni ko'rsata olmaydi | Компьютер не покажет много цветов
+? <input type="password" minlength="8" required> maydoniga "abc123" yozilib forma yuborilsa nima bo'ladi?
+?? Что будет, если в <input type="password" minlength="8" required> ввести «abc123» и отправить форму?
++ Brauzer yubormaydi: kamida 8 belgi kerak | Браузер не отправит: нужно минимум 8 символов
+- Forma muvaffaqiyatli yuboriladi va parol avtomatik 8 belgigacha to'ldiriladi | Форма отправится, а пароль автоматически дополнится до 8 символов
+- Sahifa yopiladi | Страница закроется
+- Maydon o'chadi | Поле удалится
+? <input type="radio" name="jins"> elementlaridan nechta birdaniga tanlanishi mumkin (bir xil name)?
+?? Сколько элементов <input type="radio" name="jins"> (с одинаковым name) можно выбрать одновременно?
++ Faqat bitta | Только один
+- Hammasi birdaniga, chunki name bir xil bo'lsa ular bitta guruhga birlashmaydi | Все сразу, ведь при одинаковом name они не объединяются в группу
+- Ikkita | Два
+- Hech qaysi | Ни одного
+? <input type="url"> qanday qiymatni kutadi?
+?? Какое значение ожидает <input type="url">?
++ https://site.uz kabi manzil | Адрес вида https://site.uz
+- Faqat telefon raqami va mamlakat kodi, masalan +998 | Только номер телефона с кодом страны, например +998
+- Rasm | Изображение
+- Sana | Дату
+? <img src="logo.png" alt=""> — bo'sh alt qachon to'g'ri?
+?? Когда пустой alt в <img src="logo.png" alt=""> правильный?
++ Rasm faqat bezak bo'lsa | Если картинка чисто декоративная
+- Rasm sahifadagi eng muhim ma'lumotni (masalan, narx jadvalini) o'z ichiga olsa | Если на картинке самая важная информация (например, таблица цен)
+- Hech qachon | Никогда
+- Har doim | Всегда
+? <head> ichidagi <link rel="icon" href="favicon.ico"> nima qiladi?
+?? Что делает <link rel="icon" href="favicon.ico"> внутри <head>?
++ Brauzer tabidagi kichik belgini qo'yadi | Ставит маленький значок на вкладке браузера
+- Sahifadagi barcha rasmlarni bitta ikonka bilan almashtirib, ularni kichraytiradi | Заменяет все картинки страницы одной иконкой и уменьшает их
+- CSS faylni ulaydi | Подключает CSS-файл
+- Shrift yuklaydi | Загружает шрифт
+? <section> va <article> farqi nimada?
+?? Чем <section> отличается от <article>?
++ <article> mustaqil mazmun, <section> esa mavzuli bo'lim | <article> — самостоятельный контент, <section> — тематический раздел
+- <section> faqat rasmlar uchun, <article> esa faqat jadvallar uchun mo'ljallangan va boshqa hech narsaga ishlatilmaydi | <section> только для картинок, <article> только для таблиц, и больше ни для чего
+- Farqi yo'q | Разницы нет
+- <article> eskirgan | <article> устарел
+? Persona va real foydalanuvchi farqi nimada?
+?? Чем персона отличается от реального пользователя?
++ Persona — tadqiqotdan olingan umumlashgan obraz | Персона — обобщённый образ из исследования
+- Persona — kompaniya direktori, uning fikri real foydalanuvchilardan ham muhimroq | Персона — директор компании, его мнение важнее реальных пользователей
+- Farqi yo'q | Разницы нет
+- Persona — dasturchi | Персона — разработчик
+? Telefon ilovasida asosiy navigatsiya paneli (tab bar) nima uchun ko'pincha ekranning pastida bo'ladi?
+?? Почему в мобильном приложении основная панель навигации (tab bar) часто внизу экрана?
++ Bosh barmoq bilan yetish oson | Легко дотянуться большим пальцем
+- Ekranning yuqori qismida tugmalar ishlamaydi, chunki u yerda faqat kamera joylashgan | Вверху экрана кнопки не работают, ведь там только камера
+- Pastda reklama turadi | Внизу стоит реклама
+- Tasodifan | Случайно
+
+# 9 | g9-blok-25 | 9-sinf UX/UI · Blok 25 — O'rta | 9 класс UX/UI · Блок 25 — Средний | 40
+? Kartochka saralash (card sorting) usuli nimaga yordam beradi?
+?? Чему помогает метод сортировки карточек (card sorting)?
++ Menyu va bo'limlar tuzilmasini tuzishga | Построить структуру меню и разделов
+- Saytning server kodini tezlashtirishga va ma'lumotlar bazasini tozalashga | Ускорить серверный код сайта и очистить базу данных
+- Logotip chizishga | Нарисовать логотип
+- Rang tanlashga | Выбрать цвет
+? "Ochiq" card sorting'da foydalanuvchilar nima qiladi?
+?? Что делают пользователи в «открытой» сортировке карточек?
++ O'zlari guruh yaratib, nom beradi | Сами создают группы и называют их
+- Faqat tayyor guruhlarga kartochkalarni joylaydi, yangi nom bera olmaydi | Только раскладывают карточки по готовым группам без новых названий
+- Kartochkalarni bo'yaydi | Раскрашивают карточки
+- Kod yozadi | Пишут код
+? Tadqiqotdan keyin foydalanuvchi "pain point"larini qayerda ko'rsatish qulay?
+?? Где удобно показать «болевые точки» пользователя после исследования?
++ User Journey Map'da | На карте пути пользователя (CJM)
+- Saytning HTML kodida, har bir sahifaning izohlar qismida | В HTML-коде сайта, в комментариях каждой страницы
+- Logotipda | В логотипе
+- Rang palitrasida | В палитре цветов
+? A/B testda A varianti 1000 tashrifdan 50 xarid, B varianti 1000 tashrifdan 80 xarid berdi. Qaysi biri yaxshiroq?
+?? В A/B-тесте вариант A дал 50 покупок на 1000 визитов, B — 80 на 1000. Какой лучше?
++ B: konversiya 8% | B: конверсия 8%
+- A: konversiya 50%, chunki A birinchi bo'lib sinalgan | A: конверсия 50%, ведь его тестировали первым
+- Ikkalasi bir xil | Оба одинаковы
+- Aniqlab bo'lmaydi | Определить нельзя
+? Sayt sahifasini 1000 kishi ochdi, 40 tasi "Ro'yxatdan o'tish"ni bosdi. Konversiya qancha?
+?? Страницу открыли 1000 человек, 40 нажали «Регистрация». Какая конверсия?
++ 4%
+- 40%
+- 0,4%
+- 25%
+? Wireframe'da "F-shaklli" o'qish naqshi nimani anglatadi?
+?? Что означает «F-образный» паттерн чтения в вайрфрейме?
++ Foydalanuvchi avval yuqori va chap tomonni o'qiydi | Пользователь сначала читает верх и левую сторону
+- Foydalanuvchi sahifani faqat o'ngdan chapga va pastdan yuqoriga qarab o'qiydi | Пользователь читает страницу только справа налево и снизу вверх
+- F harfi bilan boshlanadigan so'zlar muhim | Важны слова на букву F
+- Shrift F bo'lishi kerak | Шрифт должен быть F
+? Wireframe'ning "mid-fidelity" darajasi qanday bo'ladi?
+?? Каким бывает вайрфрейм уровня «mid-fidelity»?
++ Aniq tuzilma, kulrang tonlar, haqiqiy matnga yaqin | Чёткая структура, серые тона, текст близкий к реальному
+- Haqiqiy kod bilan ishlaydigan, rangli, animatsiyali va serverga ulangan sayt | Работающий сайт на коде, цветной, с анимацией и подключённый к серверу
+- Qog'ozdagi tez eskiz | Быстрый набросок на бумаге
+- Faqat logotip | Только логотип
+? Axure RP'da shartli mantiq (masalan, "agar maydon bo'sh bo'lsa xato ko'rsat") qanday qo'shiladi?
+?? Как в Axure RP добавить условную логику (например, «если поле пустое — показать ошибку»)?
++ Interactions'da condition (shart) bilan | Через Interactions с условием (condition)
+- Axure RP'da bunday imkoniyat yo'q, faqat statik rasm chiziladi | В Axure RP такой возможности нет, рисуются только статичные картинки
+- Rangni o'zgartirib | Сменив цвет
+- Faylni o'chirib | Удалив файл
+? Analogous (o'xshash) ranglar sxemasiga misol qaysi?
+?? Пример аналоговой (соседней) цветовой схемы?
++ Ko'k, ko'k-yashil, yashil | Синий, сине-зелёный, зелёный
+- Qizil va yashil, ya'ni g'ildirakda bir-biriga qarama-qarshi turgan ranglar | Красный и зелёный, то есть противоположные на круге цвета
+- Qora va oq | Чёрный и белый
+- Faqat kulrang | Только серый
+? Monoxrom ranglar sxemasi nima?
+?? Что такое монохромная цветовая схема?
++ Bitta rangning turli tuslari | Разные оттенки одного цвета
+- G'ildirakdagi barcha ranglarning teng miqdorda aralashmasi va kamalak | Смесь всех цветов круга поровну и радуга
+- Faqat qora rang | Только чёрный
+- Rangsiz sahifa | Страница без цвета
+? Matn rangi #777777, fon #FFFFFF. Ko'rishi zaif foydalanuvchi uchun qanday muammo bo'lishi mumkin?
+?? Цвет текста #777777, фон #FFFFFF. Какая проблема может быть у слабовидящего пользователя?
++ Kontrast yetarli bo'lmasligi mumkin | Контраста может не хватить
+- Hech qanday muammo yo'q, kulrang matn har doim eng yaxshi o'qiladi | Никакой проблемы, серый текст всегда читается лучше всего
+- Matn juda katta | Текст слишком крупный
+- Fon qora | Фон чёрный
+? "Visual hierarchy" (vizual ierarxiya) eng avval nimaga ta'sir qiladi?
+?? На что в первую очередь влияет визуальная иерархия?
++ Foydalanuvchi nimani birinchi ko'rishiga | На то, что пользователь увидит первым
+- Saytning serverdagi yuklanish tezligiga va hosting narxiga | На скорость загрузки сайта на сервере и цену хостинга
+- Fayl hajmiga | На размер файла
+- Parolga | На пароль
+? Qaysi biri yaxshi xato xabari?
+?? Какое сообщение об ошибке хорошее?
++ "Parol kamida 8 belgi bo'lsin" | «Пароль должен быть не короче 8 символов»
+- "Xato 0x80070005: noma'lum muammo, tizim administratoriga murojaat qiling" | «Ошибка 0x80070005: неизвестная проблема, обратитесь к администратору»
+- "Xato!" | «Ошибка!»
+- "Siz xato qildingiz" | «Вы ошиблись»
+? Empty state (bo'sh holat) ekrani nima uchun kerak?
+?? Для чего нужен экран пустого состояния (empty state)?
++ Bo'sh ro'yxatda nima qilishni ko'rsatish | Показать, что делать, когда список пуст
+- Saytni vaqtincha yopib, foydalanuvchilarni boshqa saytga yo'naltirish | Временно закрыть сайт и перенаправить пользователей на другой
+- Reklama ko'rsatish | Показать рекламу
+- Fayllarni o'chirish | Удалить файлы
+? Skeleton screen (skelet ekran) qachon ko'rsatiladi?
+?? Когда показывают skeleton screen (скелетон)?
++ Kontent yuklanayotganda | Пока загружается контент
+- Foydalanuvchi akkauntini o'chirgandan keyin xayrlashish uchun | После удаления аккаунта пользователем, на прощание
+- Xato bo'lganda | При ошибке
+- Hech qachon | Никогда
+? Figma'da Constraints "Left & Right" qo'yilgan element frame kengaytirilsa nima qiladi?
+?? Что сделает элемент с Constraints «Left & Right» при расширении frame?
++ Ikkala tomonga cho'zilib kengayadi | Растянется в обе стороны
+- O'z o'lchamini saqlab, frame'ning o'ng pastki burchagiga sakrab o'tadi | Сохранит размер и перепрыгнет в правый нижний угол frame
+- O'chadi | Удалится
+- Rangi o'zgaradi | Сменит цвет
+? Figma Auto Layout'da kenglik "Fixed" bo'lsa va ichiga yana tugmalar qo'shilsa, konteyner kengligi nima bo'ladi?
+?? Если в Figma Auto Layout ширина «Fixed» и внутрь добавили ещё кнопки, что будет с шириной контейнера?
++ O'zgarmaydi | Не изменится
+- Har bir yangi tugma qo'shilganda avtomatik ravishda ikki baravar kattalashadi | Будет удваиваться с каждой новой кнопкой
+- Nolga tushadi | Станет нулевой
+- Konteyner o'chadi | Контейнер удалится
+? Figma'da "Fill container" sozlamasi nimani bildiradi?
+?? Что означает настройка «Fill container» в Figma?
++ Element ota konteynerni to'ldiradi | Элемент заполняет родительский контейнер
+- Element ichidagi matnni rang bilan to'ldirib, uni rasmga aylantiradi | Заливает текст элемента цветом и превращает его в картинку
+- Element yashirinadi | Элемент скрывается
+- Konteyner o'chadi | Контейнер удаляется
+? Figma'da Ctrl + Alt + B (Windows) instance bilan nima qiladi?
+?? Что делает Ctrl + Alt + B (Windows) с экземпляром (instance) в Figma?
++ Uni asosiy komponentdan ajratadi (Detach) | Отсоединяет его от главного компонента (Detach)
+- Uni barcha fayllardan butunlay o'chirib, kutubxonani ham yo'q qiladi | Удаляет его из всех файлов вместе с библиотекой
+- Rangini o'zgartiradi | Меняет цвет
+- Nusxalaydi | Копирует
+? Figma prototipida "Navigate to" va "Open overlay" harakatlari farqi nimada?
+?? Чем отличаются действия «Navigate to» и «Open overlay» в прототипе Figma?
++ Navigate ekranni almashtiradi, overlay ustiga ochiladi | Navigate меняет экран, overlay открывается поверх
+- Navigate faqat telefon uchun, overlay esa faqat kompyuter va televizor uchun ishlaydi | Navigate только для телефона, overlay — только для компьютера и ТВ
+- Farqi yo'q | Разницы нет
+- Overlay faylni o'chiradi | Overlay удаляет файл
+? Sketch'da asosiy Symbol o'zgartirilsa, uning barcha nusxalari (instances) bilan nima bo'ladi?
+?? Что будет со всеми экземплярами (instances), если изменить главный Symbol в Sketch?
++ Hammasi yangilanadi | Все обновятся
+- Hech biri o'zgarmaydi, chunki har bir nusxa mustaqil fayl sifatida saqlanadi | Ни один не изменится — каждый экземпляр хранится отдельным файлом
+- Hammasi o'chadi | Все удалятся
+- Faqat birinchisi o'zgaradi | Изменится только первый
+? InVision'da foydalanuvchi testini masofadan o'tkazishning afzalligi nima?
+?? В чём преимущество удалённого пользовательского теста через InVision?
++ Turli shaharlardagi odamlarni sinash mumkin | Можно тестировать людей из разных городов
+- Foydalanuvchilar prototipni o'zgartirib, uni darhol serverga joylay oladi | Пользователи могут менять прототип и сразу выкладывать на сервер
+- Test kerak emas | Тест не нужен
+- Internet kerak emas | Интернет не нужен
+? Illustrator'da Pen Tool bilan egri chiziq hosil qilish uchun nima qilinadi?
+?? Что делают в Illustrator инструментом Pen, чтобы получить кривую?
++ Nuqta qo'yib, sichqonchani tortiladi | Ставят точку и тянут мышью
+- Faqat bir marta bosiladi va chiziq avtomatik ravishda aylana bo'lib chiziladi | Нажимают один раз, и линия автоматически рисуется окружностью
+- Matn yoziladi | Пишут текст
+- Rang tanlanadi | Выбирают цвет
+? Illustrator'da gradient nima?
+?? Что такое градиент в Illustrator?
++ Bir rangdan boshqasiga silliq o'tish | Плавный переход от одного цвета к другому
+- Rasmni bir nechta qismga bo'lib, ularni turli fayllarga saqlash usuli | Способ разрезать картинку на части и сохранить в разные файлы
+- Shrift turi | Тип шрифта
+- Fayl formati | Формат файла
+? <table> da <th scope="col"> nimani bildiradi?
+?? Что означает <th scope="col"> в <table>?
++ Bu katak ustun sarlavhasi | Эта ячейка — заголовок столбца
+- Bu katak butun jadvalni yashirib, faqat bitta ustunni ko'rsatadi | Эта ячейка скрывает таблицу и показывает только один столбец
+- Ustun o'chiriladi | Столбец удаляется
+- Ustun rangi o'zgaradi | Меняется цвет столбца
+? <dl>, <dt>, <dd> teglari nima uchun ishlatiladi?
+?? Для чего используются теги <dl>, <dt>, <dd>?
++ Atama va uning ta'rifi ro'yxati uchun | Для списка терминов и их определений
+- Jadvalning ustun va qatorlarini birlashtirib, uni rasmga aylantirish uchun | Чтобы объединить столбцы и строки таблицы и превратить её в картинку
+- Video qo'yish uchun | Для вставки видео
+- Forma yaratish uchun | Для создания формы
+? <input list="shaharlar"> va <datalist id="shaharlar"> birga nima beradi?
+?? Что дают вместе <input list="shaharlar"> и <datalist id="shaharlar">?
++ Yozayotganda takliflar ro'yxati chiqadi | Подсказки при вводе
+- Foydalanuvchi faqat ro'yxatdan tanlay oladi, o'zi hech narsa yoza olmaydi va maydon qulflanadi | Можно только выбирать из списка, вводить нельзя, поле блокируется
+- Jadval yaratiladi | Создаётся таблица
+- Rasm chiqadi | Появляется картинка
+? <iframe> tegi nima uchun ishlatiladi?
+?? Для чего используется тег <iframe>?
++ Sahifa ichiga boshqa sahifani joylash | Встроить другую страницу внутрь страницы
+- Sahifadagi barcha rasmlarni bitta ramkaga yig'ib, ularni avtomatik siqish | Собрать все картинки страницы в одну рамку и автоматически сжать
+- Matnni qalin qilish | Сделать текст жирным
+- Ro'yxat yaratish | Создать список
+? <input type="file" accept="image/*"> nimani bildiradi?
+?? Что означает <input type="file" accept="image/*">?
++ Faqat rasm fayllarini tanlash taklif qilinadi | Предлагается выбирать только изображения
+- Faqat bitta piksel o'lchamidagi juda kichik rasmlar yuklanadi | Загружаются только крошечные картинки размером в один пиксель
+- Hech qanday fayl yuklab bo'lmaydi | Нельзя загрузить никакой файл
+- Video yuklanadi | Загружается видео
+? <meta name="robots" content="noindex"> nima qiladi?
+?? Что делает <meta name="robots" content="noindex">?
++ Qidiruv tizimlariga sahifani indekslamaslikni aytadi | Просит поисковики не индексировать страницу
+- Sahifani faqat robotlar ko'ra oladigan qilib, odamlardan yashiradi | Делает страницу видимой только роботам и скрывает от людей
+- Sahifani tezlashtiradi | Ускоряет страницу
+- Rasmlarni yashiradi | Скрывает картинки

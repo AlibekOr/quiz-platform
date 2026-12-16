@@ -1,0 +1,367 @@
+# 9 | g9-blok-26 | 9-sinf UX/UI · Blok 26 — O'rta | 9 класс UX/UI · Блок 26 — Средний | 40
+? Kodda nechta xato bor: <img src="a.png"><p>Matn</b></p>?
+?? Сколько ошибок в коде <img src="a.png"><p>Matn</b></p>?
++ 2: alt yo'q va </b> ortiqcha | 2: нет alt и лишний </b>
+- 0: kod butunlay to'g'ri, brauzer hammasini xatosiz ko'rsatadi | 0: код полностью верный, браузер всё покажет без ошибок
+- 1: faqat <p> | 1: только <p>
+- 3 ta | 3
+? <p>Salom <strong>do'stlar</strong>!</p> kodida qaysi so'z qalin va muhim deb belgilanadi?
+?? Какое слово выделено как важное (жирным) в <p>Salom <strong>do'stlar</strong>!</p>?
++ do'stlar
+- Salom
+- !
+- Salom do'stlar!
+? <a href="https://kun.uz" target="_blank" rel="noopener"> dagi rel="noopener" nima uchun?
+?? Зачем в <a href="https://kun.uz" target="_blank" rel="noopener"> нужен rel="noopener"?
++ Yangi tab eski sahifani boshqara olmasligi uchun | Чтобы новая вкладка не могла управлять исходной
+- Havolani qidiruv tizimlarida birinchi o'ringa chiqarib, saytni tezlashtirish uchun | Чтобы вывести ссылку на первое место в поиске и ускорить сайт
+- Havolani yashirish uchun | Чтобы скрыть ссылку
+- Rangini o'zgartirish uchun | Чтобы сменить цвет
+? Jadvalda 2 ustun va 3 qator bor. Birinchi qatordagi katakka colspan="2" berildi. Jami nechta <td> yoziladi?
+?? В таблице 2 столбца и 3 строки. Ячейке в первой строке задали colspan="2". Сколько всего <td> нужно записать?
++ 5
+- 6
+- 4
+- 3
+? <input type="number" min="0" max="100"> ga 150 kiritilib forma yuborilsa nima bo'ladi?
+?? Что будет, если в <input type="number" min="0" max="100"> ввести 150 и отправить форму?
++ Brauzer xato ko'rsatib, yubormaydi | Браузер покажет ошибку и не отправит
+- Qiymat avtomatik ravishda 150 dan 15 ga qisqartirilib, forma yuboriladi | Значение автоматически сократится до 15, и форма отправится
+- Sahifa yopiladi | Страница закроется
+- Forma o'chadi | Форма удалится
+? Maydonga faqat 6 ta raqam (masalan, pochta indeksi) kiritilishi kerak. Qaysi pattern to'g'ri?
+?? В поле можно вводить только 6 цифр (например, индекс). Какой pattern верный?
++ pattern="[0-9]{6}"
+- pattern="6-digits"
+- pattern="[a-z]{6}"
+- pattern="{0-9}6"
+? <label><input type="checkbox"> Roziman</label> yozuvining afzalligi nima?
+?? В чём преимущество записи <label><input type="checkbox"> Roziman</label>?
++ "Roziman" so'zini bosganda ham belgilanadi | Отмечается и по нажатию на слово «Roziman»
+- Checkbox avtomatik ravishda belgilangan holda qoladi va uni olib bo'lmaydi | Чекбокс всегда остаётся отмеченным, и снять его нельзя
+- Matn yo'qoladi | Текст исчезает
+- Hech qanday | Никакого
+? <button disabled> tugmasi bosilsa nima bo'ladi?
+?? Что произойдёт при нажатии на <button disabled>?
++ Hech narsa, u faol emas | Ничего, она неактивна
+- Forma ikki marta yuboriladi va sahifa yangilanadi | Форма отправится дважды, и страница обновится
+- Sahifa yopiladi | Страница закроется
+- Tugma o'chadi | Кнопка удалится
+? HTML5 sahifa tuzilmasining to'g'ri tartibi qaysi?
+?? Какой порядок структуры страницы HTML5 правильный?
++ header → nav → main → footer | header → nav → main → footer
+- footer → main → header → nav, chunki eng muhim narsa pastda turadi | footer → main → header → nav, ведь главное внизу
+- main → footer → nav → header | main → footer → nav → header
+- nav → footer → header → main | nav → footer → header → main
+? <aside> tegi odatda nima uchun ishlatiladi?
+?? Для чего обычно используется тег <aside>?
++ Yon panel yoki qo'shimcha ma'lumot uchun | Для боковой панели или доп. информации
+- Sahifaning asosiy maqolasi va eng muhim mazmuni uchun, u faqat bitta bo'ladi | Для главной статьи и самого важного содержания, он один
+- Video uchun | Для видео
+- Forma uchun | Для формы
+? Saytda bitta sahifada nechta <main> bo'lishi kerak?
+?? Сколько <main> должно быть на одной странице сайта?
++ Bitta | Один
+- Har bir bo'lim uchun alohida, ya'ni qancha ko'p bo'lsa, shuncha yaxshi | По одному на каждый раздел — чем больше, тем лучше
+- Hech qancha | Ни одного
+- Kamida 3 ta | Минимум 3
+? Intervyu natijasida 12 kishidan 9 tasi "qidiruv topilmadi" muammosini aytdi. Bu muammo qanchalik keng tarqalgan?
+?? По итогам интервью 9 из 12 человек назвали проблему «поиск не находит». Насколько она распространена?
++ 75% foydalanuvchida | У 75% пользователей
+- 9% foydalanuvchida | У 9% пользователей
+- 12% foydalanuvchida | У 12% пользователей
+- 25% foydalanuvchida | У 25% пользователей
+? Muammolarni ustuvorlikka qo'yishda qaysi juftlik ko'proq inobatga olinadi?
+?? Какая пара критериев чаще учитывается при приоритизации проблем?
++ Ta'sir kuchi va uchrash chastotasi | Сила влияния и частота возникновения
+- Dizaynerning sevimli rangi va logotipning o'lchami | Любимый цвет дизайнера и размер логотипа
+- Fayl nomi | Имя файла
+- Shrift turi | Тип шрифта
+? SUS so'rovnomasi natijasi 0–100 shkalada. 85 ball nimani anglatadi?
+?? Результат SUS — шкала 0–100. Что означает 85 баллов?
++ Qulaylik yaxshi | Хорошее удобство
+- Juda yomon qulaylik, mahsulotni darhol yopish kerak | Очень плохое удобство, продукт нужно срочно закрыть
+- 85 ta xato bor | Есть 85 ошибок
+- 85 kishi ishtirok etgan | Участвовали 85 человек
+? Ekranda bitta asosiy harakat (primary CTA) bo'lishi nima uchun tavsiya etiladi?
+?? Почему на экране рекомендуют одно главное действие (primary CTA)?
++ Foydalanuvchi nima qilishni tez tushunadi | Пользователь быстро понимает, что делать
+- Ekranda qancha ko'p bir xil ko'rinishdagi asosiy tugma bo'lsa, foydalanuvchi shuncha tez qaror qiladi | Чем больше одинаковых главных кнопок, тем быстрее пользователь решит
+- Kod qisqaradi | Код сокращается
+- Rang tejaladi | Экономится цвет
+? Hick qonuniga ko'ra tanlovlar soni ko'paysa nima bo'ladi?
+?? Что происходит по закону Хика при увеличении числа вариантов выбора?
++ Qaror qabul qilish vaqti uzayadi | Время принятия решения растёт
+- Foydalanuvchi har doim tezroq va xatosiz qaror qabul qiladi | Пользователь всегда решает быстрее и без ошибок
+- Hech narsa o'zgarmaydi | Ничего не меняется
+- Sahifa tezlashadi | Страница ускоряется
+? Tugma ekranning chetida (masalan, pastki o'ng burchakda) joylashsa, sichqoncha bilan bosish nima uchun oson?
+?? Почему кнопку у самого края экрана (например, в правом нижнем углу) легко нажать мышью?
++ Kursor chetdan o'tib ketmaydi, maqsad "cheksiz" katta | Курсор не уходит за край, цель «бесконечно» большая
+- Chetdagi tugmalar har doim kattaroq bo'ladi, chunki brauzer ularni avtomatik ravishda kattalashtiradi | Кнопки у края всегда больше, браузер их автоматически увеличивает
+- Chetda reklama yo'q | У края нет рекламы
+- Bu noto'g'ri | Это неверно
+? Figma'da bir nechta frame orasidagi o'tishni avtomatik "silliq" animatsiya qilish uchun bir xil nomli qatlamlar nima uchun kerak?
+?? Зачем в Figma слоям в разных frame одинаковые имена для плавной анимации перехода?
++ Smart Animate ularni moslashtirib harakatlantiradi | Smart Animate сопоставляет их и анимирует
+- Bir xil nomli qatlamlar avtomatik o'chiriladi va fayl yengillashadi | Слои с одинаковыми именами автоматически удаляются, и файл легчает
+- Rang o'zgaradi | Меняется цвет
+- Hech narsa | Ничего
+? Figma'da Variants ichida tugmaning "Hover" holatiga prototipda qanday o'tiladi?
+?? Как в прототипе Figma перейти к состоянию «Hover» кнопки внутри Variants?
++ While hovering → Change to (Hover) | While hovering → Change to (Hover)
+- Faylni yopib, yangi faylda Hover tugmasini qaytadan chizib qo'yish orqali | Закрыть файл и заново нарисовать кнопку Hover в новом файле
+- Rangni qo'lda o'zgartirib | Сменив цвет вручную
+- Bunday imkoniyat yo'q | Такой возможности нет
+// ok
+? Figma'da Ctrl + Shift + H (Windows) nima qiladi?
+?? Что делает Ctrl + Shift + H в Figma (Windows)?
++ Elementni yashiradi yoki ko'rsatadi | Скрывает или показывает элемент
+- Faylni boshqa foydalanuvchiga ulashib, unga egasi huquqini beradi | Делится файлом и передаёт другому права владельца
+- Matnni kattalashtiradi | Увеличивает текст
+- Elementni o'chiradi | Удаляет элемент
+// ok
+? Figma'da Ctrl + Shift + L (Windows) nima qiladi?
+?? Что делает Ctrl + Shift + L в Figma (Windows)?
++ Elementni qulflaydi yoki qulfdan chiqaradi | Блокирует или разблокирует элемент
+- Barcha qatlamlarni bitta qatlamga birlashtirib, ularni rasmga aylantiradi | Сливает все слои в один и превращает в картинку
+- Fayl nomini o'zgartiradi | Переименовывает файл
+- Rang tanlaydi | Выбирает цвет
+? Sketch'da "Mirror" (iOS ilovasi) nima uchun ishlatilgan?
+?? Для чего использовалось приложение Sketch «Mirror» (iOS)?
++ Dizaynni telefonda jonli ko'rish | Смотреть дизайн вживую на телефоне
+- Telefondagi barcha rasmlarni avtomatik Sketch fayliga aylantirib, ularni o'chirish | Автоматически превращать все фото телефона в файлы Sketch и удалять их
+- Matn tarjimasi | Перевод текста
+- Musiqa | Музыка
+? InVision'da prototipdagi "Hotspot" o'lchami nima uchun yetarlicha katta bo'lishi kerak?
+?? Почему «Hotspot» в прототипе InVision должен быть достаточно большим?
++ Tester uni oson bosishi uchun | Чтобы тестировщик легко на него нажал
+- Katta hotspotlar faylni kichraytirib, prototipni tezroq yuklashga yordam beradi | Большие хотспоты уменьшают файл и ускоряют загрузку прототипа
+- Rang ko'rinishi uchun | Чтобы был виден цвет
+- Shart emas | Необязательно
+? Illustrator'da logotipni oq-qora (monoxrom) variantda ham tekshirish nima uchun kerak?
+?? Зачем проверять логотип в Illustrator ещё и в чёрно-белом варианте?
++ Rangsiz chop etishda ham tanilishi uchun | Чтобы узнавался и при печати без цвета
+- Oq-qora logotiplar ro'yxatdan o'tkazishda arzonroq va soliqdan ozod qilinadi | Чёрно-белые логотипы дешевле в регистрации и освобождены от налога
+- Fayl kichrayishi uchun | Чтобы файл уменьшился
+- Shart emas | Необязательно
+? Illustrator'da Ctrl + Shift + O (Windows) matn bilan nima qiladi?
+?? Что делает Ctrl + Shift + O (Windows) с текстом в Illustrator?
++ Matnni konturlarga aylantiradi (Create Outlines) | Превращает текст в контуры (Create Outlines)
+- Matnni boshqa tilga tarjima qilib, uni yangi qatlamga ko'chiradi | Переводит текст на другой язык и переносит в новый слой
+- Matnni o'chiradi | Удаляет текст
+- Shriftni yuklaydi | Загружает шрифт
+// ok
+? Logotipning "favicon" varianti uchun qaysi o'lcham eng kichik standart?
+?? Какой размер — самый маленький стандарт для варианта логотипа «favicon»?
++ 16 × 16 px | 16 × 16 px
+- 1920 × 1080 px
+- 500 × 500 px
+- 1024 × 768 px
+? Brend rangini barcha materiallarda bir xil saqlash uchun nima qilinadi?
+?? Что делают, чтобы фирменный цвет был одинаковым во всех материалах?
++ Aniq kodlar (HEX, CMYK) qayd etiladi | Фиксируют точные коды (HEX, CMYK)
+- Har safar rangni ko'z bilan, monitorga qarab, taxminan tanlab olinadi | Каждый раз подбирают цвет на глаз, глядя в монитор
+- Rang tasodifiy tanlanadi | Цвет выбирают случайно
+- Faqat qora ishlatiladi | Используют только чёрный
+? Rang palitrasida 60-30-10 qoidasi bo'yicha 60% nima?
+?? Что составляет 60% по правилу 60-30-10 в палитре?
++ Asosiy (fon) rang | Основной (фоновый) цвет
+- Eng yorqin aksent rang, faqat tugmalar va havolalar uchun | Самый яркий акцентный цвет, только для кнопок и ссылок
+- Matn rangi | Цвет текста
+- Logotip rangi | Цвет логотипа
+? <video poster="kadr.jpg"> atributi nima qiladi?
+?? Что делает атрибут <video poster="kadr.jpg">?
++ Video boshlanguncha rasm ko'rsatadi | Показывает картинку до начала видео
+- Videoni poster qilib chop etish uchun printerga yuboradi | Отправляет видео на принтер, чтобы напечатать постер
+- Videoni o'chiradi | Удаляет видео
+- Ovozni oshiradi | Увеличивает громкость
+
+? <q> va <blockquote> teglari farqi nimada?
+?? Чем отличаются теги <q> и <blockquote>?
++ <q> qisqa iqtibos qator ichida, <blockquote> uzun iqtibos alohida blokda | <q> — короткая цитата в строке, <blockquote> — длинная отдельным блоком
+- <q> savollar uchun, <blockquote> esa javoblar uchun mo'ljallangan va boshqa joyda ishlatilmaydi | <q> предназначен для вопросов, а <blockquote> — для ответов, и больше они нигде не используются
+- Farqi yo'q | Разницы нет
+- Ikkalasi ham eskirgan | Оба устарели
+
+# 9 | g9-blok-27 | 9-sinf UX/UI · Blok 27 — O'rta | 9 класс UX/UI · Блок 27 — Средний | 40
+? <nav> ichida menyu havolalarini qanday tuzish tavsiya etiladi?
+?? Как рекомендуется оформлять ссылки меню внутри <nav>?
++ <ul> ichida <li><a> | <li><a> внутри <ul>
+- Har bir havolani alohida <h1> ichiga yozib, ularni jadvalga joylash | Каждую ссылку писать в отдельном <h1> и размещать в таблице
+- Faqat <br> bilan ajratib | Только через <br>
+- <img> ichiga | Внутри <img>
+? Bir sahifada <h1> dan keyin darhol <h4> ishlatish nima uchun yaxshi emas?
+?? Почему плохо сразу после <h1> использовать <h4>?
++ Sarlavhalar darajasi ketma-ketligi buziladi | Нарушается последовательность уровней заголовков
+- <h4> HTML5 da yo'q va sahifa umuman ochilmay qoladi | <h4> нет в HTML5, и страница вообще не откроется
+- Matn qizil bo'lib qoladi | Текст станет красным
+- Hech qanday muammo yo'q | Никакой проблемы
+? <img srcset="kichik.jpg 480w, katta.jpg 1080w"> nima uchun ishlatiladi?
+?? Для чего используется <img srcset="kichik.jpg 480w, katta.jpg 1080w">?
++ Ekranga mos rasmni brauzer tanlaydi | Браузер выбирает картинку под экран
+- Ikkala rasm ham sahifada yonma-yon, bir vaqtda ko'rsatiladi | Обе картинки показываются рядом одновременно
+- Rasm o'chadi | Картинка удаляется
+- Rasm animatsiya bo'ladi | Картинка становится анимацией
+? <picture> tegi ichida turli formatlar (masalan, webp va jpg) qaysi teg bilan beriladi?
+?? Каким тегом внутри <picture> задают разные форматы (например, webp и jpg)?
++ <source>
+- <format>
+- <option>
+- <alt-image>
+? HTML'da maxsus belgilar (masalan, <, >, &) to'g'ridan-to'g'ri yozilsa nima muammo bo'lishi mumkin?
+?? Какая проблема может быть, если писать спецсимволы (<, >, &) в HTML напрямую?
++ Brauzer ularni teg deb tushunishi mumkin | Браузер может принять их за теги
+- Sahifa avtomatik ravishda boshqa tilga o'tib, barcha matn rus tilida chiqadi | Страница автоматически перейдёт на другой язык и весь текст станет русским
+- Rasm ochilmaydi | Картинка не откроется
+- Hech qanday | Никакой
+? <html lang="uz"> atributi nima uchun foydali?
+?? Чем полезен атрибут <html lang="uz">?
++ Ekran o'quvchi va qidiruv tizimi tilni biladi | Скринридер и поисковик знают язык
+- Sahifadagi barcha matnni avtomatik o'zbek tiliga tarjima qilib beradi | Автоматически переводит весь текст страницы на узбекский
+- Rasmlarni yuklaydi | Загружает картинки
+- Rangni o'zgartiradi | Меняет цвет
+? <form action="/yuborish" method="post"> da action nimani bildiradi?
+?? Что означает action в <form action="/yuborish" method="post">?
++ Ma'lumot qayerga yuborilishini | Куда отправляются данные
+- Forma qanday rangda bo'lishini va tugmalar qayerda turishini | Какого цвета будет форма и где будут кнопки
+- Maydonlar sonini | Количество полей
+- Sahifa nomini | Название страницы
+? <form> ichidagi <button> ga type berilmasa, u odatda qanday ishlaydi?
+?? Как обычно работает <button> внутри <form>, если не указан type?
++ submit kabi formani yuboradi | Как submit — отправляет форму
+- Hech narsa qilmaydi va forma ichida ko'rinmaydi ham, chunki type majburiy | Ничего не делает и даже не виден, ведь type обязателен
+- reset kabi tozalaydi | Как reset — очищает
+- Sahifani yopadi | Закрывает страницу
+? <input name="ism" value="Ali"> da value nimani bildiradi?
+?? Что означает value в <input name="ism" value="Ali">?
++ Boshlang'ich qiymat | Начальное значение
+- Maydon nomi va serverga yuboriladigan kalit so'z | Имя поля и ключ, отправляемый на сервер
+- Maydon o'lchami | Размер поля
+- Maydon rangi | Цвет поля
+? Formada name atributi bo'lmagan maydon yuborilganda nima bo'ladi?
+?? Что будет при отправке формы с полем без атрибута name?
++ Uning qiymati serverga yuborilmaydi | Его значение не отправится на сервер
+- Maydon qiymati ikki marta, takrorlanib yuboriladi va xato chiqadi | Значение поля отправится дважды, и появится ошибка
+- Forma ishlamay qoladi | Форма перестанет работать
+- Sahifa yopiladi | Страница закроется
+? Usability test vaqtida foydalanuvchi qiynalsa, moderator nima qilishi kerak?
+?? Что должен делать модератор, если пользователь затрудняется на юзабилити-тесте?
++ Yordam bermay, kuzatib, nima o'ylayotganini so'rash | Не помогать, наблюдать и спросить, о чём он думает
+- Darhol to'g'ri tugmani ko'rsatib, vazifani o'zi bajarib berish | Сразу показать нужную кнопку и выполнить задание за него
+- Testni to'xtatish | Остановить тест
+- Kulish | Смеяться
+? Guerrilla usability test nima?
+?? Что такое партизанское (guerrilla) юзабилити-тестирование?
++ Tasodifiy odamlarda tez va arzon test | Быстрый и дешёвый тест на случайных людях
+- Faqat laboratoriyada, maxsus jihozlar va ko'p oylik tayyorgarlik bilan o'tkaziladigan qimmat test | Дорогой тест только в лаборатории, со спецоборудованием и месяцами подготовки
+- Harbiylar uchun test | Тест для военных
+- Avtomatik test | Автотест
+? Tree testing (daraxt testi) nimani tekshiradi?
+?? Что проверяет tree testing (тестирование дерева)?
++ Menyu tuzilmasida topish osonligini | Насколько легко найти нужное в структуре меню
+- Saytdagi rasmlar sifatini va ularning yuklanish tezligini | Качество картинок на сайте и скорость их загрузки
+- Logotip rangini | Цвет логотипа
+- Kod xatolarini | Ошибки в коде
+? Heatmap (issiqlik xaritasi) nimani ko'rsatadi?
+?? Что показывает heatmap (тепловая карта)?
++ Foydalanuvchilar eng ko'p bosgan yoki qaragan joylarni | Где пользователи чаще кликают или смотрят
+- Server xonasidagi harorat, konditsionerlar ishi va kompyuterlarning qizishi | Температуру в серверной и работу кондиционеров
+- Rang palitrasini | Палитру цветов
+- Shriftlar ro'yxatini | Список шрифтов
+? Dizaynda "white space" (bo'sh joy) nimaga xizmat qiladi?
+?? Чему служит «white space» (свободное пространство) в дизайне?
++ Elementlarni ajratib, o'qishni osonlashtiradi | Разделяет элементы и облегчает чтение
+- Bo'sh joy keraksiz, uni iloji boricha matn va rasmlar bilan to'ldirish kerak | Пустое место не нужно, его надо максимально заполнить текстом и картинками
+- Faqat oq rang | Только белый цвет
+- Xato | Ошибка
+? Matn ustunining qulay o'qiladigan kengligi taxminan qancha?
+?? Какова примерно удобная для чтения ширина колонки текста?
++ 50–75 belgi qatorda | 50–75 символов в строке
+- 200–300 belgi qatorda, chunki ko'p matn bir qatorda bo'lsa tezroq o'qiladi | 200–300 символов в строке, ведь так читается быстрее
+- 5–10 belgi | 5–10 символов
+- Cheklanmagan | Без ограничений
+? Shriftlar juftligi tanlashda odatda nima tavsiya etiladi?
+?? Что обычно рекомендуют при выборе пары шрифтов?
++ Sarlavha va matn uchun kontrastli, lekin uyg'un 2 shrift | 2 контрастных, но гармоничных шрифта для заголовков и текста
+- Har bir paragraf uchun alohida, kamida 6–7 xil shriftdan foydalanish | Для каждого абзаца отдельный шрифт, минимум 6–7 разных, чтобы было интереснее
+- Faqat dekorativ shrift | Только декоративный шрифт
+- Shrift kerak emas | Шрифт не нужен
+? Figma'da "Inspect" (Dev Mode) paneli dasturchiga nimani beradi?
+?? Что даёт разработчику панель «Inspect» (Dev Mode) в Figma?
++ O'lcham, rang va CSS qiymatlarini | Размеры, цвета и значения CSS
+- Dizaynerning shaxsiy parolini va fayl egasining telefon raqamini | Личный пароль дизайнера и телефон владельца файла
+- Hech narsa | Ничего
+- Faqat rasm | Только картинку
+? Figma'da Team Library ga komponentlarni "Publish" qilish nima beradi?
+?? Что даёт публикация (Publish) компонентов в Team Library Figma?
++ Boshqa fayllarda ham ishlatish | Использование в других файлах
+- Komponentlarni internetda hammaga sotish va daromad olish | Продажу компонентов всем в интернете с доходом
+- Komponentlarni o'chirish | Удаление компонентов
+- Rangni o'zgartirish | Смену цвета
+? Figma'da Ctrl + / (Windows) qanday oynani ochadi?
+?? Какое окно открывает Ctrl + / в Figma (Windows)?
++ Buyruqlarni qidirish (Quick actions) | Поиск команд (Quick actions)
+- Fayllar tarixini tozalash va barcha versiyalarni o'chirish oynasini | Окно очистки истории и удаления всех версий
+- Matn tarjimasini | Перевод текста
+- Printer sozlamalarini | Настройки принтера
+? Figma'da "Section" nima uchun ishlatiladi?
+?? Для чего используется «Section» в Figma?
++ Ekranlarni canvas'da guruhlab tartiblash | Группировать и упорядочивать экраны на холсте
+- Faylni boshqa formatga o'girib, uni avtomatik ravishda veb-saytga joylash | Конвертировать файл и автоматически выложить как сайт
+- Matn yozish | Писать текст
+- Rasm siqish | Сжимать картинки
+? Sketch'da "Layer Styles" ni o'zgartirganda, shu uslubni ishlatgan barcha qatlamlar bilan nima bo'ladi?
+?? Что происходит со всеми слоями, использующими Layer Style в Sketch, при его изменении?
++ Hammasi yangilanadi | Все обновляются
+- Ular avtomatik ravishda uslubdan uziladi va eski ko'rinishda qoladi | Они автоматически отвязываются от стиля и остаются прежними
+- O'chadi | Удаляются
+- Faqat bittasi o'zgaradi | Меняется только один
+? InVision'da "LiveShare" funksiyasi nima uchun ishlatilgan?
+?? Для чего использовалась функция «LiveShare» в InVision?
++ Prototipni jamoa bilan jonli muhokama qilish | Живое обсуждение прототипа с командой
+- Prototipni avtomatik ravishda YouTube'ga video qilib yuklash | Автоматическая загрузка прототипа видео на YouTube
+- Fayl o'chirish | Удаление файла
+- Rang tanlash | Выбор цвета
+? Illustrator'da Artboard o'lchamini o'zgartirish uchun qaysi vosita ishlatiladi?
+?? Каким инструментом в Illustrator меняют размер Artboard?
++ Artboard Tool (Shift + O) | Artboard Tool (Shift + O)
+- Type Tool (T) va uning sozlamalari | Type Tool (T) и его настройки
+- Eyedropper (I) | Eyedropper (I)
+- Hand Tool (H) | Hand Tool (H)
+? Logotip faylini bosmaxonaga yuborishda vektorlikni saqlash uchun qaysi format mos?
+?? Какой формат подходит для отправки логотипа в типографию с сохранением векторности?
++ PDF yoki EPS | PDF или EPS
+- JPG, eng past sifatda, chunki u kichik hajmli bo'ladi | JPG в самом низком качестве, ведь он маленький
+- GIF | GIF
+- MP4 | MP4
+? Logotip turlari: "Combination mark" nima?
+?? Виды логотипов: что такое «Combination mark»?
++ Belgi va matn birga | Знак и текст вместе
+- Faqat bitta harfdan iborat, rangsiz va matnsiz logotip | Логотип только из одной буквы, без цвета и текста
+- Faqat rasm | Только картинка
+- Faqat raqam | Только цифра
+? Ranglar psixologiyasida ko'k rang odatda qanday hissiyot bilan bog'lanadi?
+?? С каким ощущением в психологии цвета обычно связывают синий?
++ Ishonch va xotirjamlik | Доверие и спокойствие
+- Xavf, shoshilish va ogohlantirish signali | Опасность, спешка и сигнал тревоги
+- Ochlik | Голод
+- G'azab | Гнев
+? Tugma matni uchun qaysi biri yaxshiroq?
+?? Какой текст кнопки лучше?
++ "Buyurtma berish" | «Оформить заказ»
+- "Bu yerni bosing va keyingi sahifaga o'tib, u yerda davom eting" | «Нажмите здесь и перейдите на следующую страницу, чтобы продолжить там»
+- "OK" | «OK»
+- "Tugma" | «Кнопка»
+? Dark mode (qorong'i rejim) dizaynida matn uchun sof oq (#FFFFFF) o'rniga ko'pincha nima ishlatiladi?
+?? Что часто используют для текста в тёмной теме вместо чисто белого (#FFFFFF)?
++ Biroz xira oq (masalan, #E5E5E5) | Слегка приглушённый белый (например, #E5E5E5)
+- Sof qora (#000000), chunki qorong'i fonda qora matn eng yaxshi o'qiladi | Чисто чёрный (#000000), ведь на тёмном фоне чёрный текст читается лучше всего
+- Yorqin qizil | Ярко-красный
+- Matn kerak emas | Текст не нужен
+? <small> tegi odatda nima uchun ishlatiladi?
+?? Для чего обычно используется тег <small>?
++ Izoh yoki kichik eslatma uchun | Для примечаний и мелких оговорок
+- Sahifadagi eng muhim sarlavha uchun, uni kattaroq qilib ko'rsatish maqsadida | Для самого важного заголовка, чтобы показать его крупнее
+- Rasm uchun | Для картинки
+- Jadval uchun | Для таблицы

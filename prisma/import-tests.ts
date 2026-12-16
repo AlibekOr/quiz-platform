@@ -52,8 +52,8 @@ async function main() {
       data: {
         title: test.title.uz,
         titleRu: test.title.ru,
-        description: test.description.uz,
-        descriptionRu: test.description.ru,
+        description: test.description.uz || null,
+        descriptionRu: test.description.ru || null,
         durationMin: test.durationMin,
         isActive: false,
         allowRetake: true,

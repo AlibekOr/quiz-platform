@@ -1,13 +1,12 @@
-import { grade8A } from "./grade8-a";
-import { grade8B } from "./grade8-b";
-import { grade9A } from "./grade9-a";
-import { grade9B } from "./grade9-b";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { parseBlocks } from "./parse";
 import type { ContentTest } from "./types";
 
-/** 8–9-sinflar uchun tayyor testlar (manba: o'quv dasturi va o'quv qo'llanma) */
-export const CONTENT_TESTS: ContentTest[] = [
-  ...grade8A,
-  ...grade8B,
-  ...grade9A,
-  ...grade9B,
-];
+const DIR = join(__dirname, "blocks");
+
+/** 8–9-sinf 1-chorak bloklari (manba: o'quv dasturi va o'quv qo'llanma), ikki tilda */
+export const CONTENT_TESTS: ContentTest[] = readdirSync(DIR)
+  .filter((f) => f.endsWith(".txt"))
+  .sort()
+  .flatMap((f) => parseBlocks(readFileSync(join(DIR, f), "utf8"), f));

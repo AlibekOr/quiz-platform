@@ -1,0 +1,363 @@
+# 8 | g8-blok-21 | 8-sinf CS · Blok 21 — Oson | 8 класс CS · Блок 21 — Лёгкий | 40
+? Hajmi 3 KB bo'lgan fayl necha baytdan iborat? (1 KB = 1024 bayt)
+?? Сколько байт в файле размером 3 КБ? (1 КБ = 1024 байта)
++ 3072
+- 3000
+- 1024
+- 30720
+? Klaviaturada Ctrl + S birikmasi odatda nima qiladi?
+?? Что обычно делает сочетание Ctrl + S?
++ Ochiq hujjatni saqlaydi | Сохраняет открытый документ
+- Hujjatni printerga yuborib chop etadi | Отправляет документ на печать принтеру
+- Yangi bo'sh hujjat ochadi | Открывает новый пустой документ
+- Hujjat ichidan matn qidiradi | Ищет текст внутри документа
+? Ctrl + P birikmasi nima uchun ishlatiladi?
+?? Для чего используется сочетание Ctrl + P?
++ Chop etish (print) oynasini ochish | Открыть окно печати
+- Faylni parol bilan himoyalab yopish uchun | Защитить файл паролем и закрыть его
+- Nusxalangan matnni qo'yish | Вставить скопированный текст
+- Dasturni butun ekranga yoyish | Развернуть программу на весь экран
+? USB fleshka ulanganda Windows uni qayerda ko'rsatadi?
+?? Где Windows показывает подключённую USB-флешку?
++ "Bu kompyuter" bo'limida alohida disk sifatida | В разделе «Этот компьютер» как отдельный диск
+- Faqat Savat (Recycle Bin) ichida, o'chirilgan fayllar orasida | Только в Корзине среди удалённых файлов и папок пользователя
+- Vazifalar panelidagi soat yonida | Рядом с часами на панели задач
+- Ish stoli fon rasmi ichida | Внутри фонового рисунка рабочего стола
+? Fleshkada 8 GB bo'sh joy bor. Hajmi 700 MB bo'lgan videolardan nechtasi to'liq sig'adi? (1 GB = 1024 MB)
+?? На флешке 8 ГБ свободного места. Сколько видео по 700 МБ поместится целиком? (1 ГБ = 1024 МБ)
++ 11
+- 12
+- 8
+- 7
+? "dars.2024.final.pptx" faylining kengaytmasi qaysi?
+?? Какое расширение у файла «dars.2024.final.pptx»?
++ pptx (PowerPoint taqdimoti) | pptx (презентация PowerPoint)
+- final (faylning yakuniy versiyasi) | final (финальная версия файла)
+- 2024 (yil) | 2024 (год)
+- dars.2024.final (faylning to'liq nomi) | dars.2024.final (полное имя файла)
+? Brauzerda F5 tugmasi bosilsa nima bo'ladi?
+?? Что произойдёт, если в браузере нажать F5?
++ Joriy sahifa yangilanadi | Текущая страница обновится
+- Yangi bo'sh tab (vkladka) ochiladi | Откроется новая пустая вкладка
+- Sahifa xatcho'pga qo'shilib, saqlanadi | Страница добавится в закладки и сохранится
+- Brauzer yopiladi | Браузер закроется
+? Qaysi elektron pochta manzili to'g'ri yozilgan?
+?? Какой адрес электронной почты записан правильно?
++ ali.karimov@gmail.com
+- ali.karimov.gmail.com
+- ali karimov@gmail com
+- @ali.karimov-gmail.com
+? "1234" parolini kuchli qilishning eng to'g'ri yo'li qaysi?
+?? Как правильнее всего сделать надёжным пароль «1234»?
++ Uni harf, raqam va belgilardan iborat uzun parolga almashtirish | Заменить его длинным паролем из букв, цифр и символов
+- Oxiriga "5678" ni qo'shib, uni 8 xonali parolga aylantirib qo'yish | Дописать в конец «5678», превратив его в 8-значный пароль
+- Uni qog'ozga yozib, monitorning chetiga yopishtirib qo'yish | Записать его на бумажке и приклеить на край монитора, чтобы не забыть
+- Raqamlarni teskari tartibda yozish: "4321" | Записать цифры в обратном порядке: «4321»
+? Do'stingiz o'z parolini sizga aytdi. Nima qilish to'g'ri?
+?? Друг сообщил вам свой пароль. Как правильно поступить?
++ Uni hech kimga aytmaslik va do'stga parolni almashtirishni maslahat berish | Никому его не говорить и посоветовать другу сменить пароль
+- Parolni eslab qolish uchun daftaringizga yozib qo'yish va uni sinfdoshlarga ko'rsatish | Записать пароль в тетрадь, чтобы не забыть, и показать одноклассникам
+- Uning akkauntiga kirib, sozlamalarini o'zgartirib qo'yish | Зайти в его аккаунт и поменять настройки
+- Parolni guruh chatiga yozib qo'yish | Написать пароль в групповой чат
+? Algoritm: a = 4 → b = a + 3 → Output b. Ekranga nima chiqadi?
+?? Алгоритм: a = 4 → b = a + 3 → Output b. Что будет выведено?
++ 7
+- 4
+- 3
+- 43
+? Algoritm: x = 2 → x = x * 5 → Output x. Natija qanday?
+?? Алгоритм: x = 2 → x = x * 5 → Output x. Каков результат?
++ 10
+- 7
+- 25
+- 2
+? Flowgorithm da foydalanuvchidan ma'lumot so'rash uchun qaysi blok qo'yiladi?
+?? Какой блок ставится во Flowgorithm, чтобы запросить данные у пользователя?
++ Input
+- Output
+- Assign
+- Comment
+? Flowgorithm da dasturga tushuntirish (izoh) yozish uchun qaysi blok ishlatiladi?
+?? Какой блок Flowgorithm используется для пояснения (комментария) в программе?
++ Comment
+- Assign
+- Output
+- Declare
+? Declare blokida bir nechta o'zgaruvchini birga e'lon qilish mumkinmi (masalan: a, b, c)?
+?? Можно ли в блоке Declare объявить сразу несколько переменных (например: a, b, c)?
++ Ha, vergul bilan ajratib | Да, через запятую
+- Yo'q, har biri uchun alohida dastur yaratish kerak | Нет, для каждой нужна отдельная программа
+- Faqat matnli (String) o'zgaruvchilar uchun | Только для строковых (String) переменных
+- Faqat 2 tagacha | Только до двух
+? 17 % 5 ifodasining qiymati nechaga teng?
+?? Чему равно значение выражения 17 % 5?
++ 2
+- 3
+- 12
+- 3.4
+? "Choy damlash" algoritmidagi qadamlarning to'g'ri tartibi qaysi?
+?? Какой порядок шагов алгоритма «заварить чай» правильный?
++ Suv qaynatish → choynakka choy solish → suv quyish → damlash | Вскипятить воду → насыпать чай в чайник → залить водой → настоять
+- Choy quyish → suv qaynatish → choynakka solish → damlash | Налить чай → вскипятить воду → насыпать в чайник → настоять
+- Damlash → suv quyish → choy solish → suv qaynatish va kutish | Настоять → залить водой → насыпать чай → вскипятить воду и подождать
+- Choynakka suv quyish → damlash → choy solish | Налить воду в чайник → настоять → насыпать чай
+? Chipta: yoshi 7 dan kichik bo'lsa bepul, aks holda pullik. Yoshi aynan 7 bo'lgan bola uchun natija qanday?
+?? Билет: если возраст меньше 7 — бесплатно, иначе платно. Каков результат для ребёнка ровно 7 лет?
++ Pullik | Платно
+- Bepul | Бесплатно
+- Xato chiqadi | Будет ошибка
+- Ikkalasi ham chiqadi | Будет и то, и другое
+? Har kuni 10 ta so'z yodlash, toki 100 ta so'z bo'lguncha. Bu qanday algoritmga misol?
+?? Каждый день учить 10 слов, пока не наберётся 100 слов. Пример какого алгоритма?
++ Takrorlanuvchi | Циклического
+- Chiziqli (shartsiz) | Линейного (без условий)
+- Faqat tarmoqlanuvchi | Только разветвляющегося
+- Hech qanday algoritm emas | Это вообще не алгоритм
+? git diff buyrug'i nimani ko'rsatadi?
+?? Что показывает команда git diff?
++ Hali commit qilinmagan o'zgarishlarni | Ещё не закоммиченные изменения
+- GitHub dagi barcha foydalanuvchilar ro'yxatini va ularning loyihalarini | Список всех пользователей GitHub и их проектов
+- Kompyuterning IP-manzilini | IP-адрес компьютера
+- Faqat repo nomini | Только имя репозитория
+? Git da yangi branch yaratib, darhol unga o'tish buyrug'i qaysi?
+?? Какой командой Git создать новую ветку и сразу на неё перейти?
++ git checkout -b yangi | git checkout -b yangi
+- git branch --delete yangi | git branch --delete yangi
+- git init yangi | git init yangi
+- git push -b yangi | git push -b yangi
+? Google Drive dagi faylni o'chirsangiz, u odatda qayerga tushadi?
+?? Куда обычно попадает удалённый файл в Google Drive?
++ Savatga (Trash), u yerda 30 kun saqlanadi | В корзину (Trash), где хранится 30 дней
+- Darhol butunlay yo'q bo'ladi va hech qachon, hech qanday yo'l bilan tiklanmaydi | Сразу исчезает навсегда и никак не восстанавливается
+- Kompyuterning ish stoliga | На рабочий стол компьютера
+- Elektron pochtangizga xat bo'lib keladi | Приходит письмом на вашу почту
+? Google Slides qanday hujjatlar uchun mo'ljallangan?
+?? Для каких документов предназначен Google Slides?
++ Taqdimotlar | Презентаций
+- Elektron jadvallar va hisob-kitoblar | Электронных таблиц и расчётов
+- Matnli hujjatlar | Текстовых документов
+- So'rovnomalar | Опросов
+? Smartfonga ilova o'rnatishning eng xavfsiz manbasi qaysi?
+?? Какой источник самый безопасный для установки приложений на смартфон?
++ Google Play yoki App Store | Google Play или App Store
+- Notanish saytdagi APK fayl | APK-файл с незнакомого сайта
+- Telegram'da tarqalgan noma'lum havola | Неизвестная ссылка, распространяемая в Telegram
+- Do'stdan kelgan "bepul o'yin" fayli | Файл «бесплатной игры» от друга
+? Insert tugmasi yoqilganda yozilayotgan harf nima qiladi?
+?? Что происходит с вводимыми буквами, когда включён режим Insert?
++ Kursordan keyingi harfning o'rniga yoziladi | Пишутся поверх следующего символа, заменяя его
+- Matn boshiga qo'shiladi va avvalgi barcha matn butunlay o'chib ketadi | Добавляются в начало, а весь прежний текст полностью стирается
+- Faqat katta harf bo'lib yoziladi | Пишутся только заглавными
+- Hech narsa yozilmaydi | Ничего не печатается
+? 10 barmoq usulida chap qo'lning ko'rsatkich barmog'i qaysi tugma ustida turadi?
+?? На какой клавише лежит указательный палец левой руки при печати десятью пальцами?
++ F
+- J
+- A
+- G
+? Onlayn darsga qo'shilganda ekrandagi ismingizni qanday yozish to'g'ri?
+?? Как правильно указать своё имя на экране при входе на онлайн-урок?
++ Haqiqiy ism-familiyangizni | Настоящее имя и фамилию
+- Kulgili taxallus yoki boshqa birovning ismini | Смешной ник или чужое имя
+- Faqat raqamlar: 12345 | Только цифры: 12345
+- Hech narsa yozmaslik | Ничего не писать
+? OneID tizimi nima uchun ishlatiladi?
+?? Для чего используется система OneID?
++ Davlat xizmatlariga yagona login bilan kirish uchun | Для входа в госуслуги через единый логин
+- Kompyuterdagi viruslarni topish va ularni avtomatik o'chirib tashlash uchun | Для поиска вирусов на компьютере и их автоматического удаления
+- Fotosuratlarni tahrirlash uchun | Для редактирования фотографий
+- Musiqa yuklab olish uchun | Для скачивания музыки
+? "Web dasturchi" asosan nima yaratadi?
+?? Что в основном создаёт веб-разработчик?
++ Veb-saytlar va veb-ilovalar | Веб-сайты и веб-приложения
+- Kompyuter qismlari va platalarni | Компьютерные детали и платы
+- Faqat qog'oz plakatlar | Только бумажные плакаты
+- Telefon zaryadlovchi qurilmalari | Зарядные устройства для телефонов
+? Kompyuter "C:" va "D:" diskka ega. Bu belgilar nimani bildiradi?
+?? В компьютере есть «C:» и «D:». Что обозначают эти буквы?
++ Disk bo'limlarining nomlari | Имена разделов диска
+- Protsessor yadrolari | Ядра процессора
+- Internet tezligi darajasi | Уровень скорости интернета
+- Monitor turlari va ularning o'lchami | Типы мониторов и их размеры
+
+# 8 | g8-blok-22 | 8-sinf CS · Blok 22 — Oson | 8 класс CS · Блок 22 — Лёгкий | 40
+? Telefonda "Samolyot rejimi" (Airplane mode) yoqilsa nima bo'ladi?
+?? Что произойдёт, если на телефоне включить «Режим полёта» (Airplane mode)?
++ Simsiz aloqalar o'chadi | Беспроводные связи отключатся
+- Telefon to'liq o'chib, keyin qayta yonadi va barcha ma'lumotlar o'chadi | Телефон полностью выключится, перезагрузится и сотрёт данные
+- Ekran yorqinligi eng yuqori bo'ladi | Яркость экрана станет максимальной
+- Ovoz ikki baravar kuchayadi | Звук станет в два раза громче
+? 1 KB da necha bit bor? (1 bayt = 8 bit, 1 KB = 1024 bayt)
+?? Сколько бит в 1 КБ? (1 байт = 8 бит, 1 КБ = 1024 байта)
++ 8192
+- 1024
+- 8000
+- 10240
+? Windowsda Win + E birikmasi nima qiladi?
+?? Что делает сочетание Win + E в Windows?
++ Fayl boshqaruvchisini (Explorer) ochadi | Открывает Проводник (Explorer)
+- Barcha oynalarni yopib, kompyuterni o'chirishga tayyorlaydi | Закрывает все окна и готовит компьютер к выключению
+- Ekranni suratga oladi | Делает снимок экрана
+- Ovozni o'chiradi | Выключает звук
+? Ctrl + F birikmasi hujjat yoki brauzerda nima qiladi?
+?? Что делает сочетание Ctrl + F в документе или браузере?
++ Matn qidirish oynasini ochadi | Открывает поиск по тексту
+- Faylni yopadi va saqlamasdan chiqib ketadi | Закрывает файл и выходит без сохранения
+- Shriftni kattalashtiradi | Увеличивает шрифт
+- Yangi papka yaratadi | Создаёт новую папку
+? Musiqani tinglash uchun kompyuterga nima ulash kerak?
+?? Что нужно подключить к компьютеру, чтобы слушать музыку?
++ Quloqchin yoki kolonka | Наушники или колонки
+- Skaner yoki veb-kamera | Сканер или веб-камеру
+- Mikrofon va klaviatura birgalikda | Микрофон и клавиатуру вместе
+- Faqat sichqoncha | Только мышь
+? Printer ekranida "Paper jam" xabari chiqdi. Bu nimani bildiradi?
+?? На экране принтера появилось «Paper jam». Что это значит?
++ Qog'oz tiqilib qolgan | Застряла бумага
+- Kartrijdagi siyoh butunlay tugagan va uni almashtirish kerak | Чернила в картридже закончились, нужна замена
+- Printer internetga ulanmagan | Принтер не подключён к интернету
+- Printer yangi | Принтер новый
+? Win + L birikmasi nima qiladi?
+?? Что делает сочетание Win + L?
++ Kompyuterni qulflaydi | Блокирует компьютер
+- Ish stolidagi barcha fayllarni o'chiradi va Savatni tozalaydi | Удаляет все файлы с рабочего стола и очищает Корзину
+- Tilni almashtiradi | Переключает язык
+- Brauzerni ochadi | Открывает браузер
+? "maktab_rasm.jpg" fayli qaysi turga kiradi?
+?? К какому типу относится файл «maktab_rasm.jpg»?
++ Rasm | Изображение
+- Video | Видео
+- Audio | Аудио
+- Jadval (Excel) | Таблица (Excel)
+? "hisob.xlsx" faylini qaysi dastur ochadi?
+?? Какая программа откроет файл «hisob.xlsx»?
++ Excel | Excel
+- Paint | Paint
+- Windows Media Player | Windows Media Player
+- Notepad | Блокнот
+? Elektron xatni yuborish uchun albatta nima to'ldirilishi kerak?
+?? Что обязательно нужно заполнить, чтобы отправить электронное письмо?
++ Qabul qiluvchining manzili ("Kimga") | Адрес получателя («Кому»)
+- Xat oxiridagi imzo, rasm va kompaniya logotipi | Подпись и картинка в конце письма
+- Fayl biriktirish maydoni | Поле для вложения
+- Smayliklar ro'yxati | Список смайликов
+? Brauzerda tasodifan yopilgan tabni qayta ochish uchun qaysi birikma ishlatiladi?
+?? Каким сочетанием вновь открыть случайно закрытую вкладку в браузере?
++ Ctrl + Shift + T
+- Ctrl + Shift + Del
+- Ctrl + W
+- Alt + F4
+? Sayt manzili "https://" bilan boshlanadi. Bu nimani bildiradi?
+?? Адрес сайта начинается с «https://». Что это значит?
++ Aloqa shifrlangan | Соединение зашифровано
+- Sayt albatta davlatga tegishli | Сайт обязательно государственный
+- Sayt pullik va to'lov talab qiladi | Сайт платный и требует оплату
+- Sayt faqat telefonda ochiladi | Сайт открывается только на телефоне
+? Telefoningizga notanish raqamdan "Sizning kodingiz: 4521, hech kimga aytmang" degan SMS keldi va keyin kimdir qo'ng'iroq qilib shu kodni so'radi. Nima qilasiz?
+?? На телефон пришло SMS «Ваш код: 4521, никому не сообщайте», а затем кто-то позвонил и попросил этот код. Что вы сделаете?
++ Kodni aytmayman | Не скажу код
+- Kodni aytaman, chunki u o'zini bank xodimi deb tanishtirdi | Скажу код, ведь он представился сотрудником банка
+- Kodni SMS orqali qayta yuboraman | Перешлю код через SMS
+- Kodni ota-onamdan so'ramasdan aytaman | Скажу код, не спрашивая родителей
+? Antivirus qachon yangilanishi kerak?
+?? Когда нужно обновлять антивирус?
++ Muntazam, avtomatik ravishda | Регулярно, автоматически
+- Faqat kompyuter sotib olinganda bir marta | Только один раз при покупке компьютера
+- Hech qachon | Никогда
+- Faqat yozda | Только летом
+? Algoritm: a = 9 → a = a - 4 → Output a. Ekranga nima chiqadi?
+?? Алгоритм: a = 9 → a = a - 4 → Output a. Что будет выведено?
++ 5
+- 13
+- 9
+- 4
+? Algoritm: n = 3 → n = n * n → Output n. Natija?
+?? Алгоритм: n = 3 → n = n * n → Output n. Результат?
++ 9
+- 6
+- 3
+- 33
+? Algoritm: s = "Salom" → Output s. Ekranga nima chiqadi?
+?? Алгоритм: s = "Salom" → Output s. Что будет выведено?
++ Salom
+- s
+- "s"
+- Hech narsa | Ничего
+? For sikli: i = 1 dan 9 gacha, qadam (Step) = 2, har qadamda Output i. Qaysi sonlar chiqadi?
+?? Цикл For: i от 1 до 9, шаг (Step) = 2, на каждом шаге Output i. Какие числа будут выведены?
++ 1 3 5 7 9
+- 1 2 3 4 5 6 7 8 9
+- 2 4 6 8
+- 1 3 5 7
+? Flowgorithm da Len("Salom") funksiyasi nimani qaytaradi?
+?? Что возвращает функция Len("Salom") во Flowgorithm?
++ 5
+- 1
+- Salom
+- "S"
+? 5 > 3 ifodasining qiymati qanday?
+?? Каково значение выражения 5 > 3?
++ True
+- False
+- 8
+- 2
+? (3 < 8) AND (8 < 5) ifodasi nimaga teng?
+?? Чему равно выражение (3 < 8) AND (8 < 5)?
++ False
+- True
+- Xato (error) | Ошибка (error)
+- Noma'lum | Неизвестно
+? Qaysi biri chiziqli algoritmga misol?
+?? Что является примером линейного алгоритма?
++ Ikki sonni kiritib, yig'indisini chiqarish | Ввести два числа и вывести их сумму
+- Son musbat bo'lsa "Ha", aks holda "Yo'q" deb chiqarish | Если число положительное — вывести «Да», иначе «Нет»
+- 1 dan 10 gacha sonlarni sikl bilan chiqarish | Вывести числа от 1 до 10 в цикле
+- Parol to'g'ri bo'lguncha qayta so'rash | Спрашивать пароль, пока он не будет верным
+? Git buyrug'i "git status" nimani ko'rsatadi?
+?? Что показывает команда «git status»?
++ Fayllarning joriy holati | Текущее состояние файлов
+- Internet tezligini va ulanish turini | Скорость интернета и тип подключения
+- Kompyuterdagi barcha dasturlar ro'yxatini | Список всех программ на компьютере
+- GitHub parolini | Пароль от GitHub
+? Lokal repoga GitHub'dagi bo'sh repo manzilini ulash buyrug'i qaysi?
+?? Какой командой связать локальный репозиторий с пустым репозиторием на GitHub?
++ git remote add origin <havola> | git remote add origin <ссылка>
+- git clone --delete <havola> | git clone --delete <ссылка>
+- git status <havola> | git status <ссылка>
+- git log --remote-all --origin <havola> | git log --remote-all --origin <ссылка>
+? Microsoft Word hujjatini bulutda birgalikda tahrirlash uchun qaysi xizmat mos?
+?? Какой сервис подходит для совместного редактирования документа Word в облаке?
++ OneDrive | OneDrive
+- Paint (rasm muharriri) | Paint (графический редактор)
+- Kalkulyator | Калькулятор
+- Windows Media Player | Windows Media Player
+? Klaviaturadagi F11 tugmasi brauzerda nima qiladi?
+?? Что делает клавиша F11 в браузере?
++ Sahifani to'liq ekran rejimiga o'tkazadi | Переключает страницу в полноэкранный режим
+- Sahifadagi barcha rasmlarni o'chiradi va faqat matnni qoldiradi | Удаляет все картинки на странице, оставляя только текст
+- Yangi tab ochadi | Открывает новую вкладку
+- Brauzerni yopadi | Закрывает браузер
+? Internetda o'zingiz haqingizda qaysi ma'lumotni yozish xavfsiz?
+?? Какую информацию о себе безопасно писать в интернете?
++ Sevimli kitobingiz | Любимая книга
+- Uy manzilingiz va kvartira raqami | Домашний адрес и номер квартиры
+- Pasport raqami | Номер паспорта
+- Bank kartasi raqami | Номер банковской карты
+? Kiberxavfsizlik mutaxassisi asosan nima bilan shug'ullanadi?
+?? Чем в основном занимается специалист по кибербезопасности?
++ Tizimlarni hujumlardan himoya qilish | Защищает системы от атак
+- Veb-saytlar uchun rasm va logotip chizish | Рисует картинки и логотипы для сайтов
+- Kompyuter o'yinlari sotish | Продаёт компьютерные игры
+- Matn terish | Набирает тексты
+? Online dars paytida mikrofonni o'chirib qo'yish qachon to'g'ri?
+?? Когда правильно выключать микрофон во время онлайн-урока?
++ Gapirmayotganingizda, shovqin bo'lmasligi uchun | Когда вы не говорите, чтобы не было шума
+- Doim, hatto o'qituvchi savol berganda ham javob bermaslik uchun | Всегда, даже когда учитель задаёт вопрос, чтобы не отвечать
+- Hech qachon | Никогда
+- Faqat dars boshida | Только в начале урока
+? Noutbukni yoqilgan holda yopiq sumkada uzoq qoldirish nima uchun zararli?
+?? Почему вредно надолго оставлять включённый ноутбук в закрытой сумке?
++ U qizib ketadi | Он перегревается
+- Klaviatura harflari o'z-o'zidan boshqa tilga o'tib qoladi va o'chadi | Буквы на клавиатуре сами переключатся на другой язык и сотрутся
+- Internet tezligi oshib ketadi | Скорость интернета вырастет
+- Ekran rangi o'zgaradi | Изменится цвет экрана

@@ -1,0 +1,365 @@
+# 9 | g9-blok-28 | 9-sinf UX/UI · Blok 28 — O'rta + Qiyin | 9 класс UX/UI · Блок 28 — Средний + Сложный | 40
+? Jadval: 3 ustun, 3 qator. Birinchi ustunning 1-katagiga rowspan="3" berildi. 2- va 3-qatorlarda nechtadan <td> yoziladi?
+?? Таблица 3 × 3. Первой ячейке первого столбца задан rowspan="3". Сколько <td> пишется во 2-й и 3-й строках?
++ 2 tadan | По 2
+- 3 tadan | По 3
+- 1 tadan | По 1
+- 0 | 0
+? <ol><li>A<ol><li>B</li></ol></li><li>C</li></ol> kodida "C" qaysi raqamda ko'rsatiladi?
+?? Каким номером будет показан «C» в коде <ol><li>A<ol><li>B</li></ol></li><li>C</li></ol>?
++ 2
+- 3
+- 1
+- 1.2
+? <input type="number" step="0.5" min="0"> qaysi qiymatni qabul qilmaydi?
+?? Какое значение НЕ примет <input type="number" step="0.5" min="0">?
++ 1.25
+- 1.5
+- 0
+- 10.5
+? Bir sahifada id="menu" ikki elementda ishlatildi. Qanday muammo bo'ladi?
+?? На странице id="menu" использован у двух элементов. Какая проблема?
++ id yagona bo'lishi shart, havola va label noto'g'ri ishlaydi | id должен быть уникален, ссылки и label работают неверно
+- Hech qanday muammo yo'q, id ni istalgancha takrorlash mumkin va bu tavsiya etiladi | Никакой проблемы, id можно повторять сколько угодно, это даже рекомендуется
+- Sahifa ochilmaydi | Страница не откроется
+- Rasm yo'qoladi | Пропадёт картинка
+? <a href="#"> havolasini tugma sifatida ishlatish nima uchun accessibility uchun yomon?
+?? Почему использовать <a href="#"> как кнопку плохо для доступности?
++ Ekran o'quvchi uni havola deb e'lon qiladi, <button> kerak | Скринридер объявит её ссылкой, нужен <button>
+- Havolalar klaviaturada umuman ishlamaydi va ularni Tab bilan tanlab bo'lmaydi | Ссылки вообще не работают с клавиатуры и не выбираются Tab
+- Rangi qizil bo'ladi | Цвет станет красным
+- Muammo yo'q | Проблемы нет
+? aria-label="Yopish" atributi qaysi holatda kerak?
+?? В каком случае нужен атрибут aria-label="Yopish"?
++ Faqat ikonkali (matnsiz) tugmada | На кнопке только с иконкой (без текста)
+- Har bir paragraf va sarlavhada, ularni qidiruv tizimida yuqoriga chiqarish uchun | В каждом абзаце и заголовке, чтобы поднять их в поиске
+- Rasmni yashirish uchun | Чтобы скрыть картинку
+- Hech qachon | Никогда
+? <img src="grafik.png" alt="Grafik"> — nima uchun bu alt yetarli emas?
+?? <img src="grafik.png" alt="Grafik"> — почему такого alt недостаточно?
++ Grafik nimani ko'rsatishi aytilmagan | Не сказано, что показывает график
+- alt matni har doim kamida 100 belgidan iborat bo'lishi qonun bilan talab qilinadi | alt по закону должен содержать минимум 100 символов
+- alt kerak emas | alt не нужен
+- Yetarli | Достаточно
+? Dekorativ ikonka ekran o'quvchidan yashirilishi uchun qaysi atribut ishlatiladi?
+?? Какой атрибут скрывает декоративную иконку от скринридера?
++ aria-hidden="true"
+- hidden-reader="yes"
+- display-reader="none"
+- alt="hide-from-screen-reader"
+? Tab tugmasi bilan elementlar orasida yurish tartibi odatda nimaga bog'liq?
+?? От чего обычно зависит порядок перехода между элементами клавишей Tab?
++ HTML'dagi elementlar tartibiga | От порядка элементов в HTML
+- Elementlarning rangiga va ekrandagi o'lchamiga, eng kattasidan boshlab | От цвета и размера элементов на экране, начиная с крупных
+- Alifbo tartibiga | От алфавита
+- Tasodifiy | Случайно
+? Foydalanuvchi sayohati xaritasida (CJM) bosqichlar odatda qanday tartibda bo'ladi?
+?? В каком порядке обычно идут этапы на карте пути клиента (CJM)?
++ Xabardorlik → tanlash → xarid → foydalanish → sodiqlik | Осведомлённость → выбор → покупка → использование → лояльность
+- Sodiqlik → xarid → xabardorlik → tanlash → foydalanish, chunki oxiri muhimroq | Лояльность → покупка → осведомлённость → выбор → использование
+- Faqat xarid | Только покупка
+- Tartibi yo'q | Порядка нет
+? Intervyu va so'rovnomaning asosiy farqi nimada?
+?? В чём главное отличие интервью от анкеты?
++ Intervyu chuqur sifat ma'lumoti beradi, so'rovnoma — ko'p odamdan miqdoriy | Интервью даёт глубокие качественные данные, анкета — количественные от многих
+- So'rovnoma faqat bitta odam bilan o'tkaziladi, intervyu esa minglab odam bilan bir vaqtda | Анкета проводится только с одним человеком, а интервью — с тысячами людей одновременно
+- Farqi yo'q | Разницы нет
+- Intervyu yozma bo'ladi | Интервью письменное
+? Tadqiqotda "confirmation bias" (tasdiqlovchi og'ish) nima?
+?? Что такое «confirmation bias» (предвзятость подтверждения) в исследовании?
++ Faqat o'z fikrini tasdiqlovchi ma'lumotga e'tibor berish | Замечать только данные, подтверждающие своё мнение
+- Har bir foydalanuvchidan ikki marta tasdiq olib, keyin javoblarini o'chirib tashlash | Дважды брать подтверждение у каждого пользователя, а потом удалять ответы
+- Parolni tasdiqlash | Подтверждение пароля
+- Tez test | Быстрый тест
+? Wireframe'da "above the fold" zonasi nima?
+?? Что такое зона «above the fold» во вайрфрейме?
++ Sahifani aylantirmasdan ko'rinadigan qism | Часть, видимая без прокрутки
+- Sahifaning eng pastki qismi, faqat oxirigacha aylantirgandan keyin ko'rinadi | Самая нижняя часть, видна только после прокрутки до конца
+- Menyu | Меню
+- Logotip | Логотип
+? 4 ta navigatsiya bandidan iborat sayt uchun "Sitemap" chizishning maqsadi nima?
+?? Зачем рисовать «Sitemap» для сайта с 4 пунктами навигации?
++ Sahifalar ierarxiyasi va bog'lanishini ko'rsatish | Показать иерархию и связи страниц
+- Saytni Google Maps'ga joylab, kompaniya manzilini xaritada belgilash | Разместить сайт в Google Maps и отметить адрес компании
+- Rang tanlash | Выбрать цвет
+- Kod yozish | Написать код
+? Split-complementary (bo'lingan qo'shimcha) rang sxemasiga misol qaysi (asosiy rang — ko'k)?
+?? Пример раздельно-дополнительной схемы (основной цвет — синий)?
++ Ko'k, sariq-to'q sariq, qizil-to'q sariq | Синий, жёлто-оранжевый, красно-оранжевый
+- Ko'k, havorang va to'q ko'k, ya'ni bitta rangning tuslari | Синий, голубой и тёмно-синий — оттенки одного цвета
+- Faqat ko'k | Только синий
+- Qora va oq | Чёрный и белый
+? Triadik rang sxemasi nima?
+?? Что такое триадная цветовая схема?
++ G'ildirakda teng masofadagi 3 rang | 3 цвета на равном расстоянии на круге
+- G'ildirakda yonma-yon turgan va bir-biriga juda o'xshash 3 ta rang tusi | 3 соседних и очень похожих оттенка на круге
+- Bitta rang | Один цвет
+- Faqat kulrang | Только серый
+// ok
+? HSL(0, 100%, 50%) qaysi rang?
+?? Какой цвет у HSL(0, 100%, 50%)?
++ Qizil | Красный
+- Ko'k | Синий
+- Yashil | Зелёный
+- Oq va qora orasidagi kulrang | Серый между белым и чёрным
+? Matn o'lchamlari shkalasi: 16 × 1,25 ketma-ket (16, 20, 25...). Keyingi qiymat taxminan qancha?
+?? Шкала размеров текста: 16 × 1,25 подряд (16, 20, 25...). Каково примерно следующее значение?
++ ≈31 px | ≈31 px
+- 30 px
+- 26 px
+- 40,5 px
+? Shriftning "x-height" (x-balandligi) nimani bildiradi?
+?? Что означает «x-height» (высота строчных) шрифта?
++ Kichik harflarning balandligi | Высоту строчных букв
+- Shriftning X harfi uchun maxsus shakli va uning ekrandagi o'rni | Особую форму буквы X и её положение на экране
+- Sarlavha balandligi | Высоту заголовка
+- Qator uzunligi | Длину строки
+? Figma'da Auto Layout vertikal: padding 24 px (yuqori va past), 4 ta element har biri 40 px balandlikda, gap 12 px. Konteyner balandligi?
+?? Figma Auto Layout вертикальный: padding 24 px (сверху и снизу), 4 элемента по 40 px, gap 12 px. Высота контейнера?
++ 244 px
+- 208 px
+- 232 px
+- 256 px
+? Figma'da Variables'ning "modes" (masalan, Light va Dark) nima beradi?
+?? Что дают «modes» переменных в Figma (например, Light и Dark)?
++ Bir xil dizaynni turli mavzularda almashtirish | Переключение одного дизайна между темами
+- Fayl nusxalarini avtomatik yaratib, har birini boshqa mijozga yuborish | Автоматически создают копии файла и отправляют разным клиентам
+- Matn tarjimasi | Перевод текста
+- Fayl o'chirish | Удаление файла
+? Figma komponentida "Boolean property" (masalan, ikonka bor/yo'q) nima uchun qulay?
+?? Чем удобно «Boolean property» в компоненте Figma (например, иконка есть/нет)?
++ Bitta komponentda elementni yoqib-o'chirish | Включать/выключать элемент в одном компоненте
+- Har bir holat uchun yuzlab alohida komponent yaratishga majbur qiladi | Заставляет создавать сотни отдельных компонентов под каждое состояние
+- Rang tanlash | Выбирать цвет
+- Faylni yopish | Закрывать файл
+? Figma prototipida "Swap with" (almashtirish) harakati nima qiladi?
+?? Что делает действие «Swap with» в прототипе Figma?
++ Bir instance'ni boshqa variantga almashtiradi | Заменяет один экземпляр на другой вариант
+- Butun faylni boshqa jamoaga topshirib, egasini almashtiradi | Передаёт весь файл другой команде и меняет владельца
+- Rangni teskari qiladi | Инвертирует цвет
+- Faylni yopadi | Закрывает файл
+? Sketch'da Symbol override'larini cheklash (masalan, faqat matnni o'zgartirishga ruxsat) nima uchun kerak?
+?? Зачем в Sketch ограничивать overrides у Symbol (например, разрешить менять только текст)?
++ Dizayn tizimi buzilmasligi uchun | Чтобы не ломать дизайн-систему
+- Faylni kichraytirish va uni tezroq saqlash uchun, boshqa foydasi yo'q | Чтобы уменьшить файл и быстрее сохранять, больше пользы нет
+- Rang tanlash uchun | Чтобы выбрать цвет
+- Shart emas | Необязательно
+? InVision'da prototipdagi hotspot ustiga "Hover" o'tishi telefonda nima uchun ishlamaydi?
+?? Почему переход «Hover» на хотспоте InVision не работает на телефоне?
++ Sensorli ekranda kursor bo'lmaydi | На сенсорном экране нет курсора
+- Telefonlarda InVision ilovasini o'rnatish taqiqlangan va u umuman ochilmaydi | Устанавливать InVision на телефоны запрещено, он вообще не открывается
+- Telefon sekin | Телефон медленный
+- Ishlaydi | Работает
+? Illustrator'da logotipni turli fonlarda (oq, qora, rangli) tekshirish nima uchun kerak?
+?? Зачем проверять логотип в Illustrator на разных фонах (белом, чёрном, цветном)?
++ Har qanday fonda o'qilishi uchun | Чтобы читался на любом фоне
+- Fon rangiga qarab logotip narxi o'zgaradi va bosmaxona chegirma beradi | От цвета фона меняется цена логотипа, и типография даёт скидку
+- Fayl kichrayadi | Файл уменьшается
+- Shart emas | Необязательно
+? Illustrator'da "Offset Path" buyrug'i nima qiladi?
+?? Что делает команда «Offset Path» в Illustrator?
++ Shakl atrofida unga parallel kontur yaratadi | Создаёт контур, параллельный фигуре
+- Shaklni boshqa faylga ko'chirib, asl nusxasini o'chirib yuboradi | Переносит фигуру в другой файл и удаляет оригинал
+- Rangni o'chiradi | Удаляет цвет
+- Matn qo'shadi | Добавляет текст
+? Logotip dizaynida "clear space" (himoya maydoni) nima?
+?? Что такое «clear space» (охранное поле) в дизайне логотипа?
++ Logotip atrofida bo'sh qoldiriladigan minimal joy | Минимальное пустое место вокруг логотипа
+- Logotip ichidagi bo'sh joy, u yerga kompaniya telefon raqami yoziladi | Пустое место внутри логотипа, куда пишут телефон компании
+- Fon rangi | Цвет фона
+- Fayl nomi | Имя файла
+? Bir xil brend uchun gorizontal va vertikal logotip variantlari nima uchun yaratiladi?
+?? Зачем для одного бренда делают горизонтальный и вертикальный варианты логотипа?
++ Turli joylarga (sayt sarlavhasi, ikonka) moslashish uchun | Для разных мест (шапка сайта, иконка)
+- Ulardan biri har doim zaxira uchun saqlanadi va hech qachon ishlatilmaydi | Один из них всегда хранится про запас и никогда не используется
+- Shunchaki chiroyli | Просто красиво
+- Shart emas | Необязательно
+
+? <input type="search"> oddiy type="text" dan nimasi bilan farq qiladi?
+?? Чем <input type="search"> отличается от обычного type="text"?
++ Qidiruv uchun: ko'pincha tozalash tugmasi va mos klaviatura | Для поиска: часто есть кнопка очистки и подходящая клавиатура
+- U avtomatik ravishda Google'da qidiradi va natijalarni sahifaga joylaydi | Он автоматически ищет в Google и вставляет результаты на страницу
+- Farqi yo'q | Разницы нет
+- U faqat raqam qabul qiladi | Принимает только цифры
+
+# 9 | g9-blok-29 | 9-sinf UX/UI · Blok 29 — Qiyin | 9 класс UX/UI · Блок 29 — Сложный | 40
+? Kod: <table><tr><td colspan="2">A</td></tr><tr><td>B</td><td>C</td><td>D</td></tr></table>. Muammo nimada?
+?? Код: <table><tr><td colspan="2">A</td></tr><tr><td>B</td><td>C</td><td>D</td></tr></table>. В чём проблема?
++ Qatorlarda ustunlar soni mos emas (2 va 3) | В строках разное число столбцов (2 и 3)
+- <td> ichida harflar yozish mumkin emas, faqat raqamlar yozilishi kerak | Внутри <td> нельзя писать буквы, только цифры
+- colspan faqat <th> da ishlaydi | colspan работает только в <th>
+- Muammo yo'q | Проблемы нет
+? Kod: <label for="email">Pochta</label><input id="pochta" type="email">. Xato nimada?
+?? Код: <label for="email">Pochta</label><input id="pochta" type="email">. В чём ошибка?
++ for va id mos emas | for и id не совпадают
+- type="email" HTML5 da mavjud emas va maydon oddiy matnga aylanib qoladi | type="email" нет в HTML5, и поле станет обычным текстом
+- label input'dan keyin bo'lishi kerak | label должен быть после input
+- Xato yo'q | Ошибки нет
+? <input required> ga faqat bo'sh joylar (probellar) yozilsa, brauzer odatda nima qiladi?
+?? Что обычно сделает браузер, если в <input required> ввести только пробелы?
++ Qabul qiladi: probel ham belgi hisoblanadi | Примет: пробел тоже символ
+- Rad etadi, chunki brauzer har doim probellarni avtomatik o'chirib, maydonni bo'sh deb hisoblaydi | Отклонит, ведь браузер всегда удаляет пробелы и считает поле пустым
+- Sahifani yopadi | Закроет страницу
+- Xato chiqaradi | Выдаст ошибку
+? <form novalidate> atributi nima qiladi?
+?? Что делает атрибут <form novalidate>?
++ Brauzer tekshiruvini o'chiradi | Отключает проверку браузера
+- Formani faqat haqiqiy va to'g'ri ma'lumotlar bilan yuborishga majbur qiladi | Заставляет отправлять форму только с верными данными
+- Formani yashiradi | Скрывает форму
+- Maydonlarni o'chiradi | Удаляет поля
+? autocomplete="off" atributi parol maydonida nima uchun ishlatilishi mumkin?
+?? Зачем на поле пароля может использоваться autocomplete="off"?
++ Brauzer saqlangan qiymatni taklif qilmasligi uchun | Чтобы браузер не предлагал сохранённое значение
+- Parolni serverga shifrlangan holda yuborish va uni xakerlardan butunlay himoyalash uchun | Чтобы отправить пароль зашифрованным и полностью защитить от хакеров
+- Maydonni kattalashtirish uchun | Чтобы увеличить поле
+- Rang uchun | Для цвета
+? <meta http-equiv="refresh" content="5; url=/yangi"> nima qiladi?
+?? Что делает <meta http-equiv="refresh" content="5; url=/yangi">?
++ 5 soniyadan keyin /yangi sahifaga o'tadi | Через 5 секунд переходит на /yangi
+- Sahifani 5 marta ketma-ket yangilab, keyin serverdan butunlay o'chirib tashlaydi | Обновляет страницу 5 раз подряд и удаляет с сервера
+- 5 ta yangi sahifa ochadi | Открывает 5 новых страниц
+- Hech narsa | Ничего
+? <script> tegidagi defer atributi nima qiladi?
+?? Что делает атрибут defer у тега <script>?
++ Skript HTML o'qib bo'lingach bajariladi | Скрипт выполняется после разбора HTML
+- Skriptni butunlay o'chirib, uning o'rniga CSS faylni ulaydi | Удаляет скрипт и подключает вместо него CSS
+- Skriptni ikki marta bajaradi | Выполняет скрипт дважды
+- Sahifani to'xtatadi | Останавливает страницу
+? <link rel="preload"> qanday maqsadda ishlatiladi?
+?? Для чего используется <link rel="preload">?
++ Muhim faylni oldindan yuklash | Заранее загрузить важный файл
+- Sahifani qidiruv tizimidan olib tashlash va uni hech kimga ko'rsatmaslik | Убрать страницу из поиска и никому не показывать
+- Rasmni o'chirish | Удалить картинку
+- Havola rangini o'zgartirish | Сменить цвет ссылки
+? <details open> atributi nima qiladi?
+?? Что делает атрибут <details open>?
++ Blok ochiq holda ko'rsatiladi | Блок показывается раскрытым
+- Blokni butunlay yopib, uni foydalanuvchi hech qachon ocha olmaydigan qiladi | Полностью закрывает блок, и пользователь никогда его не откроет
+- Yangi oyna ochadi | Открывает новое окно
+- Video boshlanadi | Запускается видео
+? <dialog> tegi nima uchun mo'ljallangan?
+?? Для чего предназначен тег <dialog>?
++ Modal yoki dialog oyna | Модальное или диалоговое окно
+- Ikki odam o'rtasidagi suhbat matnini avtomatik ravishda chat ilovasiga yuborish | Автоматически отправлять текст разговора двух людей в чат
+- Jadval | Таблица
+- Ro'yxat | Список
+? Tadqiqotda 5 foydalanuvchi bilan test qilish nima uchun ko'pincha yetarli deyiladi?
+?? Почему часто говорят, что для теста достаточно 5 пользователей?
++ Ular asosiy muammolarning ko'p qismini topadi | Они находят большую часть основных проблем
+- Qonun bo'yicha 5 tadan ortiq foydalanuvchini sinash taqiqlangan | По закону запрещено тестировать больше 5 пользователей
+- 5 — omadli son | 5 — счастливое число
+- Bu noto'g'ri | Это неверно
+? Ikki dizayn: A da vazifani 8 kishidan 6 tasi, B da 8 kishidan 4 tasi bajardi. Farq necha foiz punkt?
+?? Два дизайна: в A задание выполнили 6 из 8, в B — 4 из 8. Какова разница в процентных пунктах?
++ 25
+- 2
+- 50
+- 75
+? Foydalanuvchi bir sahifada 3 marta orqaga qaytib, keyin saytni tark etdi. Bu qaysi muammoga ishora qilishi mumkin?
+?? Пользователь трижды возвращался назад на странице и ушёл с сайта. На что это может указывать?
++ Kerakli narsani topa olmagan | Не смог найти нужное
+- Sayt juda qulay bo'lgani uchun foydalanuvchi uni yana qayta-qayta ko'rgisi kelgan | Сайт настолько удобен, что хотелось смотреть его снова и снова
+- Internet tez | Быстрый интернет
+- Hech narsaga | Ни на что
+? "Dark pattern" ga misol qaysi?
+?? Пример «тёмного паттерна»?
++ Obunani bekor qilish tugmasini ataylab yashirish | Намеренно спрятанная кнопка отмены подписки
+- Foydalanuvchiga barcha narxlarni oldindan aniq ko'rsatib, istalgan paytda bekor qilishga ruxsat berish | Заранее показывать все цены и разрешать отмену в любой момент
+- Qorong'i mavzu | Тёмная тема
+- Qora tugma | Чёрная кнопка
+? Progressive disclosure (bosqichma-bosqich ochish) tamoyili nima?
+?? Что такое принцип progressive disclosure (постепенного раскрытия)?
++ Murakkab sozlamalarni kerak bo'lganda ko'rsatish | Показывать сложные настройки только при необходимости
+- Barcha sozlamalar va ma'lumotlarni birinchi ekranning o'zida, bir vaqtning o'zida ko'rsatish | Показывать все настройки и данные сразу на первом экране
+- Sahifani yashirish | Скрывать страницу
+- Rang almashtirish | Менять цвет
+? Rangni ma'lumot uzatishning yagona usuli qilib ishlatish (masalan, faqat qizil = xato) nima uchun yomon?
+?? Почему плохо использовать цвет как единственный способ передачи информации (например, только красный = ошибка)?
++ Rang ajrata olmaydiganlar tushunmaydi | Люди с нарушением цветовосприятия не поймут
+- Qizil rang ekranda juda ko'p elektr energiyasi sarflaydi va monitorni buzadi | Красный цвет тратит много энергии и портит монитор
+- Rang chiroyli emas | Цвет некрасивый
+- Muammo yo'q | Проблемы нет
+? WCAG bo'yicha katta matn (taxminan 24 px va undan katta) uchun AA darajasidagi minimal kontrast qancha?
+?? Какой минимальный контраст уровня AA по WCAG для крупного текста (примерно от 24 px)?
++ 3:1
+- 4.5:1
+- 7:1
+- 1.5:1
+? Typografik shkala 1,5 nisbatda: asosiy matn 16 px bo'lsa, ikki pog'ona yuqori sarlavha qancha?
+?? Типографическая шкала с коэффициентом 1,5: основной текст 16 px. Каков заголовок на две ступени выше?
++ 36 px
+- 24 px
+- 32 px
+- 48 px
+? 12 ustunli grid: konteyner 1140 px, gutter 30 px (11 ta oraliq). Bitta ustun kengligi qancha?
+?? Сетка из 12 колонок: контейнер 1140 px, gutter 30 px (11 промежутков). Какова ширина одной колонки?
++ 67,5 px
+- 95 px
+- 62,5 px
+- 60 px
+? Figma'da Auto Layout: padding 20 px (chap va o'ng), ichidagi 2 element "Fill container", gap 10 px, konteyner 400 px. Har bir element kengligi?
+?? Figma Auto Layout: padding 20 px (слева и справа), 2 элемента «Fill container», gap 10 px, контейнер 400 px. Ширина каждого элемента?
++ 175 px
+- 200 px
+- 180 px
+- 190 px
+? Figma'da Component property "Instance swap" nima beradi?
+?? Что даёт свойство компонента «Instance swap» в Figma?
++ Komponent ichidagi ikonkani boshqasiga almashtirish | Замену вложенной иконки на другую
+- Komponentni boshqa faylga ko'chirib, eski nusxasini butunlay o'chirib tashlash | Перенос компонента в другой файл с удалением старой копии
+- Rangni tasodifiy tanlash | Случайный выбор цвета
+- Hech narsa | Ничего
+? Figma'da prototip "Conditional" (if/else) mantiqidan foydalanish uchun nima kerak?
+?? Что нужно в Figma, чтобы использовать в прототипе условную логику (if/else)?
++ Variables | Переменные (Variables)
+- Faqat Sketch faylini import qilish va uni PDF ga aylantirish | Только импорт файла Sketch и конвертация в PDF
+- Plugin o'chirish | Удаление плагинов
+- Imkoni yo'q | Невозможно
+? Sketch va Figma'dagi "Prototype" bo'limidan farqli o'laroq, InVision'ning asosiy kuchi nimada edi?
+?? В чём была главная сила InVision по сравнению с прототипами в Sketch и Figma?
++ Jamoaviy sharhlar va mijoz bilan ishlash | Командные комментарии и работа с клиентом
+- U dizaynni avtomatik ravishda tayyor, ishlaydigan veb-saytga aylantirib, serverga joylardi | Автоматически превращал дизайн в готовый сайт и размещал на сервере
+- Faqat rasm chizish | Только рисование
+- Video montaj | Видеомонтаж
+? Illustrator'da logotip uchun "Global" swatch ishlatishning afzalligi nima?
+?? В чём плюс «Global» swatch для логотипа в Illustrator?
++ Rang bir joyda o'zgarsa, hamma joyda yangilanadi | Цвет меняется в одном месте — обновляется везде
+- Global swatch'lar faqat bosma uchun ishlaydi va ekranda umuman ko'rinmaydi | Global swatch работают только для печати и не видны на экране
+- Fayl kichrayadi | Файл уменьшается
+- Farqi yo'q | Разницы нет
+? Logotip vektorini PNG'ga 512 × 512 px eksport qilib, keyin 2048 px gacha kattalashtirsangiz nima bo'ladi?
+?? Что будет, если экспортировать логотип в PNG 512 × 512 px, а потом увеличить до 2048 px?
++ Sifat yo'qoladi (piksellar ko'rinadi) | Качество упадёт (видны пиксели)
+- Sifat oshadi, chunki PNG formati kattalashtirilganda avtomatik vektorga aylanadi | Качество вырастет, ведь PNG при увеличении становится вектором
+- Hech narsa | Ничего
+- Fayl o'chadi | Файл удалится
+? Brend kitobida logotipdan noto'g'ri foydalanish misollari (do's and don'ts) nima uchun beriladi?
+?? Зачем в брендбуке приводят примеры неправильного использования логотипа (do's and don'ts)?
++ Logotip buzilmasligi uchun | Чтобы логотип не искажали
+- Dizaynerga ko'proq pul to'lash uchun asos bo'lishi va kitob hajmini oshirish uchun | Чтобы был повод больше заплатить дизайнеру и увеличить объём книги
+- Kulgili bo'lishi uchun | Для смеха
+- Shart emas | Необязательно
+? Interfeysda "toast" bildirishnomasi nima?
+?? Что такое уведомление «toast» в интерфейсе?
++ Qisqa vaqt chiqib, o'zi yo'qoladigan xabar | Краткое сообщение, исчезающее само
+- Foydalanuvchi yopmaguncha butun ekranni to'sib turadigan majburiy oyna | Обязательное окно, закрывающее весь экран, пока его не закроют
+- Menyu | Меню
+- Logotip | Логотип
+? "Breadcrumbs" (non uvoqlari) navigatsiyasi nima?
+?? Что такое навигация «хлебные крошки» (breadcrumbs)?
++ Foydalanuvchi qayerdaligini ko'rsatuvchi yo'l: Bosh sahifa > Katalog > Telefonlar | Путь, показывающий где пользователь: Главная > Каталог > Телефоны
+- Sahifaning eng pastida joylashgan, yaqin atrofdagi oziq-ovqat do'konlari va nonvoyxonalar ro'yxati | Список ближайших продуктовых магазинов и пекарен внизу страницы сайта
+- Animatsiya | Анимация
+- Reklama | Реклама
+? Infinite scroll (cheksiz aylantirish) qaysi sahifa uchun yomon tanlov bo'lishi mumkin?
+?? Для какой страницы бесконечная прокрутка может быть плохим выбором?
++ Footer'da muhim havolalar bor sahifa uchun | Для страницы с важными ссылками в футере
+- Ijtimoiy tarmoq lentasi uchun, chunki u yerda foydalanuvchi uzoq aylantirishni yoqtiradi | Для ленты соцсети, где пользователи любят долго листать
+- Rasm galereyasi uchun | Для фотогалереи
+- Hech qaysi | Ни для какой
+? Mobil formada type="email" ishlatishning qo'shimcha foydasi nima?
+?? Какая дополнительная польза от type="email" в мобильной форме?
++ Telefonda @ belgili klaviatura ochiladi | На телефоне открывается клавиатура с @
+- Telefon foydalanuvchining pochta parolini avtomatik ravishda to'ldirib qo'yadi | Телефон автоматически подставит пароль от почты пользователя
+- Hech qanday | Никакой
+- Maydon kattalashadi | Поле увеличивается

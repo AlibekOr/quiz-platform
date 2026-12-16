@@ -1,0 +1,363 @@
+# 8 | g8-blok-23 | 8-sinf CS · Blok 23 — Oson + O'rta | 8 класс CS · Блок 23 — Лёгкий + Средний | 40
+? Shift + Delete bilan o'chirilgan fayl qayerga tushadi?
+?? Куда попадает файл, удалённый через Shift + Delete?
++ Savatga tushmaydi, darhol o'chadi | Минует Корзину, удаляется сразу
+- Savatga tushadi va 30 kun saqlanib, keyin avtomatik o'chiriladi | Попадает в Корзину, хранится 30 дней и потом удаляется
+- Ish stoliga ko'chadi | Перемещается на рабочий стол
+- Fleshkaga nusxalanadi | Копируется на флешку
+? Win + V birikmasi Windows 10/11 da nima qiladi?
+?? Что делает Win + V в Windows 10/11?
++ Bufer tarixini ochadi | Открывает журнал буфера обмена
+- Ovoz balandligini to'liq o'chirib, mikrofonni ham yopadi | Полностью выключает звук и микрофон
+- Video pleerni ishga tushiradi | Запускает видеоплеер
+- Yangi papka yaratadi | Создаёт новую папку
+? Ctrl + Shift + N birikmasi Windows Explorer da nima qiladi?
+?? Что делает Ctrl + Shift + N в Проводнике Windows?
++ Yangi papka yaratadi | Создаёт новую папку
+- Tanlangan faylni nusxalab, boshqa diskka ko'chiradi | Копирует выбранный файл на другой диск
+- Faylni ochadi | Открывает файл
+- Oynani yopadi | Закрывает окно
+? Brauzerda Ctrl tugmasini bosib turib sichqoncha g'ildiragini aylantirsangiz nima bo'ladi?
+?? Что будет, если в браузере зажать Ctrl и крутить колёсико мыши?
++ Sahifa kattalashadi yoki kichrayadi | Страница увеличивается или уменьшается
+- Sahifa yangi tabda ochilib, avvalgi tab avtomatik yopiladi | Страница откроется в новой вкладке, а прежняя закроется
+- Sahifa saqlanadi | Страница сохранится
+- Brauzer tili o'zgaradi | Сменится язык браузера
+? Internet tezligi 80 Mbit/s. Bu sekundiga taxminan necha megabayt? (1 bayt = 8 bit)
+?? Скорость интернета 80 Мбит/с. Сколько это примерно мегабайт в секунду? (1 байт = 8 бит)
++ 10 MB/s | 10 МБ/с
+- 80 MB/s | 80 МБ/с
+- 640 MB/s | 640 МБ/с
+- 8 MB/s | 8 МБ/с
+? Tezlik 10 MB/s bo'lsa, 600 MB lik fayl taxminan qancha vaqtda yuklanadi?
+?? При скорости 10 МБ/с за сколько примерно скачается файл 600 МБ?
++ 1 daqiqa | 1 минута
+- 10 daqiqa | 10 минут
+- 6 soniya | 6 секунд
+- 1 soat | 1 час
+? "https://edu.uz/uz/news" manzilida "/uz/news" qismi nima?
+?? Что такое часть «/uz/news» в адресе «https://edu.uz/uz/news»?
++ Sayt ichidagi sahifaga yo'l | Путь к странице на сайте
+- Domen nomining davomi va yuqori darajali domen | Продолжение доменного имени и домен верхнего уровня
+- Protokol | Протокол
+- Parol | Пароль
+? Qaysi IP-manzil yozuvi noto'g'ri (mavjud bo'lishi mumkin emas)?
+?? Какая запись IP-адреса неверна (не может существовать)?
++ 192.168.1.300
+- 192.168.100.30
+- 10.0.0.1
+- 8.8.8.8
+? Elektron xatda "Hammaga javob berish" (Reply all) nima qiladi?
+?? Что делает «Ответить всем» (Reply all) в письме?
++ Javob barcha qabul qiluvchilarga boradi | Ответ уходит всем получателям
+- Javob faqat xatni yuborgan bitta odamga boradi | Ответ уходит только одному отправителю
+- Xat avtomatik o'chiriladi | Письмо автоматически удаляется
+- Xat spamga tushadi | Письмо попадает в спам
+? Elektron xatni boshqa odamga o'zgartirmasdan jo'natish tugmasi qaysi?
+?? Какая кнопка пересылает письмо другому человеку без изменений?
++ Forward (Yuborish/Uzatish) | Forward (Переслать)
+- Reply (Javob berish) | Reply (Ответить)
+- Archive (Arxivlash va yashirish) | Archive (Архивировать и скрыть)
+- Delete (O'chirish) | Delete (Удалить)
+? Yozilib, lekin hali yuborilmagan xatlar qaysi papkada saqlanadi?
+?? В какой папке хранятся написанные, но ещё не отправленные письма?
++ Qoralamalar (Drafts) | Черновики (Drafts)
+- Yuborilganlar (Sent) | Отправленные (Sent)
+- Spam | Спам
+- Kiruvchi xatlar (Inbox) | Входящие (Inbox)
+? Restoran stolidagi QR-kodni skanerlaganingizda bank kartasi ma'lumotlarini so'raydigan sayt ochildi. To'g'ri harakat qaysi?
+?? Отсканировав QR-код на столе кафе, вы попали на сайт, требующий данные банковской карты. Как правильно поступить?
++ Ma'lumot kiritmay, xodimdan so'rash | Не вводить данные и уточнить у персонала
+- Tezroq kiritish, chunki QR-kod restoranda turibdi va u albatta xavfsiz | Быстро ввести, ведь QR-код стоит в кафе и точно безопасен
+- Kartaning PIN-kodini ham kiritish | Ввести ещё и PIN-код карты
+- Do'stlarga ham yuborish | Отправить друзьям
+? Kompyuter klubidagi (umumiy) kompyuterda ishlab bo'lgach, nima qilish kerak?
+?? Что нужно сделать после работы на общем компьютере в компьютерном клубе?
++ Barcha akkauntlardan chiqish | Выйти из всех аккаунтов
+- Parolni brauzerda "eslab qolish" ni tanlab, keyingi safar tez kirish uchun qoldirish | Выбрать «запомнить пароль», чтобы в следующий раз войти быстрее
+- Kompyuterni yoqiq qoldirish | Оставить компьютер включённым
+- Ish stoliga parolni yozib ketish | Написать пароль на рабочем столе
+? 4 xonali raqamli PIN-kod uchun jami nechta variant bor (0000 dan 9999 gacha)?
+?? Сколько всего вариантов у 4-значного цифрового PIN-кода (от 0000 до 9999)?
++ 10 000 | 10 000
+- 9 999 | 9 999
+- 4 000 | 4 000
+- 1 000 000 | 1 000 000
+? Algoritm: a = 6 → b = 2 → c = a / b + a → Output c. Natija?
+?? Алгоритм: a = 6 → b = 2 → c = a / b + a → Output c. Результат?
++ 9
+- 1.5
+- 4
+- 12
+? Algoritm: yosh = 15 → If (yosh >= 16) Output "Ruxsat", aks holda Output "Ruxsat yo'q". Nima chiqadi?
+?? Алгоритм: yosh = 15 → If (yosh >= 16) Output "Ruxsat", иначе Output "Ruxsat yo'q". Что будет выведено?
++ Ruxsat yo'q | Ruxsat yo'q
+- Ruxsat | Ruxsat
+- 15 | 15
+- Ruxsat Ruxsat yo'q (ikkalasi) | Ruxsat Ruxsat yo'q (оба)
+? Algoritm: k = 1 → For i = 1 dan 3 gacha: k = k * 3 → Output k. Natija?
+?? Алгоритм: k = 1 → For i = 1 до 3: k = k * 3 → Output k. Результат?
++ 27
+- 9
+- 3
+- 81
+? Flowgorithm da Sqrt(49) nimaga teng?
+?? Чему равно Sqrt(49) во Flowgorithm?
++ 7
+- 49
+- 24.5
+- 2401
+? Flowgorithm da Abs(-12) nimaga teng?
+?? Чему равно Abs(-12) во Flowgorithm?
++ 12
+- -12
+- 0
+- 144
+? 2 ^ 3 ifodasi (daraja) nimaga teng?
+?? Чему равно выражение 2 ^ 3 (степень)?
++ 8
+- 6
+- 5
+- 9
+? Google Sheets da A1=4, A2=6, A3=10 bo'lsa, =SUM(A1:A3) nima beradi?
+?? В Google Sheets A1=4, A2=6, A3=10. Что даст =SUM(A1:A3)?
++ 20
+- 10
+- 240
+- 3
+? Google Sheets da =AVERAGE(5; 7; 9) nimaga teng?
+?? Чему равно =AVERAGE(5; 7; 9) в Google Sheets?
++ 7
+- 21
+- 9
+- 5
+? GitHub da boshqa birovning repositoriysidan o'zingizga nusxa (o'z akkauntingizga) olish qanday ataladi?
+?? Как называется создание копии чужого репозитория в своём аккаунте на GitHub?
++ Fork
+- Merge
+- Commit
+- Delete repository
+? GitHub da o'zgarishlaringizni asosiy loyihaga qo'shishni so'rash qanday ataladi?
+?? Как называется запрос на добавление ваших изменений в основной проект на GitHub?
++ Pull request
+- Clone
+- Issue tracker label
+- Fork
+? "git log --oneline" buyrug'i nima ko'rsatadi?
+?? Что показывает «git log --oneline»?
++ Commitlarni bittadan qatorda | Коммиты по одной строке
+- Faqat oxirgi commitdagi barcha fayllarning to'liq matnini va o'zgarishlarini | Только полный текст всех файлов последнего коммита и изменения
+- Internet holatini | Состояние интернета
+- Branchlarni o'chiradi | Удаляет ветки
+? Telefon ilovalarini Android uchun yozishda ko'p ishlatiladigan zamonaviy til qaysi?
+?? Какой современный язык часто используют для приложений под Android?
++ Kotlin
+- HTML
+- SQL
+- Excel VBA macros
+? iOS (iPhone) ilovalari asosan qaysi tilda yoziladi?
+?? На каком языке в основном пишут приложения для iOS (iPhone)?
++ Swift
+- Pascal
+- Kotlin Script
+- CSS
+? Sinfdoshingiz guruh chatiga sizning kulgili rasmingizni ruxsatsiz qo'ydi. Eng to'g'ri qadam qaysi?
+?? Одноклассник без разрешения выложил вашу смешную фотографию в групповой чат. Самый правильный шаг?
++ Uni o'chirishni so'rash | Попросить удалить её
+- Javoban uning ham rasmini ko'proq odamga tarqatib, qasos olish | В ответ разослать его фото ещё большему числу людей, чтобы отомстить
+- Chatdan butunlay chiqib ketish va hech kimga aytmaslik | Выйти из чата и никому не говорить
+- Rasmni yana ulashish | Переслать фото ещё раз
+? Robot-changyutgich xonani avtomatik tozalaydi. Bu nimaga misol?
+?? Робот-пылесос сам убирает комнату. Пример чего это?
++ Avtomatlashtirish | Автоматизации
+- Qo'lda bajariladigan ish | Ручного труда
+- Qog'oz hujjat aylanishi va arxiv | Бумажного документооборота и архива
+- Kiberbulling | Кибербуллинга
+? Qaysi qurilma ma'lumotni simsiz, yaqin masofada (bir necha metr) uzatadi?
+?? Какое устройство передаёт данные без проводов на близкое расстояние (несколько метров)?
++ Bluetooth quloqchin | Bluetooth-наушники
+- HDMI kabeli | Кабель HDMI
+- USB kabelli sichqoncha va uning simi | Проводная USB-мышь и её кабель
+- Ethernet kabeli | Кабель Ethernet
+
+# 8 | g8-blok-24 | 8-sinf CS · Blok 24 — O'rta | 8 класс CS · Блок 24 — Средний | 40
+? Win + Tab birikmasi Windows da nima qiladi?
+?? Что делает Win + Tab в Windows?
++ Barcha ochiq oynalarni ko'rsatadi | Показывает все открытые окна
+- Kompyuterni uyqu rejimiga o'tkazib, ekranni butunlay o'chiradi | Переводит компьютер в спящий режим и гасит экран
+- Tab belgisini qo'yadi | Вставляет символ табуляции
+- Tilni almashtiradi | Переключает язык
+? Win + → (o'ng strelka) faol oynani qayerga joylaydi?
+?? Куда Win + → (стрелка вправо) помещает активное окно?
++ Ekranning o'ng yarmiga | В правую половину экрана
+- Ikkinchi monitorga ko'chirib, uni to'liq ekranga yoyadi | Переносит на второй монитор и разворачивает
+- Vazifalar paneliga | На панель задач
+- Savatga | В Корзину
+? Hujjatda Ctrl + Home birikmasi nima qiladi?
+?? Что делает Ctrl + Home в документе?
++ Kursorni hujjat boshiga o'tkazadi | Переносит курсор в начало документа
+- Hujjatni bosh sahifa sifatida saqlab, brauzerda ochadi | Сохраняет документ как домашнюю страницу и открывает в браузере
+- Barcha matnni o'chiradi | Удаляет весь текст
+- Shriftni kattalashtiradi | Увеличивает шрифт
+? Win + Print Screen bosilganda skrinshot odatda qayerga saqlanadi?
+?? Куда обычно сохраняется скриншот после Win + Print Screen?
++ Rasmlar → Skrinshotlar papkasiga | В папку Изображения → Снимки экрана
+- To'g'ridan-to'g'ri printerga yuborilib, qog'ozga chop etiladi | Сразу отправляется на принтер и печатается
+- Savatga | В Корзину
+- Hech qayerga | Никуда
+? Qaysi fayl turi jadval ma'lumotlarini oddiy matn ko'rinishida, vergul bilan ajratib saqlaydi?
+?? Какой тип файла хранит табличные данные простым текстом через запятую?
++ .csv
+- .mp4
+- .exe
+- .gif
+? ".html" kengaytmali faylni qaysi dastur odatda ochadi?
+?? Какая программа обычно открывает файл с расширением «.html»?
++ Brauzer | Браузер
+- Kalkulyator | Калькулятор
+- Ovoz yozish dasturi | Диктофон
+- Paint 3D va unga o'xshash 3D modellashtirish dasturlari | Paint 3D и похожие программы 3D-моделирования
+? Kompyuter "Bu kompyuter" oynasida C: diskda "35 GB bo'sh, 120 GB dan" deb ko'rsatyapti. Diskning qancha qismi band?
+?? В «Этом компьютере» диск C: показывает «35 ГБ свободно из 120 ГБ». Сколько занято?
++ 85 GB | 85 ГБ
+- 35 GB | 35 ГБ
+- 155 GB | 155 ГБ
+- 120 GB | 120 ГБ
+? LAN tarmog'iga misol qaysi?
+?? Что является примером сети LAN?
++ Maktab kompyuter xonasidagi tarmoq | Сеть компьютерного класса в школе
+- Qit'alarni bog'laydigan butun dunyo internet tarmog'i | Всемирная сеть интернет, соединяющая континенты
+- Sun'iy yo'ldosh | Спутник
+- Telefon zaryadlovchisi | Зарядка для телефона
+? Wi-Fi o'rniga kabel (Ethernet) bilan ulanishning afzalligi qaysi?
+?? В чём преимущество подключения кабелем (Ethernet) вместо Wi-Fi?
++ Barqarorroq va odatda tezroq | Стабильнее и обычно быстрее
+- Kabel bilan ulanganda kompyuter umuman elektr iste'mol qilmaydi | При кабельном подключении компьютер вообще не потребляет электричество
+- Kabel kerak emas | Кабель не нужен
+- Viruslar tarqalmaydi | Вирусы не распространяются
+? "ping google.com" buyrug'i nima uchun ishlatiladi?
+?? Для чего используется команда «ping google.com»?
++ Saytgacha aloqa borligini tekshirish uchun | Проверить, есть ли связь с сайтом
+- Google saytidagi barcha rasmlarni kompyuterga yuklab olish uchun | Скачать все изображения с сайта Google
+- Parolni tiklash uchun | Восстановить пароль
+- Brauzerni o'chirish uchun | Удалить браузер
+? "mail.google.com" manzilida "mail" qismi nima?
+?? Чем является часть «mail» в адресе «mail.google.com»?
++ Subdomen | Поддомен
+- Protokol | Протокол
+- Fayl kengaytmasi va papka nomi | Расширение файла и имя папки
+- Parol | Пароль
+? Xatni 3 kishiga "Kimga", 2 kishiga "CC", 1 kishiga "BCC" orqali yubordingiz. Xatni jami necha kishi oladi?
+?? Вы отправили письмо: 3 людям в «Кому», 2 в «Копия», 1 в «Скрытая копия». Сколько человек получат письмо?
++ 6
+- 5
+- 3
+- 1
+? Ijtimoiy tarmoqdagi o'yin ilovasi telefoningizdagi SMS va kontaktlarni o'qishga ruxsat so'rayapti. Bu nimadan dalolat beradi?
+?? Игровое приложение в соцсети просит доступ к вашим SMS и контактам. О чём это говорит?
++ Ortiqcha ruxsat — xavfli bo'lishi mumkin | Лишние разрешения — может быть опасно
+- O'yin yaxshi ishlashi uchun bu ruxsatlar har doim majburiy va xavfsiz | Эти разрешения всегда обязательны и безопасны для работы игры
+- Telefon tezlashadi | Телефон ускорится
+- Hech narsa | Ничего
+? Bluetooth'ni doim "hammaga ko'rinadigan" rejimda qoldirish nima uchun xavfli?
+?? Почему опасно всегда оставлять Bluetooth в режиме «видим для всех»?
++ Begona qurilmalar ulanishga urinishi mumkin | Чужие устройства могут пытаться подключиться
+- Telefon batareyasi zaryadlanmay qoladi va butunlay ishdan chiqadi | Батарея телефона перестанет заряжаться и выйдет из строя
+- Ekran sinadi | Разобьётся экран
+- Internet tezlashadi | Ускорится интернет
+? Kompyuter yangilanish (Update) so'rayapti, lekin siz muhim ish bilan bandsiz. Eng to'g'ri yo'l qaysi?
+?? Компьютер просит обновиться, но вы заняты важной работой. Какой путь правильнее всего?
++ Ishni saqlab, qulay vaqtda yangilash | Сохранить работу и обновиться в удобное время
+- Yangilanishlarni butunlay o'chirib qo'yish, chunki ular faqat vaqt oladi va foydasiz | Навсегда отключить обновления — они только отнимают время и бесполезны
+- Kompyuterni tokdan uzish | Выдернуть компьютер из розетки
+- Antivirusni o'chirish | Выключить антивирус
+? Algoritm: a = 3 → b = 4 → a = b → b = a → Output a, b. Ekranga nima chiqadi?
+?? Алгоритм: a = 3 → b = 4 → a = b → b = a → Output a, b. Что будет выведено?
++ 4 4
+- 4 3
+- 3 4
+- 3 3
+? Algoritm: t = 0 → For i = 2 dan 6 gacha (qadam 2): t = t + i → Output t. Natija?
+?? Алгоритм: t = 0 → For i = 2 до 6 (шаг 2): t = t + i → Output t. Результат?
++ 12
+- 20
+- 6
+- 8
+? Algoritm: s = 0 → For i = 1 dan 4 gacha: s = s + i * i → Output s. Natija?
+?? Алгоритм: s = 0 → For i = 1 до 4: s = s + i * i → Output s. Результат?
++ 30
+- 10
+- 16
+- 100
+? ToInteger("25") + 5 ifodasi nimaga teng?
+?? Чему равно выражение ToInteger("25") + 5?
++ 30
+- "255"
+- 255
+- 20
+? ToString(7) & "7" ifodasi nimaga teng?
+?? Чему равно выражение ToString(7) & "7"?
++ "77"
+- 14
+- "14"
+- 49
+? Random(10) Flowgorithm da qanday son qaytaradi?
+?? Какое число возвращает Random(10) во Flowgorithm?
++ 0 dan 9 gacha tasodifiy butun son | Случайное целое от 0 до 9
+- Har doim 10 sonini, chunki qavs ichidagi son o'zi qaytariladi | Всегда 10, потому что возвращается само число в скобках
+- 1 dan 100 gacha | От 1 до 100
+- Faqat kasr son | Только дробное
+? Google Sheets da B1 katagiga =A1*2 yozildi, A1 = 15. B1 da nima ko'rinadi?
+?? В ячейку B1 Google Sheets записали =A1*2, A1 = 15. Что будет в B1?
++ 30
+- 17
+- A1*2
+- 152
+? Google Docs dagi "Taklif qilish" (Suggesting) rejimi nima uchun kerak?
+?? Для чего нужен режим «Советовать» (Suggesting) в Google Docs?
++ O'zgarishni taklif qilish, egasi qabul qiladi | Предлагать правки, владелец их принимает
+- Hujjatni hech kim o'zgartira olmaydigan qilib butunlay qulflash uchun | Полностью заблокировать документ от любых изменений
+- Hujjatni o'chirish uchun | Удалить документ
+- Matnni tarjima qilish uchun | Перевести текст
+? Google Forms da "Bir nechta javobdan bittasini tanlash" savol turi qanday ataladi?
+?? Как называется тип вопроса «выбрать один из нескольких ответов» в Google Forms?
++ Multiple choice | Multiple choice (один из списка)
+- Paragraph (uzun matnli javob yozish uchun maydon) | Paragraph (поле для длинного текстового ответа)
+- File upload | Загрузка файла
+- Date | Дата
+? Git da ikki branchni birlashtirish buyrug'i qaysi?
+?? Какой командой Git объединяют две ветки?
++ git merge
+- git clone
+- git init
+- git remote remove
+? "git pull" buyrug'i nima qiladi?
+?? Что делает команда «git pull»?
++ Masofaviy repodagi o'zgarishlarni olib, birlashtiradi | Забирает изменения из удалённого репозитория и объединяет
+- Lokal commitlarni masofaviy repoga yuboradi va ularni u yerdan butunlay o'chiradi | Отправляет локальные коммиты в удалённый репозиторий и удаляет их там
+- Yangi repo yaratadi | Создаёт новый репозиторий
+- Faylni o'chiradi | Удаляет файл
+? Public (ochiq) va Private (yopiq) GitHub repositoriylarining farqi nima?
+?? Чем отличаются публичный (Public) и приватный (Private) репозитории GitHub?
++ Public ni hamma ko'radi, Private ni faqat ruxsat berilganlar | Public видят все, Private — только те, кому дан доступ
+- Private repolarda kod yozib bo'lmaydi, ular faqat rasm va hujjatlarni saqlash uchun mo'ljallangan | В Private нельзя писать код, они только для хранения картинок и документов
+- Farqi yo'q | Разницы нет
+- Public faqat pullik | Public только платный
+? Ma'lumotlar tahlilchisi (Data analyst) ko'pincha qaysi vositalardan foydalanadi?
+?? Какими инструментами часто пользуется аналитик данных (Data analyst)?
++ Excel/Sheets, SQL va Python | Excel/Sheets, SQL и Python
+- Faqat bo'yoq, mo'yqalam va chizmachilik asboblari | Только краски, кисти и чертёжные инструменты
+- Faqat payvandlash apparati | Только сварочный аппарат
+- Mikroskop | Микроскоп
+? QA (sifat nazorati) mutaxassisi topgan xato haqidagi hisobot odatda qanday ataladi?
+?? Как обычно называется отчёт об ошибке, найденной QA-специалистом?
++ Bug report
+- Deploy
+- Commit message history
+- Logo
+? Onlayn darsda ekraningizni boshqalarga ko'rsatish funksiyasi qanday ataladi?
+?? Как называется функция показа своего экрана другим на онлайн-уроке?
++ Screen sharing (ekranni ulashish) | Screen sharing (демонстрация экрана)
+- Mute (mikrofonni o'chirish va ovozsiz qoldirish) | Mute (выключение микрофона и звука в конференции)
+- Chat | Чат
+- Logout | Выход

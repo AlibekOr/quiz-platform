@@ -1,0 +1,371 @@
+# 8 | g8-blok-27 | 8-sinf CS · Blok 27 — O'rta + Qiyin | 8 класс CS · Блок 27 — Средний + Сложный | 40
+? 1 TB disk necha 4 GB lik filmni sig'diradi? (1 TB = 1024 GB)
+?? Сколько фильмов по 4 ГБ поместится на диск 1 ТБ? (1 ТБ = 1024 ГБ)
++ 256
+- 250
+- 1024
+- 4096
+? Rasm 1920 × 1080 piksel. Unda jami taxminan nechta piksel bor?
+?? Изображение 1920 × 1080 пикселей. Сколько примерно всего пикселей?
++ Taxminan 2 million | Примерно 2 миллиона
+- Taxminan 3000 | Примерно 3000
+- Taxminan 20 ming | Примерно 20 тысяч
+- Taxminan 200 million | Примерно 200 миллионов
+? Bir pikselning rangi 3 bayt bilan saqlansa, 100 × 100 pikselli siqilmagan rasm necha bayt bo'ladi?
+?? Если цвет пикселя хранится в 3 байтах, сколько байт займёт несжатое изображение 100 × 100?
++ 30 000
+- 10 000
+- 300
+- 3 000 000
+? Kompyuter sekin ishlay boshladi. Vazifalar dispetcherida bitta noma'lum dastur protsessorni 95% band qilib turibdi. Eng to'g'ri birinchi qadam qaysi?
+?? Компьютер начал тормозить. В диспетчере задач неизвестная программа грузит процессор на 95%. Какой первый шаг самый правильный?
++ Jarayonni to'xtatib, antivirus bilan tekshirish | Завершить процесс и проверить антивирусом
+- Monitor kabelini almashtirib, klaviaturani boshqa portga ulab ko'rish | Заменить кабель монитора и переподключить клавиатуру в другой порт
+- Ekran fonini o'zgartirish | Сменить фон экрана
+- Internetni tezlashtirish | Ускорить интернет
+? Ikki fayl: "hisobot.docx" (2 MB) va "hisobot.zip" (800 KB) — ikkinchisi birinchisining arxivi. Arxivlash hajmni taxminan necha foizga kamaytirgan? (1 MB = 1000 KB deb oling)
+?? Два файла: «hisobot.docx» (2 МБ) и «hisobot.zip» (800 КБ) — архив первого. Примерно на сколько процентов архив уменьшил размер? (считайте 1 МБ = 1000 КБ)
++ 60%
+- 40%
+- 80%
+- 25%
+? 50 Mbit/s tezlikda 1,5 GB fayl taxminan qancha vaqtda yuklanadi? (1 GB ≈ 1000 MB, 1 bayt = 8 bit)
+?? Примерно за сколько скачается файл 1,5 ГБ при 50 Мбит/с? (1 ГБ ≈ 1000 МБ, 1 байт = 8 бит)
++ 4 daqiqa | 4 минуты
+- 30 soniya | 30 секунд
+- 30 daqiqa | 30 минут
+- 2 soat | 2 часа
+? Brauzerda "ERR_NAME_NOT_RESOLVED" xatosi chiqdi. Bu ko'pincha nimani bildiradi?
+?? В браузере появилась ошибка «ERR_NAME_NOT_RESOLVED». Что это чаще всего значит?
++ Domen nomi IP-manzilga aylanmadi (DNS) | Доменное имя не преобразовалось в IP (DNS)
+- Kompyuterning qattiq diski to'lib qolgan va uni darhol almashtirish kerak | Жёсткий диск переполнен, его нужно срочно заменить
+- Parol noto'g'ri | Неверный пароль
+- Sahifa juda chiroyli | Страница слишком красивая
+? Server javobi "500 Internal Server Error" bo'lsa, xato asosan qayerda?
+?? Если сервер ответил «500 Internal Server Error», где в основном ошибка?
++ Serverning o'zida | На самом сервере
+- Foydalanuvchining klaviaturasida va sichqonchasining sozlamalarida | В клавиатуре пользователя и настройках мыши
+- Monitor kabelida | В кабеле монитора
+- Elektron pochtada | В электронной почте
+? Xakerlar ko'plab saytlardan o'g'irlangan login-parollarni boshqa saytlarda sinab ko'rishadi. Bunga qarshi eng samarali chora qaysi?
+?? Хакеры пробуют украденные с одних сайтов пары логин-пароль на других сайтах. Какая мера против этого самая эффективная?
++ Har saytga alohida parol va 2FA | Отдельный пароль для каждого сайта и 2FA
+- Bitta kuchli parolni yodlab olib, uni barcha saytlarda bir xil ishlatish | Запомнить один сильный пароль и использовать его на всех сайтах
+- Parolni har kuni bir harfga o'zgartirish | Каждый день менять в пароле одну букву
+- Hech narsa qilmaslik | Ничего не делать
+? "Yuqori sifatli bepul kino" saytidan "player_update.exe" faylini yuklash taklif qilindi. Xavf darajasi qanday?
+?? Сайт «бесплатного кино в HD» предлагает скачать «player_update.exe». Какова степень риска?
++ Yuqori: bu zararli dastur bo'lishi mumkin | Высокая: это может быть вредонос
+- Xavf yo'q, chunki .exe fayllar hech qachon zarar keltirmaydi va doim tekshirilgan | Риска нет: .exe-файлы никогда не вредят и всегда проверены
+- Faqat Mac kompyuterlar uchun xavfli | Опасно только для Mac
+- Xavf faqat kechasi bo'ladi | Опасно только ночью
+? Algoritm: a = 1 → b = 1 → For i = 1 dan 5 gacha: c = a + b, a = b, b = c → Output b. Natija?
+?? Алгоритм: a = 1 → b = 1 → For i = 1 до 5: c = a + b, a = b, b = c → Output b. Результат?
++ 13
+- 8
+- 21
+- 5
+// ok
+? Algoritm: n = 1234 → s = 0 → While (n > 0): s = s + n % 10, n = n / 10 (butun qism) → Output s. Natija?
+?? Алгоритм: n = 1234 → s = 0 → While (n > 0): s = s + n % 10, n = n / 10 (целая часть) → Output s. Результат?
++ 10
+- 1234
+- 4321
+- 24
+// ok
+? Algoritm: n = 1234 → r = 0 → While (n > 0): r = r * 10 + n % 10, n = n / 10 (butun qism) → Output r. Natija?
+?? Алгоритм: n = 1234 → r = 0 → While (n > 0): r = r * 10 + n % 10, n = n / 10 (целая часть) → Output r. Результат?
++ 4321
+- 1234
+- 10
+- 4123
+? Algoritm: k = 0 → For i = 1 dan 10 gacha: If (i % 2 == 0 AND i % 3 == 0) k = k + 1 → Output k. Natija?
+?? Алгоритм: k = 0 → For i = 1 до 10: If (i % 2 == 0 AND i % 3 == 0) k = k + 1 → Output k. Результат?
++ 1
+- 5
+- 8
+- 3
+// ok
+? Algoritm: k = 0 → For i = 1 dan 10 gacha: If (i % 2 == 0 OR i % 3 == 0) k = k + 1 → Output k. Natija?
+?? Алгоритм: k = 0 → For i = 1 до 10: If (i % 2 == 0 OR i % 3 == 0) k = k + 1 → Output k. Результат?
++ 7
+- 8
+- 1
+- 5
+? Algoritm: harorat = 38 → If (harorat >= 37) Output "Isitma", aks holda Output "Sog'lom". Natija?
+?? Алгоритм: harorat = 38 → If (harorat >= 37) Output "Isitma", иначе Output "Sog'lom". Результат?
++ Isitma | Isitma
+- Sog'lom | Sog'lom
+- 38 | 38
+- Isitma Sog'lom | Isitma Sog'lom
+? Ichma-ich sikl: For i = 1 dan 3 gacha: For j = 1 dan 4 gacha: Output "*". Jami nechta yulduzcha chiqadi?
+?? Вложенный цикл: For i = 1 до 3: For j = 1 до 4: Output "*". Сколько всего звёздочек?
++ 12
+- 7
+- 16
+- 34
+? Sikl: i = 10 → While (i != 0): i = i - 3. Bu sikl qanday tugaydi?
+?? Цикл: i = 10 → While (i != 0): i = i - 3. Как завершится этот цикл?
++ Hech qachon: i nolga teng bo'lmaydi | Никогда: i не станет равным нулю
+- 4 qadamdan keyin to'xtaydi va i = 0 bo'ladi | Остановится через 4 шага, и i станет 0
+- Bir qadamda | За один шаг
+- Darhol xato | Сразу ошибка
+? Algoritm: ism = "Lola" → Output Len(ism) * 2. Natija?
+?? Алгоритм: ism = "Lola" → Output Len(ism) * 2. Результат?
++ 8
+- LolaLola
+- 4
+- 2
+// ok
+? Talaba baholash: davomat = 10, uy = 15, amaliy = 25, test = 22 (maks 100). Foiz va baho (>= 86 a'lo, >= 71 yaxshi, >= 56 qoniqarli)?
+?? Оценивание: посещаемость = 10, ДЗ = 15, практика = 25, тест = 22 (макс 100). Процент и оценка (>= 86 отл., >= 71 хор., >= 56 удовл.)?
++ 72% — yaxshi | 72% — хорошо
+- 72% — qoniqarli | 72% — удовлетворительно
+- 62% — qoniqarli | 62% — удовлетворительно
+- 86% — a'lo | 86% — отлично
+? Mini bankomat: balans = 100 000. Operatsiyalar: yechish 30 000, yechish 80 000 (rad etildi), kiritish 20 000. Oxirgi balans?
+?? Мини-банкомат: баланс 100 000. Операции: снять 30 000, снять 80 000 (отказ), внести 20 000. Итоговый баланс?
++ 90 000
+- 10 000
+- 70 000
+- 110 000
+? Login tizimida 3 ta urinish bor. Foydalanuvchi: 1-xato, 2-to'g'ri. Necha urinish sarflandi va natija qanday?
+?? В системе входа 3 попытки. Пользователь: 1-я неверная, 2-я верная. Сколько попыток потрачено и каков итог?
++ 2 ta, tizimga kirdi | 2, вошёл в систему
+- 3 ta, tizim bloklandi | 3, система заблокирована
+- 1 ta, kirdi | 1, вошёл
+- 2 ta, bloklandi | 2, заблокирован
+? Google Sheets: A1 = 50, B1 = =A1*20% . B1 da qanday qiymat bo'ladi?
+?? Google Sheets: A1 = 50, B1 = =A1*20%. Какое значение будет в B1?
++ 10
+- 70
+- 1000
+- 30
+? Google Sheets: =IF(A1>=60; "O'tdi"; "Yiqildi"), A1 = 58. Natija?
+?? Google Sheets: =IF(A1>=60; "O'tdi"; "Yiqildi"), A1 = 58. Результат?
++ Yiqildi | Yiqildi
+- O'tdi | O'tdi
+- 58 | 58
+- O'tdi Yiqildi | O'tdi Yiqildi
+? Git: siz faylni o'zgartirib "git add" qildingiz, lekin commit qilmadingiz. "git status" faylni qanday holatda ko'rsatadi?
+?? Git: вы изменили файл и сделали «git add», но не закоммитили. В каком состоянии «git status» покажет файл?
++ Commitga tayyor (staged) | Готов к коммиту (staged)
+- GitHub ga yuborilgan va boshqa jamoadoshlar uni allaqachon yuklab olgan | Отправлен на GitHub, и коллеги уже его скачали
+- O'chirilgan | Удалён
+- Kuzatilmaydigan | Неотслеживаемый
+? Git'da "git push" xato berdi: "rejected — fetch first". Nima qilish kerak?
+?? Git: «git push» выдал ошибку «rejected — fetch first». Что нужно сделать?
++ Avval git pull, keyin git push | Сначала git pull, затем git push
+- Repositoriyni butunlay o'chirib, uni noldan qaytadan yaratish va hammasini qayta yozish | Удалить репозиторий и создать заново, переписав всё
+- Kompyuterni almashtirish | Сменить компьютер
+- git init qilish | Сделать git init
+? .gitignore faylida "*.log" qatori bor. Bu nimani bildiradi?
+?? В .gitignore есть строка «*.log». Что это значит?
++ .log fayllar Git'da kuzatilmaydi | Файлы .log не отслеживаются Git
+- Faqat .log kengaytmali fayllar GitHub ga yuboriladi, qolganlari esa o'chiriladi | Только .log-файлы отправляются на GitHub, остальные удаляются
+- Barcha fayllar o'chadi | Все файлы удалятся
+- Log fayllar shifrlanadi | Лог-файлы шифруются
+? Sun'iy intellekt chatboti noto'g'ri faktni ishonch bilan aytdi. Bu hodisa qanday ataladi?
+?? ИИ-чатбот уверенно сообщил неверный факт. Как называется это явление?
++ Gallyutsinatsiya | Галлюцинация
+- Kompilyatsiya va dasturni bajariladigan faylga aylantirish | Компиляция и преобразование программы в исполняемый файл
+- Defragmentatsiya | Дефрагментация
+- Formatlash | Форматирование
+? Bank mobil ilovasiga o'tgach, mijozlar soni 2 baravar oshdi, lekin xodimlar soni o'zgarmadi. Bu raqamli transformatsiyaning qaysi afzalligini ko'rsatadi?
+?? После перехода в мобильное приложение клиентов у банка стало вдвое больше, а сотрудников столько же. Какое преимущество цифровой трансформации это показывает?
++ Samaradorlik oshishi | Рост эффективности
+- Qog'oz sarfining keskin ortishi va arxivning kengayishi | Резкий рост расхода бумаги и расширение архива
+- Xavfsizlikning pasayishi | Снижение безопасности
+- Navbatlarning uzayishi | Удлинение очередей
+
+? Algoritm: a = 2 → b = 3 → c = a ^ b + b ^ a → Output c. Natija?
+?? Алгоритм: a = 2 → b = 3 → c = a ^ b + b ^ a → Output c. Результат?
++ 17
+- 12
+- 13
+- 36
+
+# 8 | g8-blok-28 | 8-sinf CS · Blok 28 — Qiyin | 8 класс CS · Блок 28 — Сложный | 40
+? Fleshka 32 GB. Unga 3,5 GB lik 8 ta film yozildi. Qolgan joyga 450 MB lik qo'shiqlar albomidan nechtasi to'liq sig'adi? (1 GB = 1024 MB)
+?? Флешка 32 ГБ. На неё записали 8 фильмов по 3,5 ГБ. Сколько альбомов по 450 МБ поместится целиком в остаток? (1 ГБ = 1024 МБ)
++ 9
+- 8
+- 4
+- 10
+? Monitor 60 Hz chastotada ishlaydi. Bu nimani bildiradi?
+?? Монитор работает на частоте 60 Гц. Что это значит?
++ Tasvir soniyasiga 60 marta yangilanadi | Изображение обновляется 60 раз в секунду
+- Monitor 60 vatt elektr iste'mol qilib, 60 daqiqa ishlay oladi | Монитор потребляет 60 Вт и может работать 60 минут
+- Ekran diagonali 60 dyuym | Диагональ экрана 60 дюймов
+- 60 ta rangni ko'rsatadi | Показывает 60 цветов
+? Kompyuterda 8 GB RAM. Ochiq dasturlar 7,6 GB ishlatyapti va yana katta dastur ochildi. Nima bo'lishi ehtimoli yuqori?
+?? В компьютере 8 ГБ ОЗУ. Открытые программы занимают 7,6 ГБ, и открыли ещё большую программу. Что вероятнее всего?
++ Kompyuter sekinlashadi | Компьютер замедлится
+- RAM hajmi avtomatik 16 GB ga ko'payib, hammasi tezlashadi | Объём ОЗУ автоматически вырастет до 16 ГБ, и всё ускорится
+- Monitor o'chadi | Выключится монитор
+- Fayllar Savatga tushadi | Файлы попадут в Корзину
+? Videokartaning o'z xotirasi (VRAM) asosan nima uchun kerak?
+?? Для чего в основном нужна собственная память видеокарты (VRAM)?
++ Tasvir va teksturalarni saqlash uchun | Для хранения изображений и текстур
+- Hujjatlarni doimiy saqlash va kompyuter o'chganda ham ularni yo'qotmaslik uchun | Для постоянного хранения документов, чтобы не терять их при выключении
+- Internetni tezlashtirish uchun | Для ускорения интернета
+- Parollarni saqlash uchun | Для хранения паролей
+? Ikki fayl bir xil nomli, lekin biri "Rasm.PNG", ikkinchisi "rasm.png". Windows ularni bitta papkada saqlay oladimi?
+?? Два файла: «Rasm.PNG» и «rasm.png». Может ли Windows хранить их в одной папке?
++ Yo'q, Windows nomlarda katta-kichik harfni farqlamaydi | Нет, Windows не различает регистр в именах
+- Ha, chunki katta va kichik harflar har doim turli fayl nomlarini bildiradi | Да, ведь заглавные и строчные буквы всегда дают разные имена
+- Faqat fleshkada | Только на флешке
+- Faqat kechasi | Только ночью
+? Kompyuter IP-manzili 192.168.1.15, router 192.168.1.1. Bu manzillar qanday tarmoqqa xos?
+?? IP компьютера 192.168.1.15, роутера 192.168.1.1. Для какой сети характерны такие адреса?
++ Lokal (uy yoki maktab) tarmog'iga | Локальной (домашней или школьной) сети
+- Butun dunyo bo'ylab yagona bo'lgan davlat serverlari tarmog'iga | Единой всемирной сети государственных серверов
+- Faqat sun'iy yo'ldoshlarga | Только спутникам
+- Telefon raqamlariga | Телефонным номерам
+? HTTP so'rovi javobi "301 Moved Permanently" bo'lsa, brauzer nima qiladi?
+?? Что сделает браузер, если на HTTP-запрос пришёл ответ «301 Moved Permanently»?
++ Yangi manzilga o'tadi | Перейдёт по новому адресу
+- Kompyuterni o'chirib, sahifani printerga chop etish uchun yuboradi | Выключит компьютер и отправит страницу на печать
+- Sahifani o'chiradi | Удалит страницу
+- Parol so'raydi | Запросит пароль
+? Brauzer kesh (cache) ni tozalaganingizdan keyin ko'p saytlar birinchi marta sekinroq ochildi. Nima uchun?
+?? После очистки кеша браузера многие сайты при первом открытии загружаются медленнее. Почему?
++ Fayllar qaytadan yuklanmoqda | Файлы загружаются заново
+- Internet provayderi sizni jazolab, tezlikni ataylab kamaytirgan | Провайдер наказал вас и специально снизил скорость
+- Brauzer buzildi | Браузер сломался
+- Kompyuterda virus bor | На компьютере вирус
+? Saytga parolingizni kiritdingiz, lekin manzil satrida "http://" (s siz) turibdi va jamoat Wi-Fi'dasiz. Xavf nimada?
+?? Вы ввели пароль на сайте, в адресе «http://» (без s), и вы в публичном Wi-Fi. В чём риск?
++ Parol ochiq uzatilib, ushlanishi mumkin | Пароль передаётся открыто и может быть перехвачен
+- Xavf yo'q, chunki jamoat Wi-Fi tarmoqlari har doim shifrlangan va himoyalangan bo'ladi | Риска нет: публичный Wi-Fi всегда зашифрован и защищён
+- Sayt sekin ochiladi | Сайт медленно откроется
+- Brauzer yopiladi | Браузер закроется
+? "Brute force" hujumi nima?
+?? Что такое атака «brute force»?
++ Barcha parol variantlarini ketma-ket sinash | Перебор всех вариантов пароля
+- Kompyuterni bolg'a bilan sindirib, ichidagi qattiq diskni o'g'irlab ketish | Разбить компьютер молотком и украсть жёсткий диск
+- Antivirusni yangilash | Обновление антивируса
+- Fayllarni arxivlash | Архивация файлов
+? Faqat raqamlardan iborat 6 xonali parol uchun nechta variant bor?
+?? Сколько вариантов у 6-значного пароля только из цифр?
++ 1 000 000 | 1 000 000
+- 60 | 60
+- 100 000 | 100 000
+- 999 999 999 | 999 999 999
+? Algoritm: a = 12 → b = 18 → While (b != 0): t = b, b = a % b, a = t → Output a. Natija?
+?? Алгоритм: a = 12 → b = 18 → While (b != 0): t = b, b = a % b, a = t → Output a. Результат?
++ 6
+- 12
+- 36
+- 3
+// ok
+? Algoritm: n = 7 → tub = True → For i = 2 dan n - 1 gacha: If (n % i == 0) tub = False → Output tub. Natija?
+?? Алгоритм: n = 7 → tub = True → For i = 2 до n - 1: If (n % i == 0) tub = False → Output tub. Результат?
++ True
+- False
+- 7
+- 0
+? Algoritm: f = 1 → For i = 1 dan 5 gacha: f = f * i → Output f. Natija?
+?? Алгоритм: f = 1 → For i = 1 до 5: f = f * i → Output f. Результат?
++ 120
+- 15
+- 25
+- 720
+? Algoritm: s = "" → For i = 1 dan 3 gacha: s = s & ToString(i) → Output s. Natija?
+?? Алгоритм: s = "" → For i = 1 до 3: s = s & ToString(i) → Output s. Результат?
++ 123
+- 6
+- 321
+- 1
+? Algoritm: x = 5 → y = 10 → x = x + y → y = x - y → x = x - y → Output x, y. Natija?
+?? Алгоритм: x = 5 → y = 10 → x = x + y → y = x - y → x = x - y → Output x, y. Результат?
++ 10 5
+- 5 10
+- 15 5
+- 15 10
+? Algoritm: i = 0 → Do: i = i + 4 → While (i < 10) → Output i. Natija?
+?? Алгоритм: i = 0 → Do: i = i + 4 → While (i < 10) → Output i. Результат?
++ 12
+- 8
+- 10
+- 4
+// ok
+? Algoritm: i = 50 → Do: Output i, i = i + 1 → While (i < 10). Necha marta Output bajariladi?
+?? Алгоритм: i = 50 → Do: Output i, i = i + 1 → While (i < 10). Сколько раз выполнится Output?
++ 1
+- 0
+- 10
+- 40
+? Ball tekshiruvi: If (ball < 0 OR ball > 100) Output "Xato". Qaysi ball "Xato" chiqarmaydi?
+?? Проверка балла: If (ball < 0 OR ball > 100) Output "Xato". Какой балл НЕ выведет «Xato»?
++ 100
+- 101
+- -1
+- 150
+? Bankomat sharti: If (summa > 0 AND summa <= balans AND summa % 1000 == 0). balans = 50 000. Qaysi summa qabul qilinadi?
+?? Условие банкомата: If (summa > 0 AND summa <= balans AND summa % 1000 == 0). balans = 50 000. Какая сумма будет принята?
++ 49 000
+- 50 500
+- 0
+- 51 000
+// ok
+? Login: If (login == "admin" AND parol == "Q1w2!"). Foydalanuvchi login = "Admin", parol = "Q1w2!" kiritdi. Natija?
+?? Вход: If (login == "admin" AND parol == "Q1w2!"). Пользователь ввёл login = "Admin", parol = "Q1w2!". Результат?
++ Kira olmaydi: "Admin" ≠ "admin" | Не войдёт: «Admin» ≠ «admin»
+- Kiradi, chunki matnlarni taqqoslashda katta-kichik harf hech qachon ahamiyatga ega emas | Войдёт, ведь при сравнении строк регистр никогда не важен
+- Dastur xato beradi | Программа выдаст ошибку
+- Tizim bloklanadi | Система заблокируется
+? Kalkulyatorda "%" amali a % b ni hisoblaydi. a = 25, b = 7 bo'lsa natija?
+?? В калькуляторе операция «%» вычисляет a % b. Результат при a = 25, b = 7?
++ 4
+- 3
+- 3.57
+- 175
+? Google Sheets: A1:A4 da 10, 20, 30, 40. =SUM(A1:A4)/COUNT(A1:A4) nima beradi?
+?? Google Sheets: в A1:A4 значения 10, 20, 30, 40. Что даст =SUM(A1:A4)/COUNT(A1:A4)?
++ 25
+- 100
+- 4
+- 40
+? Bulutdagi hujjat 3 kishi bilan "Editor" huquqida ulashilgan. Ulardan biri matnni o'chirib yubordi. Eng tez tiklash usuli qaysi?
+?? Облачный документ открыт трём людям с правом «Editor». Один из них удалил текст. Самый быстрый способ восстановить?
++ Versiyalar tarixidan oldingi versiyani tiklash | Восстановить прошлую версию из истории версий
+- Hujjatni qaytadan noldan yozib chiqish va barcha jamoadoshlarni loyihadan chiqarish | Переписать документ с нуля и исключить всех из проекта
+- Kompyuterni qayta yoqish | Перезагрузить компьютер
+- Brauzerni o'chirish | Удалить браузер
+? Ikki dasturchi bir faylning turli qatorlarini o'zgartirib, ketma-ket push qildi. Git odatda nima qiladi?
+?? Два разработчика изменили разные строки одного файла и по очереди сделали push. Что обычно сделает Git?
++ Avtomatik birlashtiradi | Объединит автоматически
+- Har doim konflikt chiqarib, ikkala o'zgarishni ham butunlay o'chirib tashlaydi | Всегда выдаст конфликт и удалит оба изменения
+- Repositoriyni yopadi | Закроет репозиторий
+- Faylni ikkiga bo'ladi | Разделит файл на два
+? "git checkout main" buyrug'i nima qiladi?
+?? Что делает команда «git checkout main»?
++ main branchga o'tadi | Переключает на ветку main
+- main branchni butunlay o'chirib, barcha commitlarni yo'q qiladi | Удаляет ветку main и уничтожает все коммиты
+- Yangi repo yaratadi | Создаёт новый репозиторий
+- Fayllarni GitHub ga yuboradi | Отправляет файлы на GitHub
+? Fishing xatida havola "https://my-gov.uz.login-check.ru" ko'rinishida. Haqiqiy domen qaysi?
+?? В фишинговом письме ссылка «https://my-gov.uz.login-check.ru». Какой домен на самом деле?
++ login-check.ru
+- my.gov.uz
+- my-gov.uz
+- my-gov.uz.login-check
+? Kompaniya ma'lumotlarini faqat bitta serverda saqlaydi, zaxira yo'q. Server yonib ketsa nima bo'ladi?
+?? Компания хранит данные только на одном сервере без резервной копии. Что будет, если сервер сгорит?
++ Ma'lumotlar yo'qoladi | Данные будут потеряны
+- Ma'lumotlar avtomatik ravishda boshqa davlat serverlariga ko'chib o'tib, saqlanib qoladi | Данные автоматически переедут на серверы другой страны и сохранятся
+- Hech narsa bo'lmaydi | Ничего не будет
+- Internet o'chadi | Отключится интернет
+? Neyron tarmoqni mushuk rasmlarini tanishga o'rgatish uchun eng avval nima kerak?
+?? Что в первую очередь нужно, чтобы научить нейросеть узнавать кошек на фото?
++ Ko'plab belgilangan rasmlar | Много размеченных изображений
+- Faqat bitta mushuk rasmi va kuchli monitor, shunda u hamma mushukni taniydi | Только одно фото кошки и мощный монитор — и она узнает всех кошек
+- Printer | Принтер
+- Mikrofon | Микрофон
+? Algoritm: son = 45 → If (son % 3 == 0 AND son % 5 == 0) Output "FizzBuzz", aks holda Output son. Natija?
+?? Алгоритм: son = 45 → If (son % 3 == 0 AND son % 5 == 0) Output "FizzBuzz", иначе Output son. Результат?
++ FizzBuzz
+- 45
+- Fizz
+- FizzBuzz45
