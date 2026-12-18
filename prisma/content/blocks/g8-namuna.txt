@@ -1,0 +1,914 @@
+// 8-sinf Computer Science · I chorak imtihoniga mashq: namuna (Desktop'dagi PDF) va unga o'xshash 5 ta variant.
+// Faqat nazariy qism (25 savol); amaliy topshiriqlar platformada yo'q (yozma javob turi yo'q)
+
+# 8 | g8-namuna | 8-sinf CS · Mashq testi — namuna | 8 класс CS · Пробный тест — образец | 50
+? DNS qanday vazifani bajaradi?
+?? Какую задачу выполняет DNS?
+- Internet ulanish tezligini sezilarli darajada oshirib beradigan tizim | Система, которая значительно увеличивает скорость интернет-соединения
++ Domen nomini IP manzilga aylantiradi | Преобразует доменное имя в IP-адрес
+- Internet tezligini oshiradi | Увеличивает скорость интернета
+- Faylni shifrlaydi | Шифрует файл
+? IP manzil nima uchun kerak?
+?? Зачем нужен IP-адрес?
+- Musiqa tinglash uchun | Чтобы слушать музыку
+- Fayllarni shifrlab, ruxsatsiz kirishdan himoya qilish uchun kerak | Нужен, чтобы шифровать файлы и защищать их от несанкционированного доступа
++ Tarmoqdagi qurilmani aniqlash uchun | Чтобы определить устройство в сети
+- Faylni o'chirish uchun | Чтобы удалить файл
+? Operatsion tizim nima qiladi?
+?? Что делает операционная система?
+- Faqat o'yin o'ynaydi | Только играет в игры
++ Qurilma resurslari va dasturlarni boshqaradi | Управляет ресурсами устройства и программами
+- Faqat internetga ulanish va brauzerni ishga tushirish uchun xizmat qiladi | Служит только для подключения к интернету и запуска браузера
+- Faqat internetga ulaydi | Только подключает к интернету
+? Klaviatura qanday turdagi qurilma?
+?? К какому типу устройств относится клавиатура?
+- Ma'lumotni doimiy saqlab turadigan ichki xotira qurilmasi | Внутреннее устройство памяти, постоянно хранящее данные
+- Chiqarish qurilmasi | Устройство вывода
++ Kiritish (input) qurilmasi | Устройство ввода (input)
+- Tarmoq qurilmasi | Сетевое устройство
+? Monitor qanday turdagi qurilma?
+?? К какому типу устройств относится монитор?
+- Kiritish qurilmasi | Устройство ввода
++ Chiqarish (output) qurilmasi | Устройство вывода (output)
+- Xotira qurilmasi | Устройство памяти
+- Foydalanuvchidan ma'lumot qabul qiluvchi kiritish qurilmasi | Устройство ввода, принимающее данные от пользователя
+? 1 kilobayt (KB) necha baytga teng?
+?? Сколько байт в 1 килобайте (КБ)?
+- 1000 bit | 1000 бит
++ 1024 bayt | 1024 байта
+- 100 bayt | 100 байт
+- 1024 KB (kilobayt) | 1024 КБ (килобайта)
+? Algoritm nima?
+?? Что такое алгоритм?
++ Masalani yechishning aniq, tartibli qadamlari | Точные, упорядоченные шаги решения задачи
+- Dasturning qanday nomlanishini bildiruvchi maxsus texnik atama | Специальный технический термин, обозначающий название программы
+- Tasodifiy harakatlar to'plami | Набор случайных действий
+- Dasturning nomi | Название программы
+? Algoritm qanday xususiyatga ega bo'lishi kerak?
+?? Какими свойствами должен обладать алгоритм?
++ Aniq, tushunarli va natijali | Точным, понятным и результативным
+- Cheksiz davom etadigan, hech qachon tugamaydigan | Бесконечным, никогда не заканчивающимся
+- Noaniq va chalkash | Неточным и запутанным
+- Faqat bir odamga ma'lum | Известным только одному человеку
+? x = 8 bo'lsa, (x > 5) AND (x < 10) ifodasining qiymati qanday?
+?? Если x = 8, каково значение выражения (x > 5) AND (x < 10)?
++ Rost (true) | Истина (true)
+- Noma'lum | Неизвестно
+- Yolg'on (false) | Ложь (false)
+- Xato (dastur ishlamaydi) | Ошибка (программа не работает)
+? x = 3 bo'lsa, (x > 5) OR (x == 3) ifodasining qiymati qanday?
+?? Если x = 3, каково значение выражения (x > 5) OR (x == 3)?
+- Yolg'on (false) | Ложь (false)
+- Noma'lum | Неизвестно
++ Rost (true) | Истина (true)
+- Xato (dastur ishlamaydi) | Ошибка (программа не работает)
+? Flowchartda to'rtburchak (process) belgisi nimani bildiradi?
+?? Что обозначает прямоугольник (process) в блок-схеме?
+- Shart (qaror) bosqichini | Этап условия (решения)
+- Boshlanish yoki tugashni | Начало или конец
++ Amal yoki hisob-kitob bosqichini | Этап действия или вычисления
+- Dastur boshlanishi yoki tugashini bildiruvchi maxsus belgi | Специальный знак, обозначающий начало или конец программы
+? Flowchartda romb (diamond) belgisi nimani bildiradi?
+?? Что обозначает ромб (diamond) в блок-схеме?
+- Dastur boshlanishini | Начало программы
+- Natija chiqarish va ekranga ko'rsatishni | Вывод результата и показ на экране
+- Oddiy amalni | Простое действие
++ Shart (qaror) bosqichini | Этап условия (решения)
+? Sikl (loop) nima uchun ishlatiladi?
+?? Для чего используется цикл (loop)?
++ Amalni bir necha marta takrorlash uchun | Чтобы повторить действие несколько раз
+- Dasturni butunlay to'xtatib qo'yish uchun ishlatiladigan amal | Действие, используемое для полной остановки программы
+- Dasturni to'xtatish uchun | Чтобы остановить программу
+- Faylni ochish uchun | Чтобы открыть файл
+? 1 dan 5 gacha bo'lgan sonlar yig'indisi nechaga teng?
+?? Чему равна сумма чисел от 1 до 5?
+- 20 | 20
+- 10 | 10
+- 12 | 12
++ 15 | 15
+? Shart operatori (if) nima qiladi?
+?? Что делает условный оператор (if)?
+- Har qanday holatda ham doimo bir xil amalni bajaraveradi | В любом случае всегда выполняет одно и то же действие
+- Faylni o'chiradi | Удаляет файл
++ Shartga qarab turli yo'lni tanlaydi | Выбирает разный путь в зависимости от условия
+- Doim bir xil ishni bajaradi | Всегда делает одно и то же
+? O'zgaruvchi (variable) nima?
+?? Что такое переменная (variable)?
+- O'zgarmas doimiy son | Неизменное постоянное число
+- Dasturning nomi | Название программы
++ Qiymat saqlanadigan nomlangan joy | Именованное место, где хранится значение
+- Qiymati hech qachon o'zgarmaydigan doimiy son yoki konstanta | Постоянное число или константа, значение которой никогда не меняется
+? Kuchli parol qanday bo'lishi kerak?
+?? Каким должен быть надёжный пароль?
++ Uzun, harf, raqam va belgilardan iborat | Длинным, из букв, цифр и символов
+- Imkon qadar qisqa va tez eslab qolishga oson bo'lishi kerak | Как можно короче и легко запоминающимся
+- Faqat ismdan iborat | Состоящим только из имени
+- Tug'ilgan sana | Датой рождения
+? Nega har bir sayt uchun alohida parol kerak?
+?? Почему для каждого сайта нужен отдельный пароль?
+- Internet tezlashishi uchun | Чтобы ускорить интернет
+- Parollarni tezroq eslab qolish va kiritishni osonlashtirish uchun | Чтобы быстрее запоминать все пароли и гораздо легче вводить их на сайтах
+- Parol tez yodlanishi uchun | Чтобы пароль быстро запоминался
++ Bir parol sizsa, boshqa hisoblar himoyalanadi | Если один пароль утечёт, другие аккаунты останутся защищены
+? Fishing (phishing) nima?
+?? Что такое фишинг (phishing)?
++ Aldab, maxfiy ma'lumot olishga urinish | Попытка обманом получить секретные данные
+- Dasturni yangilash | Обновление программы
+- Fayllarning zaxira nusxasini xavfsiz joyda saqlash jarayoni | Процесс хранения резервных копий файлов в безопасном месте
+- Internetni tezlashtirish | Ускорение интернета
+? Raqamli iz (digital footprint) nima?
+?? Что такое цифровой след (digital footprint)?
+- Internet tezligi | Скорость интернета
+- Qurilmaning texnik modeli va ichki xotira hajmi haqidagi ma'lumot | Сведения о технической модели устройства и объёме его внутренней памяти
+- Faylning hajmi | Размер файла
++ Internetda qoldirgan ma'lumotlaringiz izi | След данных, которые вы оставили в интернете
+? Shubhali havola kelsa nima qilish to'g'ri?
+?? Что правильно сделать, если пришла подозрительная ссылка?
++ Ochmaslik va manbani tekshirish | Не открывать и проверить источник
+- Do'stga yuborish | Отправить другу
+- Darhol ochib, parolingizni kiritib, havolani tekshirib ko'rish | Сразу открыть, ввести свой пароль и проверить ссылку
+- Parol kiritib ko'rish | Попробовать ввести пароль
+? RAM (operativ xotira) nima qiladi?
+?? Что делает RAM (оперативная память)?
+- Fayllarni doimiy ravishda diskda saqlab turadigan asosiy qism | Основная часть, которая постоянно хранит файлы на диске
++ Ishlayotgan dastur ma'lumotini vaqtincha saqlaydi | Временно хранит данные работающей программы
+- Fayllarni doimiy saqlaydi | Постоянно хранит файлы
+- Ekranga tasvir chiqaradi | Выводит изображение на экран
+? Fayl kengaytmasi (.jpg, .txt) nimani bildiradi?
+?? Что обозначает расширение файла (.jpg, .txt)?
+- Faylning hajmini | Размер файла
+- Faylning rangini | Цвет файла
+- Yaratilgan sanani | Дату создания
++ Faylning turini | Тип файла
+? Brauzer nima uchun ishlatiladi?
+?? Для чего используется браузер?
+- Faylni o'chirish uchun | Чтобы удалять файлы
++ Internet saytlarini ochish uchun | Чтобы открывать интернет-сайты
+- Hisob-kitob qilish uchun | Чтобы делать расчёты
+- Hujjatlarda hisob-kitob va jadval tuzish uchun ishlatiladi | Используется для расчётов и создания таблиц в документах
+? Hujjatni boshqalarga ulashganda xavfsizlik uchun nima yaxshi?
+?? Что лучше для безопасности, когда делишься документом с другими?
+- Hammaga tahrir ruxsatini berish | Дать всем право редактирования
+- Havolani hamma odamga ochiq tarqatib, to'liq tahrir ruxsatini berish | Открыто разослать ссылку всем и дать полный доступ к редактированию
+- Parolni ham birga yuborish | Отправить вместе с паролем
++ Faqat kerakli odamlarga, minimal ruxsat berish | Давать доступ только нужным людям и с минимальными правами
+
+# 8 | g8-variant-1 | 8-sinf CS · Mashq varianti 1 | 8 класс CS · Тренировочный вариант 1 | 50
+? Brauzerga «kun.uz» yozilganda sayt manzilini IP-manzilga aylantiruvchi tizim qaysi?
+?? Какая система превращает адрес сайта в IP-адрес, когда в браузере набирают «kun.uz»?
+- HTML (sahifalarni yaratish tili) | HTML (язык создания страниц)
++ DNS (domen nomlari tizimi) | DNS (система доменных имён)
+- USB (qurilmalarni ulash porti) | USB (порт для подключения устройств)
+- Antivirus (himoya dasturi) | Антивирус (защитная программа)
+? Quyidagilardan qaysi biri IP-manzilga misol?
+?? Что из перечисленного является примером IP-адреса?
+- www.google.com (sayt nomi) | www.google.com (имя сайта)
+- ali@mail.uz (elektron pochta manzili) | ali@mail.uz (адрес электронной почты)
++ 192.168.1.10 | 192.168.1.10
+- C:\Hujjatlar\fayl.txt (faylning joylashuvi) | C:\Hujjatlar\fayl.txt (расположение файла)
+? Quyidagilardan qaysi biri operatsion tizim?
+?? Что из перечисленного является операционной системой?
+- Google Chrome (internet brauzeri) | Google Chrome (интернет-браузер)
++ Windows | Windows
+- Microsoft Word (matn muharriri) | Microsoft Word (текстовый редактор)
+- Telegram (xabar almashish ilovasi) | Telegram (мессенджер)
+? Qaysi biri kiritish qurilmasi?
+?? Какое из устройств является устройством ввода?
+- Printer (qog'ozga chop etadi) | Принтер (печатает на бумаге)
+- Kolonka (ovoz chiqaradi) | Колонка (выводит звук)
++ Sichqoncha | Мышь
+- Monitor (tasvir ko'rsatadi) | Монитор (показывает изображение)
+? Qaysi biri chiqarish qurilmasi?
+?? Какое из устройств является устройством вывода?
+- Mikrofon (ovozni qabul qiladi) | Микрофон (принимает звук)
++ Printer | Принтер
+- Skaner (hujjatni kompyuterga kiritadi) | Сканер (вводит документ в компьютер)
+- Klaviatura (matn kiritadi) | Клавиатура (вводит текст)
+? 1 megabayt (MB) necha kilobaytga teng?
+?? Сколько килобайт в 1 мегабайте (МБ)?
+- 100 KB | 100 КБ
++ 1024 KB | 1024 КБ
+- 1000 bayt | 1000 байт
+- 8 KB | 8 КБ
+? Kundalik hayotdagi algoritmga misol qaysi?
+?? Какой пример алгоритма из повседневной жизни?
++ Choy damlash bosqichlari ketma-ketligi | Последовательность шагов заваривания чая
+- Osmondagi bulutlarning tasodifiy shakli | Случайная форма облаков на небе
+- Kitobning muqova rangi | Цвет обложки книги
+- Ko'chadagi mashinalar soni, ularning rangi va rusumi | Количество машин на улице, их цвет и марка
+? Algoritmning «natijaviylik» xossasi nimani anglatadi?
+?? Что означает свойство алгоритма «результативность»?
++ Algoritm cheklangan qadamdan so'ng natija beradi | Алгоритм даёт результат за конечное число шагов
+- Algoritm hech qachon tugamaydi | Алгоритм никогда не заканчивается
+- Algoritm faqat chiroyli ko'rinishi kerak va uning natijasi muhim emas | Алгоритм должен только красиво выглядеть, а результат не важен
+- Natija har safar tasodifiy chiqadi | Результат каждый раз случайный
+? a = 4 bo'lsa, (a > 2) AND (a < 3) ifodasining qiymati qanday?
+?? Если a = 4, каково значение выражения (a > 2) AND (a < 3)?
++ Yolg'on (false) | Ложь (false)
+- Rost (true) | Истина (true)
+- Noma'lum (aniqlab bo'lmaydi) | Неизвестно (нельзя определить)
+- 4 | 4
+? y = 10 bo'lsa, (y < 5) OR (y > 8) ifodasining qiymati qanday?
+?? Если y = 10, каково значение выражения (y < 5) OR (y > 8)?
+- Yolg'on (false) | Ложь (false)
+- 10 | 10
++ Rost (true) | Истина (true)
+- Xato (dastur ishlamaydi) | Ошибка (программа не работает)
+? Flowchartda oval (ellips) belgisi nimani bildiradi?
+?? Что обозначает овал (эллипс) в блок-схеме?
+- Shart tekshirish va qaror qabul qilish bosqichini | Этап проверки условия и принятия решения
+- Ma'lumot kiritishni | Ввод данных
++ Dasturning boshlanishi yoki tugashini | Начало или конец программы
+- Hisob-kitob amalini | Действие вычисления
+? Flowchartda parallelogramm belgisi nimani bildiradi?
+?? Что обозначает параллелограмм в блок-схеме?
+- Dasturning boshlanishini | Начало программы
+- Shart (qaror) qabul qilish bosqichini va tarmoqlanishni | Этап условия (решения) и ветвления
+- Sikl tugashini | Конец цикла
++ Ma'lumotni kiritish yoki chiqarishni | Ввод или вывод данных
+? «Doskaga 10 marta "Salom" deb yoz» topshirig'ini algoritmda qanday ifodalash qulay?
+?? Как удобнее записать в алгоритме задание «Напиши на доске 10 раз "Salom"»?
++ Sikl (takrorlash) yordamida | С помощью цикла (повторения)
+- Har bir yozuvni alohida 10 ta qator qilib | Записать каждую надпись отдельной строкой, 10 строк
+- Shart operatori bilan bir marta | Один раз с условным оператором
+- Bunday algoritm tuzib bo'lmaydi | Такой алгоритм составить нельзя
+? 2, 4, 6, 8 sonlarining yig'indisi nechaga teng?
+?? Чему равна сумма чисел 2, 4, 6, 8?
+- 16 | 16
++ 20 | 20
+- 18 | 18
+- 24 | 24
+? «Agar yomg'ir yog'sa, soyabon ol, aks holda olma» ko'rsatmasi qanday algoritm?
+?? Какой это алгоритм: «Если идёт дождь, возьми зонт, иначе не бери»?
+- Chiziqli algoritm (shartsiz) | Линейный алгоритм (без условия)
+- Takrorlanuvchi algoritm (sikl) | Циклический алгоритм (цикл)
++ Tarmoqlanuvchi algoritm (shartli) | Разветвляющийся алгоритм (с условием)
+- Algoritm emas, bu shunchaki oddiy maslahat gap | Это не алгоритм, а просто обычное предложение-совет
+? «ball = 85» yozuvida ball nima?
+?? Что такое ball в записи «ball = 85»?
+- Dastur nomi | Название программы
+- Doimiy o'zgarmas raqam | Постоянное неизменное число
++ Qiymati saqlanadigan o'zgaruvchi | Переменная, в которой хранится значение
+- Kompyuter qurilmasi (protsessor yoki xotira) | Устройство компьютера (процессор или память)
+? Qaysi parol eng kuchli?
+?? Какой пароль самый надёжный?
++ T9#kaptar!Yoz2026 | T9#kaptar!Yoz2026
+- 1234567890qwerty!
+- ali2010 | ali2010
+- qwerty | qwerty
+? Barcha saytlarda bitta parol ishlatilsa, qanday xavf bor?
+?? Какая опасность, если на всех сайтах один и тот же пароль?
+- Saytlar sekin ochiladi | Сайты открываются медленно
+- Parol tez eskiradi, o'zi o'chib ketadi va uni har kuni yangilash kerak bo'ladi | Пароль быстро устаревает, сам удаляется, и его приходится менять каждый день
+- Hech qanday xavf yo'q | Никакой опасности нет
++ Bitta sayt buzilsa, barcha akkauntlar xavf ostida qoladi | Если взломают один сайт, все аккаунты окажутся под угрозой
+? «Bankingizdan» deb xat kelib, havolaga o'tib karta ma'lumotlarini kiritishni so'raydi. Bu nima?
+?? Пришло письмо «от вашего банка» с просьбой перейти по ссылке и ввести данные карты. Что это?
++ Fishing (aldov orqali ma'lumot o'g'irlash) | Фишинг (кража данных путём обмана)
+- Bankning rasmiy yangilanishi | Официальное обновление банка
+- Oddiy reklama xati, hech qanday xavfi yo'q | Обычное рекламное письмо, никакой опасности нет
+- Antivirus tekshiruvi | Проверка антивируса
+? Qaysi biri raqamli izga misol?
+?? Что является примером цифрового следа?
+- Kompyuterning og'irligi | Вес компьютера
+- Monitorning o'lchami | Размер монитора
+- Klaviaturadagi tugmalar soni va ularning joylashuv tartibi | Количество клавиш на клавиатуре и порядок их расположения
++ Ijtimoiy tarmoqda qoldirilgan izohlar va postlar | Комментарии и посты, оставленные в соцсети
+? Notanish raqamdan «Sovg'a yutdingiz, havolani bosing» degan SMS keldi. To'g'ri harakat qaysi?
+?? С незнакомого номера пришло SMS «Вы выиграли подарок, перейдите по ссылке». Как правильно поступить?
++ Havolani ochmaslik va xabarni o'chirish | Не открывать ссылку и удалить сообщение
+- Havolani bosib, sovg'ani olish | Перейти по ссылке и забрать подарок
+- Havolani barcha do'stlarga yuborish, ular ham sovg'a olsin | Отправить ссылку всем друзьям, чтобы и они получили подарок
+- Javob yozib, karta raqamini yuborish | Ответить и отправить номер карты
+? Kompyuter o'chirilganda RAM dagi ma'lumotlar bilan nima bo'ladi?
+?? Что происходит с данными в RAM, когда компьютер выключается?
+- Avtomatik ravishda qattiq diskka nusxalanadi va saqlanadi | Автоматически копируются на жёсткий диск и сохраняются
++ O'chib ketadi | Стираются
+- Internetga yuboriladi | Отправляются в интернет
+- O'zgarmay qoladi | Остаются без изменений
+? «.mp3» kengaytmali fayl qanday fayl?
+?? Что за файл с расширением «.mp3»?
+- Rasm fayli | Файл изображения
+- Matnli hujjat | Текстовый документ
+- Dastur o'rnatish fayli | Установочный файл программы
++ Audio (musiqa) fayli | Аудиофайл (музыка)
+? Quyidagilardan qaysi biri brauzer?
+?? Что из перечисленного является браузером?
+- Microsoft Excel (jadval muharriri) | Microsoft Excel (табличный редактор)
++ Mozilla Firefox | Mozilla Firefox
+- Paint (rasm chizish dasturi) | Paint (программа для рисования)
+- WinRAR (arxivlash dasturi) | WinRAR (программа-архиватор)
+? Guruh loyihasi hujjatini o'qituvchiga faqat ko'rish uchun ulashmoqchisiz. Qaysi ruxsat to'g'ri?
+?? Вы хотите поделиться документом группового проекта с учителем только для просмотра. Какой доступ правильный?
+- Editor (tahrirlovchi) | Editor (редактор)
+- Havolani hammaga ochiq qilib, tahrir ruxsati bilan berish | Открыть ссылку для всех с правом редактирования
+- Hujjat egasi (Owner) huquqini berish | Передать права владельца (Owner)
++ Viewer (faqat ko'ruvchi) | Viewer (только просмотр)
+
+# 8 | g8-variant-2 | 8-sinf CS · Mashq varianti 2 | 8 класс CS · Тренировочный вариант 2 | 50
+? DNS ishlamay qolsa, nima bo'ladi?
+?? Что произойдёт, если DNS перестанет работать?
+- Kompyuter butunlay o'chib qoladi va boshqa yoqilmaydi | Компьютер полностью выключится и больше не включится
++ Saytlarni nomi orqali ochib bo'lmaydi | Сайты нельзя будет открыть по имени
+- Barcha fayllar o'chib ketadi | Все файлы удалятся
+- Monitor ishlamay qoladi | Монитор перестанет работать
+? Bitta tarmoqda ikkita qurilmaning IP-manzili bir xil bo'lsa nima bo'ladi?
+?? Что будет, если у двух устройств в одной сети одинаковый IP-адрес?
+- Internet ikki baravar tezlashadi | Интернет станет в два раза быстрее
+- Hech narsa bo'lmaydi, bu oddiy holat | Ничего не будет, это обычная ситуация
++ Ma'lumotlar qaysi qurilmaga borishini aniqlab bo'lmaydi, ziddiyat yuzaga keladi | Нельзя определить, какому устройству идут данные, возникает конфликт
+- Qurilmalar avtomatik ravishda bitta qurilmaga birlashadi va ikkalasi ham tezroq ishlay boshlaydi | Устройства автоматически объединяются в одно, и оба начинают работать быстрее
+? Operatsion tizim bo'lmasa kompyuterda nima bo'ladi?
+?? Что будет с компьютером без операционной системы?
+- Kompyuter tezroq ishlaydi | Компьютер будет работать быстрее
++ Dasturlarni ishga tushirib va qurilmalarni boshqarib bo'lmaydi | Нельзя будет запускать программы и управлять устройствами
+- Faqat internet ishlamaydi, qolgan hamma narsa odatdagidek ishlayveradi | Не будет работать только интернет, всё остальное будет работать как обычно
+- Hech narsa o'zgarmaydi | Ничего не изменится
+? Skaner qanday turdagi qurilma?
+?? К какому типу устройств относится сканер?
+- Chiqarish qurilmasi | Устройство вывода
+- Tarmoq qurilmasi | Сетевое устройство
++ Kiritish qurilmasi | Устройство ввода
+- Ma'lumotlarni uzoq muddat saqlovchi xotira qurilmasi | Устройство памяти для долговременного хранения данных
+? Kolonka (karnay) qanday turdagi qurilma?
+?? К какому типу устройств относится колонка (динамик)?
+- Kiritish qurilmasi | Устройство ввода
++ Chiqarish qurilmasi | Устройство вывода
+- Xotira qurilmasi | Устройство памяти
+- Ovozni qabul qilib kompyuterga kirituvchi qurilma | Устройство, которое принимает звук и вводит его в компьютер
+? 1 bayt necha bitdan iborat?
+?? Из скольких бит состоит 1 байт?
+- 2 bit | 2 бита
++ 8 bit | 8 бит
+- 10 bit | 10 бит
+- 1024 bit | 1024 бита
+? Qaysi biri algoritmga misol emas?
+?? Что из перечисленного НЕ является примером алгоритма?
++ Tasodifan tugmalarni bosish | Случайное нажатие клавиш
+- Telefonni zaryadlash bosqichlari | Шаги зарядки телефона
+- Ovqat pishirish retsepti | Рецепт приготовления блюда
+- Uydan maktabga borish yo'li ko'rsatmasi | Инструкция, как дойти от дома до школы
+? Algoritmning «aniqlik» xossasi nimani bildiradi?
+?? Что означает свойство алгоритма «определённость»?
++ Har bir qadam bir xil tushuniladi | Каждый шаг понимается однозначно
+- Algoritm har safar boshqacha bajariladi | Алгоритм каждый раз выполняется по-разному
+- Qadamlar tasodifiy tartibda | Шаги идут в случайном порядке
+- Algoritm faqat kompyuterda ishlaydi va inson uni bajara olmaydi | Алгоритм работает только на компьютере, человек не может его выполнить
+? n = 7 bo'lsa, (n > 0) AND (n % 2 == 1) ifodasining qiymati qanday?
+?? Если n = 7, каково значение выражения (n > 0) AND (n % 2 == 1)?
++ Rost (true) | Истина (true)
+- Yolg'on (false) | Ложь (false)
+- 7 | 7
+- Xato (dastur ishlamaydi) | Ошибка (программа не работает)
+? k = 0 bo'lsa, (k > 1) OR (k < 0) ifodasining qiymati qanday?
+?? Если k = 0, каково значение выражения (k > 1) OR (k < 0)?
+- Rost (true) | Истина (true)
+- 0 | 0
++ Yolg'on (false) | Ложь (false)
+- Xato (dastur ishlamaydi) | Ошибка (программа не работает)
+? «summa = a + b» amali flowchartda qaysi belgida yoziladi?
+?? В каком блоке блок-схемы записывают действие «summa = a + b»?
+- Romb (shart) | Ромб (условие)
+- Oval (boshlanish/tugash) | Овал (начало/конец)
++ To'rtburchak (amal) | Прямоугольник (действие)
+- Parallelogramm (kiritish/chiqarish) | Параллелограмм (ввод/вывод)
+? «yosh >= 18?» savoli flowchartda qaysi belgida yoziladi?
+?? В каком блоке блок-схемы записывают вопрос «yosh >= 18?»?
+- To'rtburchak | Прямоугольник
+- Oval | Овал
+- Parallelogramm | Параллелограмм
++ Romb | Ромб
+? Sikl qachon to'xtaydi?
+?? Когда останавливается цикл?
++ Uning sharti bajarilmay qolganda | Когда его условие перестаёт выполняться
+- Hech qachon to'xtamaydi | Никогда не останавливается
+- Faqat kompyuter o'chirilganda | Только когда выключают компьютер
+- Birinchi qadamdan keyinoq, shartga qaramasdan | Сразу после первого шага, независимо от условия
+? 1 dan 4 gacha bo'lgan sonlar yig'indisi nechaga teng?
+?? Чему равна сумма чисел от 1 до 4?
+- 4 | 4
+- 8 | 8
+- 12 | 12
++ 10 | 10
+? ball = 45 bo'lsa, «If (ball >= 50) "O'tdi", aks holda "Yiqildi"» natijasi nima?
+?? Если ball = 45, какой результат у «If (ball >= 50) "O'tdi", иначе "Yiqildi"»?
+- O'tdi | O'tdi
+- 45 | 45
++ Yiqildi | Yiqildi
+- Xato beradi | Выдаст ошибку
+? «x = 5», keyin «x = x + 3» bajarilsa, x nechaga teng?
+?? Если выполнить «x = 5», затем «x = x + 3», чему будет равно x?
+- 5 | 5
+- 3 | 3
++ 8 | 8
+- 53 | 53
+? Kuchli parolning belgisi qaysi?
+?? Какой признак надёжного пароля?
++ Kamida 12 belgi, katta-kichik harf, raqam va belgilar | Не менее 12 символов, заглавные и строчные буквы, цифры и символы
+- Faqat raqamlardan iborat qisqa kod | Короткий код только из цифр
+- O'z ismingiz va tug'ilgan yilingiz | Ваше имя и год рождения
+- Hamma joyda bir xil bo'lishi, shunda uni eslab qolish juda oson bo'ladi | Везде одинаковый, чтобы его было очень легко запомнить и быстро вводить
+? Ko'p parollarni xavfsiz saqlash uchun nima tavsiya etiladi?
+?? Что рекомендуется для безопасного хранения многих паролей?
+- Daftarga yozib, hammaga ko'rinadigan joyda saqlash | Записать в тетрадь и хранить на виду у всех
+- Barcha saytlarda bitta parol ishlatish | Использовать один пароль на всех сайтах
+- Parollarni do'stlarga aytib qo'yish | Рассказать пароли друзьям
++ Ishonchli parol menejeridan foydalanish | Пользоваться надёжным менеджером паролей
+? Fishing xatining belgisi qaysi?
+?? Какой признак фишингового письма?
++ Shoshiltiradi va parol yoki kodni so'raydi | Торопит и просит пароль или код
+- Rasmiy manzildan keladi va hech narsa so'ramaydi | Приходит с официального адреса и ничего не просит
+- Do'stingizdan oddiy tabrik | Обычное поздравление от друга
+- Maktab jadvali haqida ma'lumot | Информация о школьном расписании
+? Raqamli izni kamaytirish uchun nima qilish kerak?
+?? Что нужно делать, чтобы уменьшить цифровой след?
+- Barcha shaxsiy ma'lumotlarni ochiq joylash | Выкладывать все личные данные в открытый доступ
+- Hamma saytlarda ro'yxatdan o'tish | Регистрироваться на всех сайтах
+- Har bir postga uy manzili, telefon raqami va maktab nomini qo'shib borish | Добавлять к каждому посту домашний адрес, номер телефона и название школы
++ Shaxsiy ma'lumotlarni kamroq ulashish va maxfiylik sozlamalarini yoqish | Меньше делиться личными данными и включить настройки приватности
+? Havolada «paypa1.com» yozilgan (l o'rniga 1). Bu nimani bildiradi?
+?? В ссылке написано «paypa1.com» (1 вместо l). О чём это говорит?
++ Bu soxta (fishing) sayt bo'lishi mumkin | Это может быть поддельный (фишинговый) сайт
+- Bu rasmiy sayt, xavfi yo'q | Это официальный сайт, опасности нет
+- Bu saytning yangi, tezroq ishlaydigan va xavfsizroq versiyasi | Это новая, более быстрая и безопасная версия сайта
+- Bu shunchaki imlo xatosi, bemalol kiraverish mumkin | Это просто опечатка, можно спокойно заходить
+? RAM hajmi oshirilsa, kompyuterda nima yaxshilanadi?
+?? Что улучшится в компьютере, если увеличить объём RAM?
+- Monitor tasviri kattalashadi | Изображение на мониторе станет больше
++ Bir vaqtda ko'proq dastur tez ishlay oladi | Одновременно сможет быстро работать больше программ
+- Qattiq diskdagi fayllar uchun joy ancha ko'payadi | Места для файлов на жёстком диске станет намного больше
+- Internet tezligi oshadi | Скорость интернета увеличится
+? Qaysi kengaytma rasm fayliga tegishli?
+?? Какое расширение относится к файлу изображения?
+- .docx | .docx
+- .mp3 | .mp3
+- .exe | .exe
++ .png | .png
+? Brauzerdagi manzil satriga nima yoziladi?
+?? Что пишут в адресной строке браузера?
+- Faylning parolini | Пароль от файла
++ Saytning manzilini (URL) | Адрес сайта (URL)
+- Kompyuter nomini | Имя компьютера
+- Hujjat matnini va uning sarlavhasini to'liq | Полный текст документа и его заголовок
+? Sinfdoshingizga hujjatga izoh qoldirish huquqini bermoqchisiz, lekin tahrir qilmasin. Qaysi ruxsat?
+?? Вы хотите разрешить однокласснику оставлять комментарии в документе, но не редактировать. Какой доступ?
+- Editor (tahrirlovchi) | Editor (редактор)
+- Owner (egasi) | Owner (владелец)
+- Hammaga ochiq havola va to'liq tahrir ruxsati | Открытая для всех ссылка и полный доступ к редактированию
++ Commenter (izoh qoldiruvchi) | Commenter (комментатор)
+
+# 8 | g8-variant-3 | 8-sinf CS · Mashq varianti 3 | 8 класс CS · Тренировочный вариант 3 | 50
+? DNS ni nimaga o'xshatish mumkin?
+?? С чем можно сравнить DNS?
+- Kompyuterning ichidagi qattiq diskka | С жёстким диском внутри компьютера
++ Telefon kitobiga: nom bo'yicha raqamni topadi | С телефонной книгой: по имени находит номер
+- Elektr rozetkasiga | С электрической розеткой
+- Antivirus dasturiga, chunki u viruslarni topadi | С антивирусом, потому что он находит вирусы
+? IP-manzilni nimaga o'xshatish mumkin?
+?? С чем можно сравнить IP-адрес?
+- Kompyuter ekranining o'lchamiga | С размером экрана компьютера
+- Faylning nomiga | С именем файла
++ Uyning pochta manziliga | С почтовым адресом дома
+- Klaviaturadagi tugmalarning joylashuviga va soniga | С расположением и количеством клавиш на клавиатуре
+? Qaysi biri mobil telefonlar uchun operatsion tizim?
+?? Какая из этих операционных систем предназначена для мобильных телефонов?
+- Microsoft Word | Microsoft Word
++ Android | Android
+- Google Chrome | Google Chrome
+- Adobe Photoshop (rasm tahrirlovchi) | Adobe Photoshop (графический редактор)
+? Mikrofon qanday turdagi qurilma?
+?? К какому типу устройств относится микрофон?
+- Chiqarish qurilmasi | Устройство вывода
+- Xotira qurilmasi | Устройство памяти
++ Kiritish qurilmasi | Устройство ввода
+- Ovozni kuchaytirib, xonaga chiqaradigan chiqarish qurilmasi | Устройство вывода, которое усиливает звук и выводит его в комнату
+? Proyektor qanday turdagi qurilma?
+?? К какому типу устройств относится проектор?
+- Kiritish qurilmasi | Устройство ввода
++ Chiqarish qurilmasi | Устройство вывода
+- Tarmoq qurilmasi | Сетевое устройство
+- Tasvirni kompyuterga kirituvchi kiritish qurilmasi | Устройство ввода, которое вводит изображение в компьютер
+? 1 gigabayt (GB) necha megabaytga teng?
+?? Сколько мегабайт в 1 гигабайте (ГБ)?
+- 100 MB | 100 МБ
++ 1024 MB | 1024 МБ
+- 1000 KB | 1000 КБ
+- 512 MB | 512 МБ
+? Algoritmni kim bajarishi mumkin?
+?? Кто может выполнять алгоритм?
++ Inson, kompyuter yoki robot (ijrochi) | Человек, компьютер или робот (исполнитель)
+- Faqat kompyuter | Только компьютер
+- Faqat o'qituvchi | Только учитель
+- Hech kim, algoritm faqat qog'ozda yoziladi va bajarilmaydi | Никто, алгоритм только пишется на бумаге и не выполняется
+? Algoritmning «diskretlik» xossasi nimani bildiradi?
+?? Что означает свойство алгоритма «дискретность»?
++ Algoritm alohida qadamlarga bo'lingan | Алгоритм разделён на отдельные шаги
+- Algoritm bitta bo'linmas harakatdan iborat | Алгоритм состоит из одного неделимого действия
+- Algoritm cheksiz takrorlanadi | Алгоритм бесконечно повторяется
+- Algoritmning qadamlari har safar tasodifiy tartibda bajariladi | Шаги алгоритма каждый раз выполняются в случайном порядке
+? yosh = 15 bo'lsa, (yosh >= 14) AND (yosh <= 16) ifodasining qiymati qanday?
+?? Если yosh = 15, каково значение выражения (yosh >= 14) AND (yosh <= 16)?
++ Rost (true) | Истина (true)
+- Yolg'on (false) | Ложь (false)
+- 15 | 15
+- Noma'lum (aniqlab bo'lmaydi) | Неизвестно (нельзя определить)
+? t = 2 bo'lsa, NOT (t > 5) ifodasining qiymati qanday?
+?? Если t = 2, каково значение выражения NOT (t > 5)?
+- Yolg'on (false) | Ложь (false)
+- 2 | 2
++ Rost (true) | Истина (true)
+- Xato (dastur ishlamaydi) | Ошибка (программа не работает)
+? Flowchartda «Ismingizni kiriting» bosqichi qaysi belgi bilan chiziladi?
+?? Каким блоком в блок-схеме рисуют этап «Введите имя»?
+- Romb | Ромб
+- Oval | Овал
++ Parallelogramm (kiritish/chiqarish) | Параллелограмм (ввод/вывод)
+- To'rtburchak (hisob-kitob va amallar) | Прямоугольник (вычисления и действия)
+? Flowchartda belgilarni bir-biriga nima bog'laydi?
+?? Что соединяет блоки в блок-схеме?
+- Raqamlar | Числа
+- Ranglar | Цвета
+- Hech narsa bog'lamaydi, bloklar ixtiyoriy tartibda bajariladi | Ничего не соединяет, блоки выполняются в любом порядке
++ Strelkalar (bajarilish yo'nalishi) | Стрелки (направление выполнения)
+? 1 dan 100 gacha sonlarni ekranga chiqarish uchun qaysi tuzilma qulay?
+?? Какая конструкция удобна, чтобы вывести на экран числа от 1 до 100?
++ Sikl | Цикл
+- 100 ta alohida Output bloki | 100 отдельных блоков Output
+- Bitta If bloki | Один блок If
+- Bunday dastur yozib bo'lmaydi | Такую программу написать нельзя
+? 3, 5, 7 sonlarining yig'indisi nechaga teng?
+?? Чему равна сумма чисел 3, 5, 7?
+- 12 | 12
+- 13 | 13
+- 21 | 21
++ 15 | 15
+? Shart bajarilmasa (False), If bloki nima qiladi?
+?? Что делает блок If, если условие не выполнено (False)?
+- Dasturni butunlay o'chiradi | Полностью удаляет программу
+- Hech narsa qilmasdan kompyuterni darhol qayta yoqib yuboradi | Ничего не делая, сразу перезагружает компьютер
++ «Aks holda» (else) tarmog'idagi amalni bajaradi | Выполняет действие ветки «иначе» (else)
+- True tarmog'ini baribir bajaradi | Всё равно выполняет ветку True
+? Qaysi o'zgaruvchi nomi to'g'ri tuzilgan?
+?? Какое имя переменной составлено правильно?
+- 2ball | 2ball
+- umumiy ball | umumiy ball
++ umumiy_ball | umumiy_ball
+- ball-umumiy | ball-umumiy
+? Parol haqida qaysi gap to'g'ri?
+?? Какое утверждение о пароле верно?
++ Parolni hech kimga aytmaslik va vaqti-vaqti bilan almashtirish kerak | Пароль нельзя никому говорить и нужно время от времени менять
+- Parolni eng yaqin do'stga aytish mumkin | Пароль можно сказать лучшему другу
+- Parol qancha qisqa bo'lsa, shuncha xavfsiz | Чем короче пароль, тем он безопаснее
+- Parolni unutmaslik uchun uni telefon g'ilofiga yoki daftar muqovasiga yozib qo'yish kerak | Чтобы не забыть пароль, его нужно написать на чехле телефона или обложке тетради
+? Ikki bosqichli autentifikatsiya (2FA) nima beradi?
+?? Что даёт двухфакторная аутентификация (2FA)?
+- Internetni tezlashtiradi | Ускоряет интернет
+- Parolni keraksiz qiladi | Делает пароль ненужным
+- Bitta akkauntdan bir vaqtning o'zida ikki kishi foydalanishiga imkon beradi | Позволяет двум людям одновременно пользоваться одним и тем же аккаунтом
++ Parol bilinib qolsa ham akkauntni qo'shimcha kod bilan himoyalaydi | Защищает аккаунт дополнительным кодом, даже если пароль узнали
+? «Telefon orqali bank xodimi SMS-kodni so'radi». Bu holat nima?
+?? «По телефону сотрудник банка попросил SMS-код». Что это за ситуация?
++ Firibgarlik (ijtimoiy muhandislik) urinishi | Попытка мошенничества (социальная инженерия)
+- Bankning oddiy tekshiruvi | Обычная проверка банка
+- Bankdan kelgan sovg'a | Подарок от банка
+- Telefon tarmog'ining texnik nosozligi, unga e'tibor bermasa ham bo'ladi | Техническая неполадка телефонной сети, можно не обращать внимания
+? Raqamli iz haqida qaysi gap to'g'ri?
+?? Какое утверждение о цифровом следе верно?
+- Internetdagi post o'chirilsa, u hech qayerda qolmaydi | Если удалить пост в интернете, он нигде не останется
+- Raqamli iz faqat kompyuterda bo'ladi, telefon va planshetda esa bo'lmaydi | Цифровой след бывает только на компьютере, а на телефоне и планшете его нет
+- Raqamli iz faqat kattalarda bo'ladi | Цифровой след бывает только у взрослых
++ Internetga joylangan ma'lumot uzoq vaqt saqlanib qolishi mumkin | Опубликованные в интернете данные могут долго сохраняться
+? Ijtimoiy tarmoqda notanish odam shaxsiy ma'lumotlaringizni so'rasa nima qilish kerak?
+?? Что делать, если в соцсети незнакомец просит ваши личные данные?
++ Ma'lumot bermaslik va kattalarga aytish | Не давать данные и рассказать взрослым
+- Uy manzilini yozib yuborish | Отправить домашний адрес
+- Telefon raqami va maktab nomini yuborib, do'stlashish | Отправить номер телефона и название школы и подружиться
+- Parolni yuborish | Отправить пароль
+? Kompyuterning doimiy xotirasi (fayllar saqlanadigan joy) qaysi?
+?? Какая память компьютера постоянная (где хранятся файлы)?
+- RAM (operativ xotira) | RAM (оперативная память)
++ Qattiq disk (HDD yoki SSD) | Жёсткий диск (HDD или SSD)
+- Protsessor keshi (vaqtinchalik xotira) | Кэш процессора (временная память)
+- Monitor | Монитор
+? «hisobot.docx» faylida «.docx» nimani bildiradi?
+?? Что обозначает «.docx» в файле «hisobot.docx»?
+- Fayl hajmini | Размер файла
+- Fayl egasini | Владельца файла
+- Fayl qachon va kim tomonidan yaratilganini | Когда и кем был создан этот файл на компьютере
++ Fayl Word hujjati ekanini (turini) | Что файл — документ Word (его тип)
+? Brauzerda xatcho'p (bookmark) nima uchun kerak?
+?? Для чего нужна закладка (bookmark) в браузере?
+- Viruslarni o'chirish uchun | Чтобы удалять вирусы
++ Kerakli saytni saqlab, keyin tez ochish uchun | Чтобы сохранить нужный сайт и потом быстро открыть
+- Internet tezligini oshirish uchun | Чтобы увеличить скорость интернета
+- Brauzer tarixini va barcha cookie fayllarini o'chirish uchun | Чтобы удалить историю браузера и все сохранённые файлы cookie
+? Guruh topshirig'i ustida 3 kishi ishlaydi. Hujjatni ularga qanday ulashish xavfsiz?
+?? Над групповым заданием работают 3 человека. Как безопасно поделиться документом?
+- Havolani ijtimoiy tarmoqda hammaga ochiq joylash | Разместить ссылку в соцсети в открытом доступе
+- Hammaga «Owner» (egasi) huquqini berish | Дать всем права «Owner» (владелец)
+- Hujjat parolini guruh chatiga yozib qo'yish | Написать пароль от документа в групповом чате
++ Faqat shu 3 kishiga Editor ruxsatini berish | Дать доступ Editor только этим 3 людям
+
+# 8 | g8-variant-4 | 8-sinf CS · Mashq varianti 4 | 8 класс CS · Тренировочный вариант 4 | 50
+? DNS qisqartmasi nimani anglatadi?
+?? Что означает сокращение DNS?
+- Digital Network Security — raqamli tarmoq xavfsizligi | Digital Network Security — безопасность цифровой сети
++ Domain Name System — domen nomlari tizimi | Domain Name System — система доменных имён
+- Data Number Storage — raqamlar ombori | Data Number Storage — хранилище чисел
+- Disk Name Service — disk nomi xizmati | Disk Name Service — служба имён дисков
+? IPv4 manzil nechta sondan iborat bo'ladi?
+?? Из скольких чисел состоит адрес IPv4?
+- 2 ta | 2
+- 6 ta | 6
++ 4 ta (nuqta bilan ajratilgan) | 4 (разделённых точками)
+- 10 ta sondan, ular vergul bilan ajratiladi | 10 чисел, разделённых запятыми
+? Operatsion tizimning vazifasi qaysi?
+?? Какая задача у операционной системы?
+- Faqat rasm chizish | Только рисование
++ Fayllar, xotira va qurilmalarni boshqarish | Управление файлами, памятью и устройствами
+- Faqat internet sahifalarini ochish va ularni ko'rsatish | Только открытие и показ страниц из интернета в браузере
+- Faqat matn yozish | Только написание текста
+? Veb-kamera qanday turdagi qurilma?
+?? К какому типу устройств относится веб-камера?
+- Chiqarish qurilmasi | Устройство вывода
+- Xotira qurilmasi | Устройство памяти
++ Kiritish qurilmasi | Устройство ввода
+- Tasvirni ekranga chiqaruvchi chiqarish qurilmasi | Устройство вывода, которое выводит изображение на экран
+? Quloqchin qanday turdagi qurilma?
+?? К какому типу устройств относятся наушники?
+- Kiritish qurilmasi | Устройство ввода
++ Chiqarish qurilmasi | Устройство вывода
+- Xotira qurilmasi | Устройство памяти
+- Ovozni yozib, kompyuterga kirituvchi qurilma | Устройство, которое записывает звук и вводит его в компьютер
+? 2 KB necha baytga teng?
+?? Сколько байт в 2 КБ?
+- 2000 bayt | 2000 байт
++ 2048 bayt | 2048 байт
+- 1024 bayt | 1024 байта
+- 16 bayt | 16 байт
+? Algoritm qadamlari qanday tartibda bajariladi?
+?? В каком порядке выполняются шаги алгоритма?
++ Belgilangan ketma-ketlikda, birin-ketin | В заданной последовательности, один за другим
+- Tasodifiy tartibda | В случайном порядке
+- Hammasi bir vaqtda | Все одновременно
+- Faqat oxiridan boshiga qarab, teskari tartibda | Только с самого конца к началу, в обратном порядке
+? Algoritmning «ommaviylik» xossasi nimani bildiradi?
+?? Что означает свойство алгоритма «массовость»?
++ Bir turdagi turli masalalar uchun ishlaydi | Работает для разных задач одного типа
+- Faqat bitta aniq son uchun ishlaydi | Работает только для одного конкретного числа
+- Uni ko'p odam birga yozadi | Его пишут много людей вместе
+- Algoritm faqat juda katta kompyuterlarda bajarilishi mumkin | Алгоритм может выполняться только на очень больших компьютерах
+? a = 6, b = 6 bo'lsa, (a == b) AND (a > 0) ifodasining qiymati qanday?
+?? Если a = 6, b = 6, каково значение выражения (a == b) AND (a > 0)?
++ Rost (true) | Истина (true)
+- Yolg'on (false) | Ложь (false)
+- 12 | 12
+- Xato (dastur ishlamaydi) | Ошибка (программа не работает)
+? ball = 40 bo'lsa, (ball >= 90) OR (ball < 30) ifodasining qiymati qanday?
+?? Если ball = 40, каково значение выражения (ball >= 90) OR (ball < 30)?
+- Rost (true) | Истина (true)
+- 40 | 40
++ Yolg'on (false) | Ложь (false)
+- Noma'lum (aniqlab bo'lmaydi) | Неизвестно (нельзя определить)
+? Flowchartda «natija = a * b» qaysi belgi ichiga yoziladi?
+?? В какой блок блок-схемы записывают «natija = a * b»?
+- Romb | Ромб
+- Oval | Овал
++ To'rtburchak | Прямоугольник
+- Parallelogramm (faqat kiritish va chiqarish uchun) | Параллелограмм (только для ввода и вывода)
+? Flowchartdagi romb belgisidan nechta chiqish yo'li bo'ladi?
+?? Сколько выходов у ромба в блок-схеме?
+- 1 ta | 1
+- 3 ta | 3
+- Chiqish yo'li umuman bo'lmaydi | Выходов вообще не бывает
++ 2 ta: «Ha» va «Yo'q» | 2: «Да» и «Нет»
+? Sikl sharti hech qachon yolg'on bo'lmasa nima bo'ladi?
+?? Что будет, если условие цикла никогда не станет ложным?
++ Cheksiz sikl hosil bo'ladi | Возникнет бесконечный цикл
+- Sikl umuman bajarilmaydi | Цикл вообще не выполнится
+- Sikl bir marta bajarilib to'xtaydi | Цикл выполнится один раз и остановится
+- Kompyuter avtomatik ravishda sharti tuzatib beradi | Компьютер автоматически исправит условие
+? 5 + 10 + 15 yig'indisi nechaga teng?
+?? Чему равна сумма 5 + 10 + 15?
+- 25 | 25
+- 20 | 20
+- 35 | 35
++ 30 | 30
+? Qaysi holatda shart operatori (if) kerak bo'ladi?
+?? В каком случае нужен условный оператор (if)?
+- Ikki sonni har doim, hech qanday shartsiz qo'shish uchun | Чтобы всегда, без всяких условий, просто складывать два любых числа
+- Ekranga bitta so'z chiqarish uchun | Чтобы вывести на экран одно слово
++ Son musbat yoki manfiy ekanini aniqlash uchun | Чтобы определить, положительное число или отрицательное
+- Dasturni nomlash uchun | Чтобы дать программе название
+? O'zgaruvchiga qiymat berish nima deyiladi?
+?? Как называется присвоение значения переменной?
+- O'chirish | Удаление
+- Chiqarish | Вывод
++ Qiymat berish (o'zlashtirish) | Присваивание
+- Kompilyatsiya (kodni tarjima qilish) | Компиляция (перевод кода)
+? Qaysi parol eng zaif?
+?? Какой пароль самый слабый?
++ 111111 | 111111
+- Qor$7Tog'!Yulduz | Qor$7Tog'!Yulduz
+- M3va#Bog'#2026! | M3va#Bog'#2026!
+- Kitob!Daryo9$Oy | Kitob!Daryo9$Oy
+? Parolni qachon albatta almashtirish kerak?
+?? Когда пароль обязательно нужно сменить?
+- Har kuni ertalab | Каждое утро
+- Hech qachon | Никогда
+- Faqat telefon yangi versiyaga yangilanganda | Только когда телефон обновился до новой версии
++ Akkaunt buzilganiga shubha bo'lsa | Если есть подозрение, что аккаунт взломан
+? Qaysi xabar fishing bo'lishi mumkin?
+?? Какое сообщение может быть фишингом?
++ «Hisobingiz bloklandi! 10 daqiqada havolaga o'tib parolni kiriting» | «Ваш аккаунт заблокирован! В течение 10 минут перейдите по ссылке и введите пароль»
+- «Ertaga dars soat 9:00 da boshlanadi» | «Завтра урок начинается в 9:00»
+- «Tug'ilgan kuningiz bilan!» | «С днём рождения!»
+- «Uy vazifasi: darslikning 15-betidagi 3 va 4-mashqlarni daftarga bajaring» | «Домашнее задание: выполните в тетради упражнения 3 и 4 на 15-й странице вашего учебника»
+? Raqamli iz nima uchun muhim?
+?? Почему цифровой след важен?
+- U faqat kompyuter va telefonning ishlash tezligiga ta'sir qiladi | Он влияет только на скорость работы компьютера и телефона
+- U faqat o'yinlarda hisobga olinadi | Он учитывается только в играх
+- Uning hech qanday ahamiyati yo'q | Он не имеет никакого значения
++ U kelajakda obro'ga va xavfsizlikka ta'sir qilishi mumkin | Он может повлиять на репутацию и безопасность в будущем
+? Elektron pochtaga notanish odamdan «.exe» fayl keldi. Nima qilish kerak?
+?? На почту пришёл файл «.exe» от незнакомого человека. Что делать?
++ Ochmaslik va xatni o'chirish | Не открывать и удалить письмо
+- Darhol ochib ko'rish | Сразу открыть
+- Do'stlarga yuborib, ular ochib ko'rsin | Отправить друзьям, пусть они откроют
+- Antivirusni o'chirib, faylni ishga tushirish | Отключить антивирус и запустить файл
+? Bir vaqtda ko'p dastur ochilganda kompyuter sekinlashsa, ko'pincha qaysi xotira yetishmaydi?
+?? Если компьютер тормозит, когда открыто много программ, какой памяти чаще всего не хватает?
+- Fleshka xotirasi | Памяти флешки
++ RAM (operativ xotira) | RAM (оперативной памяти)
+- Bulutdagi joy | Места в облаке
+- Monitor va videokarta xotirasi | Памяти монитора и видеокарты
+? Qaysi kengaytma video fayliga tegishli?
+?? Какое расширение относится к видеофайлу?
+- .txt | .txt
+- .jpg | .jpg
+- .xlsx | .xlsx
++ .mp4 | .mp4
+? Brauzerda «Yangilash» (Refresh) tugmasi nima qiladi?
+?? Что делает кнопка «Обновить» (Refresh) в браузере?
+- Brauzerni o'chiradi | Удаляет браузер
++ Sahifani qayta yuklaydi | Перезагружает страницу
+- Kompyuterni qayta yoqadi | Перезагружает компьютер
+- Brauzer tarixini va barcha saqlangan parollarni o'chiradi | Удаляет историю браузера и все сохранённые пароли
+? Hujjat havolasi «Anyone with the link — Editor» qilib qo'yilsa, qanday xavf bor?
+?? Какая опасность, если ссылку на документ сделать «Anyone with the link — Editor»?
+- Hujjat bir kundan keyin avtomatik ravishda o'chib ketadi | Документ через один день автоматически удалится навсегда
+- Hujjat ochilmay qoladi | Документ перестанет открываться
+- Hech qanday xavf yo'q | Никакой опасности нет
++ Havolani olgan har kim hujjatni o'zgartira oladi | Любой, у кого есть ссылка, сможет изменить документ
+
+# 8 | g8-variant-5 | 8-sinf CS · Mashq varianti 5 | 8 класс CS · Тренировочный вариант 5 | 50
+? Brauzerga sayt nomi yozilgach, birinchi navbatda nima sodir bo'ladi?
+?? Что происходит в первую очередь после ввода имени сайта в браузере?
+- Sahifa darhol fleshkadan ochiladi | Страница сразу открывается с флешки
++ DNS sayt nomiga mos IP-manzilni topadi | DNS находит IP-адрес, соответствующий имени сайта
+- Kompyuter qayta yuklanadi | Компьютер перезагружается
+- Antivirus barcha fayllarni o'chiradi va brauzerni yopadi | Антивирус удаляет все файлы на компьютере и закрывает браузер
+? Router (marshrutizator) IP-manzillar bilan nima qiladi?
+?? Что делает роутер (маршрутизатор) с IP-адресами?
+- Ularni o'chirib tashlaydi | Удаляет их
+- Ularni qog'ozga chop etadi | Печатает их на бумаге
++ Ma'lumotlarni kerakli manzilga yo'naltiradi | Направляет данные по нужному адресу
+- Ularni rasmga aylantirib, ekranda chiroyli ko'rsatadi | Превращает их в картинки и красиво показывает на экране
+? Windows, macOS va Linux nimalar?
+?? Что такое Windows, macOS и Linux?
+- Brauzerlar | Браузеры
++ Operatsion tizimlar | Операционные системы
+- Antivirus dasturlari | Антивирусные программы
+- Matn yozish va hujjatlarni tahrirlash uchun dasturlar | Программы для написания текста и редактирования документов
+? Qaysi guruhda faqat kiritish qurilmalari berilgan?
+?? В какой группе указаны только устройства ввода?
+- Monitor, printer, kolonka | Монитор, принтер, колонка
+- Printer, sichqoncha, proyektor | Принтер, мышь, проектор
++ Klaviatura, sichqoncha, mikrofon | Клавиатура, мышь, микрофон
+- Quloqchin, monitor, skaner va mikrofon birga | Наушники, монитор, сканер и микрофон вместе
+? Qaysi guruhda faqat chiqarish qurilmalari berilgan?
+?? В какой группе указаны только устройства вывода?
+- Klaviatura, skaner, mikrofon | Клавиатура, сканер, микрофон
++ Monitor, printer, kolonka | Монитор, принтер, колонка
+- Sichqoncha, monitor, veb-kamera | Мышь, монитор, веб-камера
+- Mikrofon, quloqchin va klaviatura birgalikda | Микрофон, наушники и клавиатура вместе
+? Eng kichik axborot birligi qaysi?
+?? Какая единица информации самая маленькая?
+- Bayt | Байт
++ Bit | Бит
+- Kilobayt | Килобайт
+- Gigabayt | Гигабайт
+? Algoritmni tasvirlash usullariga nima kiradi?
+?? Что относится к способам описания алгоритма?
++ So'z bilan, blok-sxema bilan va dastur kodi bilan | Словами, блок-схемой и программным кодом
+- Faqat rasm chizib | Только рисунком
+- Faqat musiqa orqali | Только с помощью музыки
+- Faqat jadval ko'rinishida, ustun va qatorlar bilan | Только в виде таблицы, со столбцами и строками
+? Algoritmning «tushunarlilik» xossasi nimani bildiradi?
+?? Что означает свойство алгоритма «понятность»?
++ Ijrochi har bir buyruqni bajara oladi | Исполнитель может выполнить каждую команду
+- Algoritmni faqat muallifi tushunadi | Алгоритм понимает только автор
+- Algoritm chet tilida yozilishi shart | Алгоритм обязательно пишется на иностранном языке
+- Algoritm imkon qadar uzun va murakkab so'zlar bilan yozilishi kerak | Алгоритм должен быть написан как можно длиннее и сложными словами
+? s = 12 bo'lsa, (s % 3 == 0) AND (s % 4 == 0) ifodasining qiymati qanday?
+?? Если s = 12, каково значение выражения (s % 3 == 0) AND (s % 4 == 0)?
++ Rost (true) | Истина (true)
+- Yolg'on (false) | Ложь (false)
+- 12 | 12
+- Xato (dastur ishlamaydi) | Ошибка (программа не работает)
+? m = 9 bo'lsa, (m == 1) OR (m == 10) ifodasining qiymati qanday?
+?? Если m = 9, каково значение выражения (m == 1) OR (m == 10)?
+- Rost (true) | Истина (true)
+- 9 | 9
++ Yolg'on (false) | Ложь (false)
+- Xato (dastur ishlamaydi) | Ошибка (программа не работает)
+? Flowchartda to'rtburchak ichiga odatda nima yoziladi?
+?? Что обычно записывают внутри прямоугольника в блок-схеме?
+- «Ha» yoki «Yo'q» savoli | Вопрос «Да» или «Нет»
+- Faqat «Start» so'zi | Только слово «Start»
++ Bajariladigan amal, masalan «s = s + 1» | Выполняемое действие, например «s = s + 1»
+- Hech narsa yozilmaydi, u doim bo'sh holda qoladi | Ничего не пишут, он всегда остаётся совершенно пустым
+? Flowchartda «son juftmi?» savoli qaysi belgida yoziladi?
+?? В каком блоке блок-схемы записывают вопрос «число чётное?»?
+- To'rtburchak | Прямоугольник
+- Parallelogramm | Параллелограмм
+- Oval | Овал
++ Romb (shart) | Ромб (условие)
+? Sikldagi hisoblagich (counter) nima uchun kerak?
+?? Зачем нужен счётчик (counter) в цикле?
++ Takrorlanishlar sonini sanash uchun | Чтобы считать количество повторений
+- Dasturni chiroyli qilish uchun | Чтобы сделать программу красивой
+- Faylni saqlash uchun | Чтобы сохранить файл
+- Kompyuterni o'chirib, qaytadan yoqish uchun | Чтобы выключить и снова включить компьютер
+? 1 dan 6 gacha bo'lgan sonlar yig'indisi nechaga teng?
+?? Чему равна сумма чисел от 1 до 6?
+- 15 | 15
+- 6 | 6
+- 18 | 18
++ 21 | 21
+? n = 10 bo'lsa, «If (n % 2 == 0) "Juft", aks holda "Toq"» natijasi nima?
+?? Если n = 10, какой результат у «If (n % 2 == 0) "Juft", иначе "Toq"»?
+- Toq | Toq
+- 10 | 10
++ Juft | Juft
+- Xato beradi | Выдаст ошибку
+? O'zgaruvchining qiymati dastur davomida o'zgarishi mumkinmi?
+?? Может ли значение переменной меняться во время работы программы?
+- Yo'q, hech qachon | Нет, никогда
+- Faqat kompyuter o'chirib-yoqilganda va qayta yuklanganda | Только когда компьютер выключают и снова включают
++ Ha, unga yangi qiymat berish mumkin | Да, ей можно присвоить новое значение
+- Faqat dastur nomi o'zgarganda | Только когда меняется название программы
+? Kuchli parol tuzishning yaxshi usuli qaysi?
+?? Какой хороший способ составить надёжный пароль?
++ Bir nechta tasodifiy so'z, raqam va belgilarni birlashtirish | Объединить несколько случайных слов, цифр и символов
+- Ismingizni ikki marta yozish | Дважды написать своё имя
+- Klaviaturadagi bir qatordagi harflarni ketma-ket bosish (masalan, qwerty) | Подряд нажать буквы одного ряда клавиатуры (например, qwerty)
+- Tug'ilgan sanangizni yozish | Написать дату рождения
+? Do'stingiz akkauntiga kirish uchun parolingizni so'radi. To'g'ri javob qaysi?
+?? Друг попросил ваш пароль, чтобы зайти в аккаунт. Какой ответ правильный?
+- Parolni aytish, chunki u do'st | Сказать пароль, ведь это друг
+- Parolni qog'ozga yozib berib, keyin bu haqda unutib qo'yish | Написать пароль на бумаге, отдать и потом забыть об этом
+- Parolni SMS orqali yuborish | Отправить пароль по SMS
++ Parolni hech kimga, hatto do'stga ham aytmaslik | Никому не говорить пароль, даже другу
+? Fishingdan himoyalanishning to'g'ri usuli qaysi?
+?? Какой правильный способ защиты от фишинга?
++ Havola manzilini diqqat bilan tekshirish va parolni faqat rasmiy saytda kiritish | Внимательно проверять адрес ссылки и вводить пароль только на официальном сайте
+- Barcha havolalarni tez ochish | Быстро открывать все ссылки
+- Har bir kelgan xatga javob yozib, unda o'z login va parolingizni ko'rsatib qo'yish | На каждое пришедшее письмо отвечать, обязательно указывая в ответе свой логин и пароль
+- Antivirusni butunlay o'chirib qo'yish | Полностью отключить антивирус
+? Qaysi harakat raqamli iz qoldiradi?
+?? Какое действие оставляет цифровой след?
+- Qog'ozga rasm chizish | Рисовать на бумаге
+- Kitob o'qish | Читать книгу
+- Do'st bilan yuzma-yuz, uyda o'tirib suhbatlashish | Разговаривать с другом лично, сидя у него дома
++ Saytda izoh yozish va rasm joylash | Писать комментарии и выкладывать фото на сайте
+? Ochiq (parolsiz) Wi-Fi tarmog'ida nimadan saqlanish kerak?
+?? Чего следует избегать в открытой (без пароля) сети Wi-Fi?
++ Bank va muhim akkauntlarga kirishdan | Входа в банковские и важные аккаунты
+- Ob-havoni ko'rishdan | Просмотра погоды
+- Soatni tekshirishdan | Проверки времени
+- Yangiliklar saytidagi oddiy maqolalarni o'qib chiqishdan | Чтения обычных статей на новостном сайте
+? Dastur ishga tushganda uning ma'lumotlari vaqtincha qayerda saqlanadi?
+?? Где временно хранятся данные программы, когда она запущена?
+- Printerda | В принтере
++ RAM da (operativ xotirada) | В RAM (оперативной памяти)
+- Monitorda | В мониторе
+- Klaviatura ichidagi xotirada | Во внутренней памяти клавиатуры
+? «.xlsx» kengaytmali fayl qaysi dasturda ochiladi?
+?? В какой программе открывается файл с расширением «.xlsx»?
+- Paint | Paint
+- Windows Media Player | Windows Media Player
+- Notepad | Notepad
++ Microsoft Excel | Microsoft Excel
+? Brauzerning «Inkognito» rejimi nima qiladi?
+?? Что делает режим «Инкогнито» в браузере?
+- Kompyuterni viruslardan to'liq himoya qiladi | Полностью защищает компьютер от вирусов
++ Tarixni va cookie fayllarni shu qurilmada saqlamaydi | Не сохраняет историю и файлы cookie на этом устройстве
+- Internetda sizni butunlay ko'rinmas qiladi | Делает вас полностью невидимым в интернете
+- Internet tezligini ikki baravar oshiradi va reklamalarni o'chiradi | Вдвое увеличивает скорость интернета и отключает рекламу
+? Hujjatni ulashgandan keyin bir kishiga endi kerak bo'lmasa nima qilish to'g'ri?
+?? Что правильно сделать, если после того, как поделились документом, одному человеку он больше не нужен?
+- Hujjatni butunlay o'chirib tashlash | Полностью удалить документ
+- Unga ham Owner huquqini berish | Дать ему тоже права Owner
+- Hech narsa qilmaslik, ruxsat qolaversin | Ничего не делать, пусть доступ остаётся
++ Uning ruxsatini olib tashlash | Удалить его доступ
