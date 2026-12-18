@@ -60,6 +60,7 @@ export async function AttemptView({
       select: {
         id: true,
         text: true,
+        imageUrl: true,
         type: true,
         points: true,
         options: {
@@ -97,6 +98,7 @@ export async function AttemptView({
     return {
       id: q.id,
       text: q.text,
+      imageUrl: q.imageUrl,
       points: q.points,
       options: optionOrderFor(attempt, q.id, q.options),
       // Davom etayotgan urinish hali baholanmagan: ko'rsatish uchun joyida tekshiriladi

@@ -24,6 +24,7 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { QuestionEditorDialog } from "./question-editor-dialog";
 import type { EditorQuestion } from "./types";
+import { QuestionImage } from "@/components/question-image";
 
 export function QuestionList({
   testId,
@@ -119,6 +120,7 @@ export function QuestionList({
                     <span>{q.points} ball</span>
                   </div>
                   <p className="break-words whitespace-pre-wrap">{q.text}</p>
+                  <QuestionImage src={q.imageUrl} />
                 </div>
                 {!readOnly && (
                   <div className="flex shrink-0 gap-1">

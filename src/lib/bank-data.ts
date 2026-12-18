@@ -196,6 +196,7 @@ export async function copyBankToTest(
       id: true,
       text: true,
       textRu: true,
+      imageUrl: true,
       type: true,
       points: true,
       options: {
@@ -215,6 +216,7 @@ export async function copyBankToTest(
           testId,
           text: q.text,
           textRu: q.textRu,
+          imageUrl: q.imageUrl,
           type: q.type,
           points: q.points,
           order: start + i,
@@ -233,6 +235,8 @@ type NewBankQuestion = {
   question: QuestionInput;
   /** Ruscha tarjima (testdan bankka saqlanganda): savol va variantlar tartibida */
   ru?: { text: string | null; options: (string | null)[] };
+  /** Savol rasmi (testdan bankka saqlanganda) */
+  imageUrl?: string | null;
   topicId: string;
   difficulty: Difficulty;
   explanation?: string | null;
@@ -272,6 +276,7 @@ async function addToBank(
           difficulty: item.difficulty,
           text: item.question.text.trim(),
           textRu: item.ru?.text?.trim() || null,
+          imageUrl: item.imageUrl ?? null,
           type: item.question.type,
           points: item.question.points,
           explanation: item.explanation ?? null,
@@ -310,6 +315,7 @@ export async function saveTestToBank(
     select: {
       text: true,
       textRu: true,
+      imageUrl: true,
       type: true,
       points: true,
       options: {
@@ -320,8 +326,9 @@ export async function saveTestToBank(
   });
   return addToBank(
     ownerId,
-    questions.map((question) => ({
+    questions.map(({ imageUrl, ...question }) => ({
       question,
+      imageUrl,
       ru: {
         text: question.textRu,
         options: question.options.map((o) => o.textRu),

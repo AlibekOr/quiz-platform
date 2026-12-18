@@ -47,6 +47,7 @@ export default async function TestPage({ params }: PageProps<"/test/[id]">) {
       id: true,
       text: true,
       textRu: true,
+      imageUrl: true,
       type: true,
       points: true,
       options: {
@@ -71,6 +72,7 @@ export default async function TestPage({ params }: PageProps<"/test/[id]">) {
       type: q.type,
       points: q.points,
       text: pickLocalized(locale, q.text, q.textRu),
+      imageUrl: q.imageUrl,
       options: optionOrderFor(attempt, q.id, q.options).map((o) => ({
         id: o.id,
         text: pickLocalized(locale, o.text, o.textRu),

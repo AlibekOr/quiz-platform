@@ -169,6 +169,8 @@ model Question {
   text                 String
   // Ruscha matn (ixtiyoriy)
   textRu               String?
+  // Savol rasmi (masalan, blok-sxema): public/ ichidagi fayl yo'li, "/questions/g8/..." kabi
+  imageUrl             String?
   type                 QuestionType  @default(SINGLE)
   points               Int           @default(1)
   order                Int
@@ -721,6 +723,7 @@ model BankQuestion {
   topic       Topic        @relation(fields: [topicId], references: [id], onDelete: NoAction)
   text        String
   textRu      String? // ruscha tarjima (ixtiyoriy); testga nusxa bilan o'tadi
+  imageUrl    String? // savol rasmi; testga nusxa bilan o'tadi
   type        QuestionType @default(SINGLE)
   difficulty  Difficulty   @default(MEDIUM)
   points      Int          @default(1)

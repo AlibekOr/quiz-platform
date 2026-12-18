@@ -357,6 +357,7 @@ export async function copySharedTest(
         select: {
           text: true,
           textRu: true,
+          imageUrl: true,
           type: true,
           points: true,
           order: true,

@@ -161,6 +161,7 @@ export async function TestEditView({
         questions={test.questions.map((q) => ({
           id: q.id,
           text: q.text,
+          imageUrl: q.imageUrl,
           type: q.type,
           points: q.points,
           options: q.options.map((o) => ({

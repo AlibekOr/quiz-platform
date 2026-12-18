@@ -39,10 +39,12 @@ import { useNow } from "./use-now";
 import { useTabGuard } from "./use-tab-guard";
 import { LanguageSwitcher } from "@/components/nav/language-switcher";
 import { useT } from "@/lib/i18n/client";
+import { QuestionImage } from "@/components/question-image";
 
 export type RunnerQuestion = {
   id: string;
   text: string;
+  imageUrl: string | null;
   type: "SINGLE" | "MULTIPLE";
   points: number;
   options: { id: string; text: string }[];
@@ -289,6 +291,7 @@ export function TestRunner({
         >
           {question.text}
         </p>
+        <QuestionImage src={question.imageUrl} />
         <fieldset className="flex flex-col gap-2" disabled={locked}>
           <legend className="sr-only">{t("Variantlar")}</legend>
           {question.options.map((o, i) => {

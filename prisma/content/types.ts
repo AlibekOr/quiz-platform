@@ -6,6 +6,8 @@ export type ContentOption = { text: Bilingual; isCorrect: boolean };
 
 export type ContentQuestion = {
   text: Bilingual;
+  /** Savol rasmi: public/ ichidagi yo'l, masalan "/questions/g8/sum.svg" */
+  image?: string;
   type: "SINGLE" | "MULTIPLE";
   points: number;
   options: ContentOption[];

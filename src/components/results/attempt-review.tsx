@@ -2,10 +2,12 @@ import { CheckIcon, XIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { getT } from "@/lib/i18n/server";
+import { QuestionImage } from "@/components/question-image";
 
 export type ReviewQuestion = {
   id: string;
   text: string;
+  imageUrl: string | null;
   points: number;
   options: { id: string; text: string; isCorrect: boolean }[];
   answer: { selectedOptionIds: string[]; isCorrect: boolean | null } | null;
@@ -39,6 +41,7 @@ export async function AttemptReview({
               )}
             </div>
             <p className="break-words whitespace-pre-wrap">{q.text}</p>
+            <QuestionImage src={q.imageUrl} />
             <ul className="flex flex-col gap-1 text-sm">
               {q.options.map((o, oi) => (
                 <li

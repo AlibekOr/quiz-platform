@@ -65,6 +65,7 @@ async function main() {
           create: test.questions.map((q, qi) => ({
             text: q.text.uz,
             textRu: q.text.ru,
+            imageUrl: q.image ?? null,
             type: q.type,
             points: q.points,
             order: qi,

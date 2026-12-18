@@ -475,6 +475,7 @@ export async function copyQuestions(
     orderBy: { order: "asc" },
     select: {
       text: true,
+      imageUrl: true,
       type: true,
       points: true,
       options: {

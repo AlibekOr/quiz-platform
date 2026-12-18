@@ -8,6 +8,7 @@ import type { ContentOption, ContentQuestion, ContentTest } from "./types";
  *   ?? Текст вопроса
  *   + To'g'ri javob | Правильный ответ
  *   - Noto'g'ri javob | Неверный ответ
+ *   ! /questions/g8/rasm.svg      (ixtiyoriy: savol rasmi, public/ ichida)
  *
  * Har bir savol — bitta to'g'ri (+) va uchta noto'g'ri (-) variant, 1 ball.
  * "|" dan keyingi ruscha matn bo'lmasa, variant ikki tilda bir xil (kod, son)
@@ -59,6 +60,11 @@ export function parseBlocks(source: string, file: string): ContentTest[] {
         options: [],
       };
       test.questions.push(question);
+      return;
+    }
+    if (line.startsWith("! ")) {
+      if (!question || question.image) return fail(n, "! dan oldin ? kerak");
+      question.image = line.slice(2).trim();
       return;
     }
     if (line.startsWith("+ ") || line.startsWith("- ")) {

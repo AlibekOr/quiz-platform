@@ -94,6 +94,7 @@ export default async function ResultPage({
           id: true,
           text: true,
           textRu: true,
+          imageUrl: true,
           points: true,
           options: {
             orderBy: { order: "asc" },
@@ -188,6 +189,7 @@ export default async function ResultPage({
               id: q.id,
               points: q.points,
               text: pickLocalized(locale, q.text, q.textRu),
+              imageUrl: q.imageUrl,
               options: optionOrderFor(attempt, q.id, q.options).map((o) => ({
                 id: o.id,
                 isCorrect: o.isCorrect,
