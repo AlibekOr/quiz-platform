@@ -71,12 +71,6 @@
 - Simmetriya va oltin kesim nisbatiga asoslangan muvozanat | Симметрия и баланс на основе золотого сечения
 - Kontrast | Контраст
 - Ritm | Ритм
-? Ekran o'quvchi (screen reader) foydalanuvchisi uchun eng muhim HTML amaliyoti qaysi?
-?? Какая практика HTML важнее всего для пользователя скринридера?
-+ Semantik teglar va alt matnlar | Семантические теги и тексты alt
-- Barcha ma'lumotni faqat rasmlar ichida, matnsiz, chiroyli qilib berish | Давать всю информацию только картинками, без текста, но красиво
-- Juda ko'p animatsiya | Очень много анимации
-- Kichik shrift | Мелкий шрифт
 ? Figma'da Auto Layout: padding 16 px, ichida 3 ta tugma, ular orasidagi gap 8 px, har bir tugma kengligi 100 px (gorizontal). Konteyner kengligi qancha?
 ?? Figma Auto Layout: padding 16 px, внутри 3 кнопки по 100 px, gap 8 px (горизонтально). Какова ширина контейнера?
 + 348 px
@@ -131,42 +125,6 @@
 - Ko'p rangli logotiplarni qonun bo'yicha ro'yxatdan o'tkazib bo'lmaydi | Многоцветные логотипы по закону нельзя зарегистрировать
 - Ranglar qimmat | Цвета дорогие
 - Kompyuter ko'p rangni ko'rsata olmaydi | Компьютер не покажет много цветов
-? <input type="password" minlength="8" required> maydoniga "abc123" yozilib forma yuborilsa nima bo'ladi?
-?? Что будет, если в <input type="password" minlength="8" required> ввести «abc123» и отправить форму?
-+ Brauzer yubormaydi: kamida 8 belgi kerak | Браузер не отправит: нужно минимум 8 символов
-- Forma muvaffaqiyatli yuboriladi va parol avtomatik 8 belgigacha to'ldiriladi | Форма отправится, а пароль автоматически дополнится до 8 символов
-- Sahifa yopiladi | Страница закроется
-- Maydon o'chadi | Поле удалится
-? <input type="radio" name="jins"> elementlaridan nechta birdaniga tanlanishi mumkin (bir xil name)?
-?? Сколько элементов <input type="radio" name="jins"> (с одинаковым name) можно выбрать одновременно?
-+ Faqat bitta | Только один
-- Hammasi birdaniga, chunki name bir xil bo'lsa ular bitta guruhga birlashmaydi | Все сразу, ведь при одинаковом name они не объединяются в группу
-- Ikkita | Два
-- Hech qaysi | Ни одного
-? <input type="url"> qanday qiymatni kutadi?
-?? Какое значение ожидает <input type="url">?
-+ https://site.uz kabi manzil | Адрес вида https://site.uz
-- Faqat telefon raqami va mamlakat kodi, masalan +998 | Только номер телефона с кодом страны, например +998
-- Rasm | Изображение
-- Sana | Дату
-? <img src="logo.png" alt=""> — bo'sh alt qachon to'g'ri?
-?? Когда пустой alt в <img src="logo.png" alt=""> правильный?
-+ Rasm faqat bezak bo'lsa | Если картинка чисто декоративная
-- Rasm sahifadagi eng muhim ma'lumotni (masalan, narx jadvalini) o'z ichiga olsa | Если на картинке самая важная информация (например, таблица цен)
-- Hech qachon | Никогда
-- Har doim | Всегда
-? <head> ichidagi <link rel="icon" href="favicon.ico"> nima qiladi?
-?? Что делает <link rel="icon" href="favicon.ico"> внутри <head>?
-+ Brauzer tabidagi kichik belgini qo'yadi | Ставит маленький значок на вкладке браузера
-- Sahifadagi barcha rasmlarni bitta ikonka bilan almashtirib, ularni kichraytiradi | Заменяет все картинки страницы одной иконкой и уменьшает их
-- CSS faylni ulaydi | Подключает CSS-файл
-- Shrift yuklaydi | Загружает шрифт
-? <section> va <article> farqi nimada?
-?? Чем <section> отличается от <article>?
-+ <article> mustaqil mazmun, <section> esa mavzuli bo'lim | <article> — самостоятельный контент, <section> — тематический раздел
-- <section> faqat rasmlar uchun, <article> esa faqat jadvallar uchun mo'ljallangan va boshqa hech narsaga ishlatilmaydi | <section> только для картинок, <article> только для таблиц, и больше ни для чего
-- Farqi yo'q | Разницы нет
-- <article> eskirgan | <article> устарел
 ? Persona va real foydalanuvchi farqi nimada?
 ?? Чем персона отличается от реального пользователя?
 + Persona — tadqiqotdan olingan umumlashgan obraz | Персона — обобщённый образ из исследования
@@ -179,6 +137,48 @@
 - Ekranning yuqori qismida tugmalar ishlamaydi, chunki u yerda faqat kamera joylashgan | Вверху экрана кнопки не работают, ведь там только камера
 - Pastda reklama turadi | Внизу стоит реклама
 - Tasodifan | Случайно
+? Do'kon ilovasida 4 ta kategoriya bor, har birida 6 tadan mahsulot. Katalog ekranida jami nechta mahsulot kartochkasi bo'ladi?
+?? В приложении магазина 4 категории, в каждой по 6 товаров. Сколько всего карточек товаров в каталоге?
+- 10
++ 24
+- 46
+- 6
+? Wireframe'da ekran 3 qismga bo'lingan: header, kontent, tab bar. Qaysi biri odatda eng ko'p joy egallaydi?
+?? В wireframe экран разделён на 3 части: header, контент, tab bar. Какая обычно занимает больше всего места?
+- Header
+- Tab bar
++ Kontent qismi | Область контента
+- Hammasi bir xil, teng joy egallaydi | Все занимают одинаково
+? Ilova sotib olish jarayoni 5 ekrandan 3 ekranga qisqartirildi. Ekranlar soni necha foizga kamaydi?
+?? Процесс покупки сократили с 5 экранов до 3. На сколько процентов уменьшилось число экранов?
+- 20%
+- 60%
+- 30%
++ 40%
+? 20 foydalanuvchidan 5 tasi «Ro'yxatdan o'tish» tugmasini topa olmadi. Bu necha foiz?
+?? 5 из 20 пользователей не нашли кнопку «Регистрация». Сколько это процентов?
++ 25%
+- 5%
+- 20%
+- 15%
+? Persona: «Bobur, 16 yosh, o'quvchi, telefonda ko'p vaqt o'tkazadi, sabri kam». Qaysi dizayn qarori unga mos?
+?? Персона: «Бобур, 16 лет, школьник, много времени в телефоне, мало терпения». Какое дизайн-решение ему подходит?
+- Uzun matnli ko'rsatmalar | Длинные текстовые инструкции
++ Tez yuklanadigan, qisqa va vizual mobil interfeys | Быстро загружающийся, короткий и визуальный мобильный интерфейс
+- Faqat kompyuter versiyasi | Только компьютерная версия
+- Har bir harakatdan oldin 3 marta tasdiqlash so'rash | Запрашивать подтверждение 3 раза перед каждым его действием в приложении
+? Tugmaning 4 ta holati (default, hover, pressed, disabled) va 2 ta o'lchami bor. Figma'da nechta variant chiziladi?
+?? У кнопки 4 состояния (default, hover, pressed, disabled) и 2 размера. Сколько вариантов рисуется в Figma?
+- 6
+- 4
++ 8
+- 2
+? Saytda menyuda 12 ta band bor va foydalanuvchilar kerakli bo'limni sekin topmoqda. Qaysi yechim to'g'ri?
+?? В меню сайта 12 пунктов, и пользователи медленно находят нужный раздел. Какое решение правильное?
+- Yana 5 ta band qo'shish | Добавить ещё 5 пунктов
+- Menyuni butunlay olib tashlash | Полностью убрать меню
+- Bandlarni hech qanday tartibsiz, tasodifiy joylashtirib chiqish | Расположить пункты в случайном порядке, без всякой системы
++ Bandlarni mantiqiy guruhlarga bo'lib, sonini kamaytirish | Сгруппировать пункты по смыслу и сократить их число
 
 # 9 | g9-blok-25 | 9-sinf UX/UI · Blok 25 — O'rta | 9 класс UX/UI · Блок 25 — Средний | 40
 ? Kartochka saralash (card sorting) usuli nimaga yordam beradi?
@@ -325,39 +325,39 @@
 - Rasmni bir nechta qismga bo'lib, ularni turli fayllarga saqlash usuli | Способ разрезать картинку на части и сохранить в разные файлы
 - Shrift turi | Тип шрифта
 - Fayl formati | Формат файла
-? <table> da <th scope="col"> nimani bildiradi?
-?? Что означает <th scope="col"> в <table>?
-+ Bu katak ustun sarlavhasi | Эта ячейка — заголовок столбца
-- Bu katak butun jadvalni yashirib, faqat bitta ustunni ko'rsatadi | Эта ячейка скрывает таблицу и показывает только один столбец
-- Ustun o'chiriladi | Столбец удаляется
-- Ustun rangi o'zgaradi | Меняется цвет столбца
-? <dl>, <dt>, <dd> teglari nima uchun ishlatiladi?
-?? Для чего используются теги <dl>, <dt>, <dd>?
-+ Atama va uning ta'rifi ro'yxati uchun | Для списка терминов и их определений
-- Jadvalning ustun va qatorlarini birlashtirib, uni rasmga aylantirish uchun | Чтобы объединить столбцы и строки таблицы и превратить её в картинку
-- Video qo'yish uchun | Для вставки видео
-- Forma yaratish uchun | Для создания формы
-? <input list="shaharlar"> va <datalist id="shaharlar"> birga nima beradi?
-?? Что дают вместе <input list="shaharlar"> и <datalist id="shaharlar">?
-+ Yozayotganda takliflar ro'yxati chiqadi | Подсказки при вводе
-- Foydalanuvchi faqat ro'yxatdan tanlay oladi, o'zi hech narsa yoza olmaydi va maydon qulflanadi | Можно только выбирать из списка, вводить нельзя, поле блокируется
-- Jadval yaratiladi | Создаётся таблица
-- Rasm chiqadi | Появляется картинка
-? <iframe> tegi nima uchun ishlatiladi?
-?? Для чего используется тег <iframe>?
-+ Sahifa ichiga boshqa sahifani joylash | Встроить другую страницу внутрь страницы
-- Sahifadagi barcha rasmlarni bitta ramkaga yig'ib, ularni avtomatik siqish | Собрать все картинки страницы в одну рамку и автоматически сжать
-- Matnni qalin qilish | Сделать текст жирным
-- Ro'yxat yaratish | Создать список
-? <input type="file" accept="image/*"> nimani bildiradi?
-?? Что означает <input type="file" accept="image/*">?
-+ Faqat rasm fayllarini tanlash taklif qilinadi | Предлагается выбирать только изображения
-- Faqat bitta piksel o'lchamidagi juda kichik rasmlar yuklanadi | Загружаются только крошечные картинки размером в один пиксель
-- Hech qanday fayl yuklab bo'lmaydi | Нельзя загрузить никакой файл
-- Video yuklanadi | Загружается видео
-? <meta name="robots" content="noindex"> nima qiladi?
-?? Что делает <meta name="robots" content="noindex">?
-+ Qidiruv tizimlariga sahifani indekslamaslikni aytadi | Просит поисковики не индексировать страницу
-- Sahifani faqat robotlar ko'ra oladigan qilib, odamlardan yashiradi | Делает страницу видимой только роботам и скрывает от людей
-- Sahifani tezlashtiradi | Ускоряет страницу
-- Rasmlarni yashiradi | Скрывает картинки
+? Usability testda 5 kishi qatnashdi, har biri 4 ta vazifa bajardi. Jami nechta vazifa kuzatildi?
+?? В юзабилити-тесте участвовали 5 человек, каждый выполнил 4 задания. Сколько всего заданий наблюдали?
++ 20
+- 9 ta | 9 шт.
+- 4
+- 5
+? Foydalanuvchilar to'lov sahifasida ko'p chiqib ketmoqda. Birinchi navbatda nima qilish kerak?
+?? Пользователи часто уходят со страницы оплаты. Что нужно сделать в первую очередь?
+- Darhol barcha ranglar va shriftlarni almashtirish | Сразу поменять на странице все цвета и все шрифты
++ Sababini tadqiqot va analitika orqali aniqlash | Выяснить причину через исследование и аналитику
+- To'lov sahifasini olib tashlash | Убрать страницу оплаты
+- Hech narsa qilmaslik | Ничего не делать
+? Dizayner bitta ekranda 3 xil asosiy (primary) tugma ishlatdi. Qanday muammo bor?
+?? Дизайнер использовал на одном экране 3 разные главные (primary) кнопки. В чём проблема?
+- Muammo yo'q | Проблемы нет
+- Tugmalar juda kam | Слишком мало кнопок
++ Foydalanuvchi asosiy harakat qaysi ekanini tushunmaydi | Пользователь не понимает, какое действие главное
+- Ekran juda bo'sh, zerikarli va rangsiz ko'rinib qoladi | Экран выглядит слишком пустым, скучным и бесцветным
+? Matn 14 px, qator oralig'i (line height) 1,5. Bir qatorning balandligi qancha?
+?? Текст 14 px, межстрочный интервал (line height) 1,5. Какова высота одной строки?
+- 15,5 px
+- 28 px
+- 14 px
++ 21 px
+? Foydalanuvchi testi natijasi: 8 kishidan 6 tasi ikonka ma'nosini tushunmadi. Eng to'g'ri qaror qaysi?
+?? Результат теста: 6 из 8 человек не поняли смысл иконки. Какое решение самое правильное?
++ Ikonkani almashtirish yoki yoniga matnli yozuv qo'shish | Заменить иконку или добавить рядом текстовую подпись
+- Ikonkani biroz kattalashtirib, boshqa hech narsani o'zgartirmaslik | Немного увеличить иконку и больше ничего не менять в интерфейсе
+- Foydalanuvchilarni o'qitish kerak deb hisoblash | Решить, что пользователей надо обучить
+- Ikonkaning rangini o'zgartirish yetarli | Достаточно поменять цвет иконки
+? Interfeysda 4 ta asosiy rang, 2 ta shrift va 3 ta tugma turi belgilangan hujjat nima deb ataladi?
+?? Как называется документ, где определены 4 основных цвета, 2 шрифта и 3 типа кнопок?
+- Texnik topshiriq serveri va ma'lumotlar bazasi | Сервер технического задания и база данных проекта
++ Uslub qo'llanmasi (style guide) yoki UI kit | Руководство по стилю (style guide) или UI kit
+- Persona | Персона
+- User flow

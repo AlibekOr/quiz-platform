@@ -1,58 +1,4 @@
 # 9 | g9-blok-28 | 9-sinf UX/UI · Blok 28 — O'rta + Qiyin | 9 класс UX/UI · Блок 28 — Средний + Сложный | 40
-? Jadval: 3 ustun, 3 qator. Birinchi ustunning 1-katagiga rowspan="3" berildi. 2- va 3-qatorlarda nechtadan <td> yoziladi?
-?? Таблица 3 × 3. Первой ячейке первого столбца задан rowspan="3". Сколько <td> пишется во 2-й и 3-й строках?
-+ 2 tadan | По 2
-- 3 tadan | По 3
-- 1 tadan | По 1
-- 0 | 0
-? <ol><li>A<ol><li>B</li></ol></li><li>C</li></ol> kodida "C" qaysi raqamda ko'rsatiladi?
-?? Каким номером будет показан «C» в коде <ol><li>A<ol><li>B</li></ol></li><li>C</li></ol>?
-+ 2
-- 3
-- 1
-- 1.2
-? <input type="number" step="0.5" min="0"> qaysi qiymatni qabul qilmaydi?
-?? Какое значение НЕ примет <input type="number" step="0.5" min="0">?
-+ 1.25
-- 1.5
-- 0
-- 10.5
-? Bir sahifada id="menu" ikki elementda ishlatildi. Qanday muammo bo'ladi?
-?? На странице id="menu" использован у двух элементов. Какая проблема?
-+ id yagona bo'lishi shart, havola va label noto'g'ri ishlaydi | id должен быть уникален, ссылки и label работают неверно
-- Hech qanday muammo yo'q, id ni istalgancha takrorlash mumkin va bu tavsiya etiladi | Никакой проблемы, id можно повторять сколько угодно, это даже рекомендуется
-- Sahifa ochilmaydi | Страница не откроется
-- Rasm yo'qoladi | Пропадёт картинка
-? <a href="#"> havolasini tugma sifatida ishlatish nima uchun accessibility uchun yomon?
-?? Почему использовать <a href="#"> как кнопку плохо для доступности?
-+ Ekran o'quvchi uni havola deb e'lon qiladi, <button> kerak | Скринридер объявит её ссылкой, нужен <button>
-- Havolalar klaviaturada umuman ishlamaydi va ularni Tab bilan tanlab bo'lmaydi | Ссылки вообще не работают с клавиатуры и не выбираются Tab
-- Rangi qizil bo'ladi | Цвет станет красным
-- Muammo yo'q | Проблемы нет
-? aria-label="Yopish" atributi qaysi holatda kerak?
-?? В каком случае нужен атрибут aria-label="Yopish"?
-+ Faqat ikonkali (matnsiz) tugmada | На кнопке только с иконкой (без текста)
-- Har bir paragraf va sarlavhada, ularni qidiruv tizimida yuqoriga chiqarish uchun | В каждом абзаце и заголовке, чтобы поднять их в поиске
-- Rasmni yashirish uchun | Чтобы скрыть картинку
-- Hech qachon | Никогда
-? <img src="grafik.png" alt="Grafik"> — nima uchun bu alt yetarli emas?
-?? <img src="grafik.png" alt="Grafik"> — почему такого alt недостаточно?
-+ Grafik nimani ko'rsatishi aytilmagan | Не сказано, что показывает график
-- alt matni har doim kamida 100 belgidan iborat bo'lishi qonun bilan talab qilinadi | alt по закону должен содержать минимум 100 символов
-- alt kerak emas | alt не нужен
-- Yetarli | Достаточно
-? Dekorativ ikonka ekran o'quvchidan yashirilishi uchun qaysi atribut ishlatiladi?
-?? Какой атрибут скрывает декоративную иконку от скринридера?
-+ aria-hidden="true"
-- hidden-reader="yes"
-- display-reader="none"
-- alt="hide-from-screen-reader"
-? Tab tugmasi bilan elementlar orasida yurish tartibi odatda nimaga bog'liq?
-?? От чего обычно зависит порядок перехода между элементами клавишей Tab?
-+ HTML'dagi elementlar tartibiga | От порядка элементов в HTML
-- Elementlarning rangiga va ekrandagi o'lchamiga, eng kattasidan boshlab | От цвета и размера элементов на экране, начиная с крупных
-- Alifbo tartibiga | От алфавита
-- Tasodifiy | Случайно
 ? Foydalanuvchi sayohati xaritasida (CJM) bosqichlar odatda qanday tartibda bo'ladi?
 ?? В каком порядке обычно идут этапы на карте пути клиента (CJM)?
 + Xabardorlik → tanlash → xarid → foydalanish → sodiqlik | Осведомлённость → выбор → покупка → использование → лояльность
@@ -95,7 +41,6 @@
 - G'ildirakda yonma-yon turgan va bir-biriga juda o'xshash 3 ta rang tusi | 3 соседних и очень похожих оттенка на круге
 - Bitta rang | Один цвет
 - Faqat kulrang | Только серый
-// ok
 ? HSL(0, 100%, 50%) qaysi rang?
 ?? Какой цвет у HSL(0, 100%, 50%)?
 + Qizil | Красный
@@ -104,7 +49,7 @@
 - Oq va qora orasidagi kulrang | Серый между белым и чёрным
 ? Matn o'lchamlari shkalasi: 16 × 1,25 ketma-ket (16, 20, 25...). Keyingi qiymat taxminan qancha?
 ?? Шкала размеров текста: 16 × 1,25 подряд (16, 20, 25...). Каково примерно следующее значение?
-+ ≈31 px | ≈31 px
++ ≈31 px
 - 30 px
 - 26 px
 - 40,5 px
@@ -174,75 +119,68 @@
 - Ulardan biri har doim zaxira uchun saqlanadi va hech qachon ishlatilmaydi | Один из них всегда хранится про запас и никогда не используется
 - Shunchaki chiroyli | Просто красиво
 - Shart emas | Необязательно
-
-? <input type="search"> oddiy type="text" dan nimasi bilan farq qiladi?
-?? Чем <input type="search"> отличается от обычного type="text"?
-+ Qidiruv uchun: ko'pincha tozalash tugmasi va mos klaviatura | Для поиска: часто есть кнопка очистки и подходящая клавиатура
-- U avtomatik ravishda Google'da qidiradi va natijalarni sahifaga joylaydi | Он автоматически ищет в Google и вставляет результаты на страницу
-- Farqi yo'q | Разницы нет
-- U faqat raqam qabul qiladi | Принимает только цифры
+? 16:9 nisbatdagi banner kengligi 1280 px. Uning balandligi qancha?
+?? Ширина баннера с соотношением 16:9 — 1280 px. Какова его высота?
+- 900 px
++ 720 px
+- 640 px
+- 1080 px
+? Tugma: balandlik 48 px, matn qatori 24 px. Yuqori va pastki padding teng bo'lsa, har biri qancha?
+?? Кнопка высотой 48 px, строка текста 24 px. Если верхний и нижний отступы равны, чему равен каждый?
+- 24 px
+- 8 px
++ 12 px
+- 16 px
+? Onlayn do'kon: 2000 tashrif, 60 xarid. Dizayn yangilangach 2000 tashrifdan 90 xarid bo'ldi. Konversiya necha foiz punktga oshdi?
+?? Интернет-магазин: 2000 визитов, 60 покупок. После редизайна — 90 покупок из 2000 визитов. На сколько процентных пунктов выросла конверсия?
+- 30
+- 3
+- 0,5
++ 1,5
+? Foydalanuvchi parolni tiklash uchun 7 ta qadamdan o'tadi va 40% i yarim yo'lda tashlab ketadi. Eng samarali yechim qaysi?
+?? Для восстановления пароля пользователь проходит 7 шагов, и 40% бросают на полпути. Какое решение самое эффективное?
++ Jarayonni bir-ikki qadamga qisqartirish (masalan, email orqali havola yuborish) | Сократить процесс до одного-двух шагов (например, отправить ссылку на email)
+- Har bir qadamga uzun tushuntirish matnlarini qo'shib, qadamlar sonini 9 taga yetkazish | Добавить длинные поясняющие тексты к каждому шагу и увеличить число шагов до 9
+- Har bir qadamni boshqa rangga bo'yash | Покрасить каждый шаг в свой цвет
+- Parolni tiklash funksiyasini olib tashlash | Убрать функцию восстановления пароля
+? Figma'da Auto Layout gorizontal: 3 ta element 80 px dan, gap 12 px, chap va o'ng padding 20 px. Konteyner kengligi qancha?
+?? Auto Layout в Figma горизонтальный: 3 элемента по 80 px, gap 12 px, отступы слева и справа по 20 px. Какова ширина контейнера?
+- 264 px
++ 304 px
+- 284 px
+- 316 px
+? Tadqiqotda 40 ta kuzatuv yozildi va affinity diagrammada 5 ta teng guruhga bo'lindi. Har bir guruhda nechta kuzatuv?
+?? В исследовании записано 40 наблюдений, на affinity-диаграмме их разбили на 5 равных групп. Сколько наблюдений в каждой группе?
+- 5
+- 35
++ 8
+- 45
+? Ikkita persona'ning maqsadlari bir-biriga zid: biri tezlikni, ikkinchisi batafsil sozlamalarni xohlaydi. Qaysi yechim yaxshi?
+?? Цели двух персон противоречат друг другу: одна хочет скорости, другая — подробных настроек. Какое решение хорошее?
+- Faqat bitta personani tanlab, ikkinchisini e'tiborsiz qoldirish | Выбрать одну персону и игнорировать вторую
+- Barcha oddiy va kengaytirilgan sozlamalarni birinchi ekranning o'ziga birdaniga joylashtirish | Сразу разместить все простые и расширенные настройки на самом первом экране приложения без групп
+- Ilovani ikkiga bo'lib, ikki xil dizayn qilish | Разделить приложение на два с разным дизайном
++ Asosiy oqimni tez va sodda qilib, kengaytirilgan sozlamalarni alohida bo'limga qo'yish | Сделать основной поток быстрым и простым, а расширенные настройки вынести в отдельный раздел
+? Typografik shkala 1,2 nisbatda, asosiy matn 20 px. Bir pog'ona yuqori sarlavha qancha?
+?? Типографическая шкала с коэффициентом 1,2, основной текст 20 px. Каков заголовок на одну ступень выше?
++ 24 px
+- 22 px
+- 40 px
+- 21,2 px
+? Ilovada xato xabarlari faqat qizil rang bilan ko'rsatilgan, ikonka va matn yo'q. Kim uchun bu muammo?
+?? В приложении ошибки показаны только красным цветом, без иконки и текста. Для кого это проблема?
+- Hech kim uchun | Ни для кого
++ Rangni farqlay olmaydigan foydalanuvchilar uchun | Для пользователей, не различающих цвета
+- Faqat dasturchilar uchun | Только для программистов
+- Faqat planshet va katta ekranli telefon foydalanuvchilari uchun | Только для пользователей планшетов и телефонов с большим экраном
+? 10 ta respondentning SUS natijalari yig'indisi 720. O'rtacha SUS bali qancha?
+?? Сумма результатов SUS 10 респондентов равна 720. Каков средний балл SUS?
+- 7,2
+- 720
++ 72
+- 82
 
 # 9 | g9-blok-29 | 9-sinf UX/UI · Blok 29 — Qiyin | 9 класс UX/UI · Блок 29 — Сложный | 40
-? Kod: <table><tr><td colspan="2">A</td></tr><tr><td>B</td><td>C</td><td>D</td></tr></table>. Muammo nimada?
-?? Код: <table><tr><td colspan="2">A</td></tr><tr><td>B</td><td>C</td><td>D</td></tr></table>. В чём проблема?
-+ Qatorlarda ustunlar soni mos emas (2 va 3) | В строках разное число столбцов (2 и 3)
-- <td> ichida harflar yozish mumkin emas, faqat raqamlar yozilishi kerak | Внутри <td> нельзя писать буквы, только цифры
-- colspan faqat <th> da ishlaydi | colspan работает только в <th>
-- Muammo yo'q | Проблемы нет
-? Kod: <label for="email">Pochta</label><input id="pochta" type="email">. Xato nimada?
-?? Код: <label for="email">Pochta</label><input id="pochta" type="email">. В чём ошибка?
-+ for va id mos emas | for и id не совпадают
-- type="email" HTML5 da mavjud emas va maydon oddiy matnga aylanib qoladi | type="email" нет в HTML5, и поле станет обычным текстом
-- label input'dan keyin bo'lishi kerak | label должен быть после input
-- Xato yo'q | Ошибки нет
-? <input required> ga faqat bo'sh joylar (probellar) yozilsa, brauzer odatda nima qiladi?
-?? Что обычно сделает браузер, если в <input required> ввести только пробелы?
-+ Qabul qiladi: probel ham belgi hisoblanadi | Примет: пробел тоже символ
-- Rad etadi, chunki brauzer har doim probellarni avtomatik o'chirib, maydonni bo'sh deb hisoblaydi | Отклонит, ведь браузер всегда удаляет пробелы и считает поле пустым
-- Sahifani yopadi | Закроет страницу
-- Xato chiqaradi | Выдаст ошибку
-? <form novalidate> atributi nima qiladi?
-?? Что делает атрибут <form novalidate>?
-+ Brauzer tekshiruvini o'chiradi | Отключает проверку браузера
-- Formani faqat haqiqiy va to'g'ri ma'lumotlar bilan yuborishga majbur qiladi | Заставляет отправлять форму только с верными данными
-- Formani yashiradi | Скрывает форму
-- Maydonlarni o'chiradi | Удаляет поля
-? autocomplete="off" atributi parol maydonida nima uchun ishlatilishi mumkin?
-?? Зачем на поле пароля может использоваться autocomplete="off"?
-+ Brauzer saqlangan qiymatni taklif qilmasligi uchun | Чтобы браузер не предлагал сохранённое значение
-- Parolni serverga shifrlangan holda yuborish va uni xakerlardan butunlay himoyalash uchun | Чтобы отправить пароль зашифрованным и полностью защитить от хакеров
-- Maydonni kattalashtirish uchun | Чтобы увеличить поле
-- Rang uchun | Для цвета
-? <meta http-equiv="refresh" content="5; url=/yangi"> nima qiladi?
-?? Что делает <meta http-equiv="refresh" content="5; url=/yangi">?
-+ 5 soniyadan keyin /yangi sahifaga o'tadi | Через 5 секунд переходит на /yangi
-- Sahifani 5 marta ketma-ket yangilab, keyin serverdan butunlay o'chirib tashlaydi | Обновляет страницу 5 раз подряд и удаляет с сервера
-- 5 ta yangi sahifa ochadi | Открывает 5 новых страниц
-- Hech narsa | Ничего
-? <script> tegidagi defer atributi nima qiladi?
-?? Что делает атрибут defer у тега <script>?
-+ Skript HTML o'qib bo'lingach bajariladi | Скрипт выполняется после разбора HTML
-- Skriptni butunlay o'chirib, uning o'rniga CSS faylni ulaydi | Удаляет скрипт и подключает вместо него CSS
-- Skriptni ikki marta bajaradi | Выполняет скрипт дважды
-- Sahifani to'xtatadi | Останавливает страницу
-? <link rel="preload"> qanday maqsadda ishlatiladi?
-?? Для чего используется <link rel="preload">?
-+ Muhim faylni oldindan yuklash | Заранее загрузить важный файл
-- Sahifani qidiruv tizimidan olib tashlash va uni hech kimga ko'rsatmaslik | Убрать страницу из поиска и никому не показывать
-- Rasmni o'chirish | Удалить картинку
-- Havola rangini o'zgartirish | Сменить цвет ссылки
-? <details open> atributi nima qiladi?
-?? Что делает атрибут <details open>?
-+ Blok ochiq holda ko'rsatiladi | Блок показывается раскрытым
-- Blokni butunlay yopib, uni foydalanuvchi hech qachon ocha olmaydigan qiladi | Полностью закрывает блок, и пользователь никогда его не откроет
-- Yangi oyna ochadi | Открывает новое окно
-- Video boshlanadi | Запускается видео
-? <dialog> tegi nima uchun mo'ljallangan?
-?? Для чего предназначен тег <dialog>?
-+ Modal yoki dialog oyna | Модальное или диалоговое окно
-- Ikki odam o'rtasidagi suhbat matnini avtomatik ravishda chat ilovasiga yuborish | Автоматически отправлять текст разговора двух людей в чат
-- Jadval | Таблица
-- Ro'yxat | Список
 ? Tadqiqotda 5 foydalanuvchi bilan test qilish nima uchun ko'pincha yetarli deyiladi?
 ?? Почему часто говорят, что для теста достаточно 5 пользователей?
 + Ular asosiy muammolarning ko'p qismini topadi | Они находят большую часть основных проблем
@@ -357,9 +295,69 @@
 - Ijtimoiy tarmoq lentasi uchun, chunki u yerda foydalanuvchi uzoq aylantirishni yoqtiradi | Для ленты соцсети, где пользователи любят долго листать
 - Rasm galereyasi uchun | Для фотогалереи
 - Hech qaysi | Ни для какой
-? Mobil formada type="email" ishlatishning qo'shimcha foydasi nima?
-?? Какая дополнительная польза от type="email" в мобильной форме?
-+ Telefonda @ belgili klaviatura ochiladi | На телефоне открывается клавиатура с @
-- Telefon foydalanuvchining pochta parolini avtomatik ravishda to'ldirib qo'yadi | Телефон автоматически подставит пароль от почты пользователя
-- Hech qanday | Никакой
-- Maydon kattalashadi | Поле увеличивается
+? Desktop maketi 1440 px kenglikda, kontent konteyneri 1200 px va markazda. Har bir yondagi bo'sh joy qancha?
+?? Макет desktop шириной 1440 px, контейнер контента 1200 px по центру. Каков отступ с каждой стороны?
+- 240 px
+- 60 px
+- 200 px
++ 120 px
+? Mobil ekran: 375 × 812 px. Header 56 px, tab bar 84 px. Kontent uchun qancha balandlik qoladi?
+?? Мобильный экран 375 × 812 px. Header 56 px, tab bar 84 px. Какая высота остаётся для контента?
++ 672 px
+- 756 px
+- 728 px
+- 640 px
+? First-click testida 50 kishidan 35 tasi birinchi urinishda to'g'ri joyni bosdi. Muvaffaqiyat darajasi qancha?
+?? В тесте первого клика 35 из 50 человек сразу кликнули правильно. Каков уровень успеха?
+- 35%
++ 70%
+- 65%
+- 50%
+? Foydalanuvchi bir mahsulotni topish uchun 3 ta menyu darajasidan o'tadi, har darajada 8 tadan band. Qaysi o'zgarish tanlash vaqtini ko'proq qisqartiradi?
+?? Чтобы найти товар, пользователь проходит 3 уровня меню по 8 пунктов. Какое изменение сильнее сократит время выбора?
+- Har darajaga yana 4 ta band qo'shish | Добавить ещё 4 пункта на каждом уровне
+- Bandlarni tartibsiz aralashtirish | Перемешать пункты без порядка
++ Bandlarni mantiqiy guruhlab, ko'p ishlatiladiganlarini yuqoriga chiqarish va qidiruv qo'shish | Сгруппировать пункты по смыслу, поднять часто используемые наверх и добавить поиск
+- Barcha 24 ta bandni bitta uzun ro'yxatga tasodifiy tartibda joylashtirib, guruhlarni olib tashlash | Случайно разместить все 24 пункта в одном длинном списке и полностью убрать все группы
+? Figma'da komponent: Size (S, M, L, XL) × State (Default, Hover, Focus, Disabled) × Type (Primary, Secondary). Jami nechta variant?
+?? Компонент в Figma: Size (S, M, L, XL) × State (Default, Hover, Focus, Disabled) × Type (Primary, Secondary). Сколько всего вариантов?
+- 10
+- 16
+- 24
++ 32
+? Matn #777777 oq fonda kontrast nisbati taxminan 4.48:1. WCAG AA bo'yicha oddiy matn uchun bu yetarlimi?
+?? Текст #777777 на белом фоне имеет контраст примерно 4.48:1. Достаточно ли этого для обычного текста по WCAG AA?
++ Yo'q, 4.5:1 dan biroz past, rangni to'qroq qilish kerak | Нет, немного ниже 4.5:1, цвет нужно сделать темнее
+- Ha, har qanday kontrast yetarli | Да, любой контраст достаточен
+- Ha, oddiy matn uchun ham 3:1 dan yuqori bo'lsa yetarli hisoblanadi | Да, для обычного текста тоже достаточно контраста выше 3:1
+- Kontrast WCAG'da tekshirilmaydi | Контраст в WCAG не проверяется
+? Ilova yangilangach, NPS so'rovida 100 kishidan 50 tasi promouter (9–10), 20 tasi detraktor (0–6). NPS qancha?
+?? После обновления в опросе NPS из 100 человек 50 — промоутеры (9–10), 20 — критики (0–6). Чему равен NPS?
+- 70
++ 30
+- 50
+- 20
+? Taqqoslash testida foydalanuvchilar eski dizaynda vazifani o'rtacha 80 soniyada, yangisida 60 soniyada bajarishdi. Vaqt necha foizga qisqardi?
+?? В сравнительном тесте пользователи выполняли задание в старом дизайне в среднем за 80 секунд, в новом — за 60. На сколько процентов сократилось время?
+- 20%
+- 33%
++ 25%
+- 60%
+? Dizayn tizimida ranglar «blue-500» kabi emas, «color-primary» kabi semantik nomlanadi. Buning asosiy foydasi nima?
+?? В дизайн-системе цвета называют семантически, например «color-primary», а не «blue-500». В чём главная польза?
+- Nomlar qisqaroq bo'ladi | Названия становятся короче
+- Ranglar nomlari faqat dasturchiga tushunarli bo'ladi, dizayner va jamoaning boshqa a'zolariga esa kerak emas | Названия цветов понятны только программисту, а дизайнеру и всей остальной команде они не нужны
+- Ranglar avtomatik yorqinroq bo'ladi | Цвета автоматически становятся ярче
++ Brend rangi o'zgarsa, nom va ishlatilish joylari o'zgarmay qoladi, faqat qiymat almashadi | При смене цвета бренда названия и места использования не меняются, меняется только значение
+? 4:3 nisbatdagi rasm balandligi 600 px. Uning kengligi qancha?
+?? Высота изображения с соотношением 4:3 — 600 px. Какова его ширина?
++ 800 px
+- 450 px
+- 900 px
+- 1200 px
+? Persona bo'yicha foydalanuvchi asosan avtobusda, bir qo'lda telefon bilan ilovadan foydalanadi. Qaysi dizayn qarori eng to'g'ri?
+?? По персоне пользователь в основном пользуется приложением в автобусе, держа телефон одной рукой. Какое дизайн-решение самое верное?
+- Asosiy tugmalarni ekranning yuqori burchagiga, kichik qilib joylashtirib qo'yish | Поставить основные кнопки маленькими в верхнем углу экрана, подальше от пальца
++ Asosiy tugmalarni ekranning pastki qismiga, barmoq yetadigan zonaga joylash | Разместить основные кнопки в нижней части экрана, в зоне досягаемости пальца
+- Ikki qo'l bilan bajariladigan murakkab imo-ishoralar qo'shish | Добавить сложные жесты, требующие двух рук
+- Matnni maydaroq qilish | Сделать текст мельче

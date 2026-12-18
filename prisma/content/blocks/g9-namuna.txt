@@ -1,0 +1,914 @@
+// 9-sinf UX/UI · I chorak imtihoniga mashq: namuna (Desktop'dagi PDF) va unga o'xshash 5 ta variant.
+// Faqat nazariy qism (25 savol); amaliy topshiriqlar platformada yo'q (yozma javob turi yo'q)
+
+# 9 | g9-namuna | 9-sinf UX/UI · Mashq testi — namuna | 9 класс UX/UI · Пробный тест — образец | 50
+? UI qisqartmasi nimani anglatadi?
+?? Что означает сокращение UI?
+- Unique Identifier — yagona belgi | Unique Identifier — уникальный идентификатор
++ User Interface — foydalanuvchi interfeysi | User Interface — пользовательский интерфейс
+- Universal Input — umumiy kiritish | Universal Input — универсальный ввод
+- User Information — foydalanuvchi ma'lumoti | User Information — информация о пользователе
+? UX qisqartmasi nimani anglatadi?
+?? Что означает сокращение UX?
+- User Exit — chiqish tugmasi | User Exit — кнопка выхода
+- User Example — foydalanuvchi namunasi | User Example — пример пользователя
++ User Experience — foydalanuvchi tajribasi | User Experience — пользовательский опыт
+- Ultra Extension — qo'shimcha kengaytma moduli | Ultra Extension — дополнительное расширение
+? Yaxshi foydalanuvchi interfeysining asosiy belgisi qaysi?
+?? Какой главный признак хорошего пользовательского интерфейса?
+- Imkon qadar ko'p rang va bezak | Как можно больше цветов и украшений
++ Sodda va tushunarli boshqaruv | Простое и понятное управление
+- Ko'p darajali yashirin menyular | Многоуровневые скрытые меню
+- Katta o'rnatish fayli hajmi | Большой размер установочного файла
+? Tugma bosilganda hech narsa o'zgarmasa, bu qanday muammo?
+?? Если при нажатии кнопки ничего не меняется, какая это проблема?
+- Faqat shrift o'lchami muammosi | Только проблема размера шрифта
+- Faqat ranglar va shriftlar noto'g'ri tanlanganidan kelib chiqadigan muammo | Проблема только из-за неправильно выбранных цветов и шрифтов
++ Qaytar aloqa (feedback) yo'qligi muammosi | Проблема отсутствия обратной связи (feedback)
+- Fayl formati bilan bog'liq muammo | Проблема, связанная с форматом файла
+? Accessibility (qulaylik) uchun matn va fon o'rtasida nima muhim?
+?? Что важно между текстом и фоном для доступности (accessibility)?
+- Imkon qadar ko'p animatsiya | Как можно больше анимации
++ Yetarli darajadagi rang kontrasti | Достаточный цветовой контраст
+- Juda kichik shrift o'lchami | Очень мелкий размер шрифта
+- Yashirin boshqaruv tugmalari va menyular | Скрытые кнопки управления и меню
+? Mobil interfeysda tugma qanday bo'lishi kerak?
+?? Какой должна быть кнопка в мобильном интерфейсе?
+- Imkon qadar kichkina va ixcham | Как можно меньше и компактнее
++ Barmoq bilan bosishga yetarlicha katta | Достаточно большой для нажатия пальцем
+- Ko'rinmas, faqat rang bilan | Невидимой, только цветом
+- Imkon qadar kichik va ixcham qilib, ko'rinmas darajada joylashtirilgan | Максимально маленькой и компактной, почти незаметной
+? Wireframe odatda qanday ko'rinishda bo'ladi?
+?? Как обычно выглядит wireframe?
++ Rangsiz, soddalashtirilgan tuzilma maketi | Бесцветный упрощённый макет структуры
+- To'liq rangli, bezatilgan va ishga tayyor yakuniy interfeys ko'rinishi | Полностью цветной, оформленный и готовый финальный интерфейс
+- To'liq rangli yakuniy dizayn | Полностью цветной финальный дизайн
+- Tayyor va ishlaydigan dastur kodi | Готовый работающий программный код
+? Prototip nima imkonini beradi?
+?? Что позволяет прототип?
++ Mahsulot ishlashini oldindan sinab ko'rish | Заранее проверить работу продукта
+- Dastur kodini shifrlab qo'yish | Зашифровать программный код
+- Mahsulotning bozorga chiqariladigan yakuniy tijorat versiyasi | Финальная коммерческая версия продукта для выпуска на рынок
+- Matnni boshqa tilga tarjima qilish | Перевести текст на другой язык
+? Foydalanuvchi testining asosiy maqsadi nima?
+?? Какова главная цель пользовательского тестирования?
++ Haqiqiy foydalanuvchida qiyinchiliklarni aniqlash | Выявить трудности у реального пользователя
+- Dastur kodidagi sintaktik va mantiqiy xatolarni avtomatik aniqlash | Автоматически найти синтаксические и логические ошибки в коде
+- Dastur kodini tezlashtirib berish | Ускорить программный код
+- Interfeysga ko'proq rang qo'shish | Добавить в интерфейс больше цвета
+? Persona nimaga asoslangan bo'lishi kerak?
+?? На чём должна основываться персона?
+- Dizaynerning shaxsiy xayoliga | На личной фантазии дизайнера
+- Butunlay tasodifiy tanlovga | На совершенно случайном выборе
++ Foydalanuvchilar haqidagi real tadqiqotga | На реальном исследовании пользователей
+- Dizaynerning shaxsiy didi va xayolidan to'liq kelib chiqqan taxmin | На догадке, полностью основанной на личном вкусе и фантазии дизайнера
+? Interfeys izchilligi (consistency) nimani anglatadi?
+?? Что означает согласованность (consistency) интерфейса?
+- Har bir sahifaning boshqacha bo'lishi | Что каждая страница разная
+- Ranglarning tez-tez va tasodifiy o'zgarib turishi | Частую, постоянную и случайную смену цветов
++ O'xshash elementlarning bir xil ishlashi | Одинаковую работу похожих элементов
+- Tugmalarning yashirin bo'lishi | Скрытость кнопок
+? Navigatsiya foydalanuvchiga nima beradi?
+?? Что даёт пользователю навигация?
+- Interfeys rang palitrasini | Цветовую палитру интерфейса
+- Matn uchun shrift turini | Тип шрифта для текста
+- Ilovada ishlatiladigan ranglar va shriftlar uslubini belgilash | Определение стиля цветов и шрифтов в приложении
++ Bo'limlar orasida oson harakatlanish | Лёгкое перемещение между разделами
+? Tipografiya nimani belgilaydi?
+?? Что определяет типографика?
++ Matnning o'qilishi va ko'rinishini | Читаемость и внешний вид текста
+- Serverning ishlash tezligi va texnik quvvatini belgilovchi omil | Фактор, определяющий скорость и техническую мощность сервера
+- Serverning ishlash tezligini | Скорость работы сервера
+- Faylning saqlanish formatini | Формат хранения файла
+? Kompozitsiya dizaynda nimaga xizmat qiladi?
+?? Чему служит композиция в дизайне?
+- Sahifaga parol qo'yishga | Установке пароля на страницу
+- Faylni kichraytirib berishga | Уменьшению файла
+- Barcha elementlarni tasodifiy va qoidasiz tarzda joylashtirishga | Случайному и беспорядочному размещению всех элементов
++ Elementlarni uyg'un joylashtirishga | Гармоничному размещению элементов
+? UI kit nima beradi?
+?? Что даёт UI kit?
+- Dastur kodidagi barcha xatolarni avtomatik topib tuzatadigan vosita | Инструмент, автоматически находящий и исправляющий все ошибки в коде
+- Qo'shimcha server quvvatini | Дополнительную мощность сервера
++ Tayyor, qayta ishlatiladigan komponentlar to'plami | Набор готовых переиспользуемых компонентов
+- Dastur xatolarining ro'yxatini | Список ошибок программы
+? Dizayn tizimi (design system) nima?
+?? Что такое дизайн-система (design system)?
+- Bir martalik ishlatiladigan rasm | Одноразовое изображение
+- Bir martalik ishlatiladigan, tayyor va o'zgarmas dizayn fayli | Одноразовый готовый и неизменный файл дизайна
++ Yagona qoidalar va komponentlar to'plami | Единый набор правил и компонентов
+- Foydalanuvchilar umumiy ro'yxati | Общий список пользователей
+? Maqsadli auditoriya kimlardan iborat?
+?? Из кого состоит целевая аудитория?
++ Mahsulot mo'ljallangan foydalanuvchilar | Пользователи, для которых предназначен продукт
+- Faqat loyihadagi dasturchilar | Только программисты проекта
+- Raqobatchi kompaniyalar | Компании-конкуренты
+- Mahsulotni ishlab chiqqan dizayn va dasturchilar jamoasi | Команда дизайнеров и программистов, создавшая продукт
+? Foydalanuvchi ssenariysi nimani tasvirlaydi?
+?? Что описывает пользовательский сценарий?
+- Loyihaning moliyaviy rejasini | Финансовый план проекта
+- Serverlar o'rtasidagi aloqani | Связь между серверами
+- Dasturning ichki kod tuzilmasi va modullarini batafsil tasvirlaydi | Подробно описывает внутреннюю структуру кода и модули программы
++ Foydalanuvchining maqsadga erishish yo'lini | Путь пользователя к достижению цели
+? Rang tanlashda eng muhim jihat qaysi?
+?? Какой аспект самый важный при выборе цвета?
++ O'qilishi va mahsulot maqsadiga mos kelishi | Читаемость и соответствие цели продукта
+- Faqat moda tendensiyasi | Только модные тенденции
+- Faqat eng yorqin bo'lishi | Только чтобы был самым ярким
+- Faqat eng yorqin va diqqatni tortadigan ranglarni tanlash | Выбирать только самые яркие и привлекающие внимание цвета
+? Figma yoki Balsamiq qanday vositalar?
+?? Что за инструменты Figma или Balsamiq?
+- Video pleyer dasturlari | Видеоплееры
+- Ma'lumotlar bazasi dasturlari | Программы баз данных
+- Dasturning ichki kodi va serverlar o'rtasidagi aloqa jarayoni | Внутренний код программы и процесс связи между серверами
++ Dizayn va prototip yaratish vositalari | Инструменты для создания дизайна и прототипов
+? Bo'sh holat (empty state) ekrani nima uchun kerak?
+?? Зачем нужен экран пустого состояния (empty state)?
++ Ma'lumot yo'qligida foydalanuvchini yo'naltirish | Направить пользователя, когда данных нет
+- Serverni to'xtatib qo'yish uchun | Чтобы остановить сервер
+- Faylni butunlay o'chirish uchun | Чтобы полностью удалить файл
+- Ma'lumot ko'p bo'lganida sahifani butunlay yopib qo'yish uchun | Чтобы полностью закрыть страницу, когда данных много
+? Katta sarlavha va kichik matn o'rtasidagi farq qanday ataladi?
+?? Как называется разница между крупным заголовком и мелким текстом?
+- Kompilyatsiya (kompilatsiya) | Компиляция (компилирование)
++ Vizual ierarxiya | Визуальная иерархия
+- Animatsiya | Анимация
+- Navigatsiya | Навигация
+? Interfeysdagi xato xabari qanday bo'lishi kerak?
+?? Каким должно быть сообщение об ошибке в интерфейсе?
+- Faqat texnik xato kodi bilan | Только с техническим кодом ошибки
+- Faqat texnik xato kodidan iborat, foydalanuvchiga tushunarsiz | Только из технического кода ошибки, непонятное пользователю
+- Umuman ko'rsatilmasligi kerak | Вообще не должно показываться
++ Tushunarli va yechim yo'lini ko'rsatadigan | Понятным и показывающим путь решения
+? Quyidagilardan qaysi biri UI elementi hisoblanadi?
+?? Что из перечисленного является элементом UI?
+- Tarmoq protokoli | Сетевой протокол
++ Slayder (slider) | Слайдер (slider)
+- Protsessor | Процессор
+- Server | Сервер
+? Dizayn qarorini tasdiqlashning eng ishonchli yo'li qaysi?
+?? Какой самый надёжный способ подтвердить дизайн-решение?
+- Dizayner yakka o'zi qaror qilishi | Дизайнер решает сам в одиночку
+- Eng ko'p rangli variantni tanlash | Выбрать самый цветной вариант
+- Dizaynerning o'zi yakka tartibda qabul qilgan shaxsiy qarori asosida | На основе личного решения, принятого дизайнером единолично
++ Haqiqiy foydalanuvchilarda sinab ko'rish | Проверить на реальных пользователях
+
+# 9 | g9-variant-1 | 9-sinf UX/UI · Mashq varianti 1 | 9 класс UX/UI · Тренировочный вариант 1 | 50
+? UI dizayner asosan nima bilan shug'ullanadi?
+?? Чем в основном занимается UI-дизайнер?
+- Server va ma'lumotlar bazasini sozlash va ularni himoyalash bilan | Настройкой сервера, базы данных и их защитой от взлома
++ Interfeysning ko'rinishi bilan: tugmalar, ranglar, shriftlar | Внешним видом интерфейса: кнопками, цветами, шрифтами
+- Faqat reklama matnlarini yozish bilan | Только написанием рекламных текстов
+- Kompyuterlarni ta'mirlash bilan | Ремонтом компьютеров
+? UX dizayner asosan nima bilan shug'ullanadi?
+?? Чем в основном занимается UX-дизайнер?
+- Faqat logotip chizish bilan | Только рисованием логотипов
+- Faqat dastur kodini tezlashtirish bilan | Только ускорением программного кода
++ Foydalanuvchining mahsulot bilan ishlash tajribasini qulay qilish bilan | Созданием удобного опыта работы пользователя с продуктом
+- Ilovani do'konda sotish, narxini belgilash va reklama kampaniyasi bilan | Продажей приложения в магазине, назначением цены и рекламой
+? Qaysi interfeys foydalanuvchi uchun qulayroq?
+?? Какой интерфейс удобнее для пользователя?
++ Kerakli narsani tez topish mumkin bo'lgan, tartibli interfeys | Упорядоченный интерфейс, где нужное быстро находится
+- Har bir ekranda o'nlab tugma va reklama bannerlari bor interfeys | Интерфейс с десятками кнопок и баннеров на каждом экране
+- Barcha funksiyalar yashirilgan interfeys | Интерфейс, где все функции спрятаны
+- Har safar ochilganda dizayni o'zgaradigan interfeys | Интерфейс, дизайн которого меняется при каждом открытии
+? Forma yuborilgach «Yuborilmoqda...» yozuvi chiqishi nima uchun kerak?
+?? Зачем после отправки формы показывается надпись «Отправляется...»?
+- Ekranni bezash uchun | Для украшения экрана
+- Foydalanuvchini chalg'itish uchun | Чтобы отвлечь пользователя
++ Foydalanuvchiga jarayon ketayotganini bildirish (qaytar aloqa) uchun | Чтобы сообщить пользователю, что процесс идёт (обратная связь)
+- Formani avtomatik o'chirib, sahifani boshidan qayta yangilab qo'yish uchun | Чтобы автоматически удалить форму и заново обновить всю страницу
+? Ko'rishi zaif foydalanuvchilar uchun matn qanday bo'lishi kerak?
+?? Каким должен быть текст для слабовидящих пользователей?
+- Juda kichik va och kulrang, ingichka shriftda | Очень мелким, светло-серым и тонким декоративным шрифтом
++ Yetarlicha katta va fonga nisbatan kontrastli | Достаточно крупным и контрастным по отношению к фону
+- Faqat qizil rangda | Только красным
+- Doim harakatlanib turadigan | Постоянно движущимся
+? Mobil ekranda bir-biriga juda yaqin turgan kichik tugmalar qanday muammo keltiradi?
+?? Какую проблему создают маленькие кнопки, расположенные очень близко на мобильном экране?
+- Ilova tezroq ishlaydi | Приложение работает быстрее
+- Hech qanday muammo yo'q, aksincha joy tejaladi | Никакой проблемы, наоборот, экономится место
++ Foydalanuvchi noto'g'ri tugmani bosib yuboradi | Пользователь нажимает не ту кнопку
+- Ekran rangi o'zgaradi | Меняется цвет экрана
+? Wireframe'ning asosiy maqsadi nima?
+?? Какова основная цель wireframe?
++ Sahifa tuzilmasi va elementlar joylashuvini rejalash | Спланировать структуру страницы и расположение элементов
+- Yakuniy ranglarni tanlash | Выбрать финальные цвета
+- Ilovani do'konga yuklash | Загрузить приложение в магазин
+- Tayyor dastur kodini yozish va uni serverga joylashtirish | Написать готовый код программы и разместить его на сервере
+? Prototip va wireframe'ning asosiy farqi nimada?
+?? В чём основное отличие прототипа от wireframe?
+- Prototip faqat qog'ozda chiziladi | Прототип рисуют только на бумаге
+- Farqi yo'q | Разницы нет
+- Wireframe har doim to'liq rangli, prototip esa rangsiz bo'ladi | Wireframe всегда полностью цветной и анимированный, а прототип — бесцветный
++ Prototipda ekranlar orasida bosib o'tish (interaktivlik) bor | В прототипе можно переходить между экранами по нажатию (интерактивность)
+? Foydalanuvchi testi paytida dizayner nima qilishi kerak?
+?? Что должен делать дизайнер во время пользовательского теста?
+- Foydalanuvchiga qaysi tugmani bosishni aytib turishi | Подсказывать пользователю, какую кнопку нажать
++ Kuzatishi va yozib olishi, yordam bermasligi | Наблюдать и записывать, не помогая
+- Foydalanuvchi o'rniga o'zi bajarishi | Выполнять задание вместо пользователя
+- Testni tezroq tugatish uchun foydalanuvchini shoshiltirishi | Торопить пользователя, чтобы быстрее закончить тест
+? Personani yaratish uchun ma'lumot qayerdan olinadi?
+?? Откуда берутся данные для создания персоны?
++ Intervyu, so'rovnoma va kuzatuvdan | Из интервью, опросов и наблюдений
+- Dizaynerning tasavvuridan | Из воображения дизайнера
+- Tasodifiy ismlar ro'yxatidan | Из списка случайных имён
+- Internetdagi mashhur odamlarning tarjimai holidan, tadqiqotsiz | Из биографий знаменитостей в интернете, без исследования
+? Izchillikka (consistency) misol qaysi?
+?? Какой пример согласованности (consistency)?
+- Har bir sahifada menyu boshqa joyda | На каждой странице меню в другом месте
+- Har bir ekranda tugmalar turli shakl, o'lcham va rangda bo'ladi | На каждом экране кнопки разной формы, размера и разного цвета
++ Barcha sahifalarda menyu bir joyda va bir xil ko'rinishda | На всех страницах меню в одном месте и выглядит одинаково
+- Sarlavhalar har safar boshqa shriftda | Заголовки каждый раз другим шрифтом
+? Yaxshi navigatsiyaning belgisi qaysi?
+?? Какой признак хорошей навигации?
+- Menyu bandlari nomsiz, faqat ranglar bilan | Пункты меню без названий, только цветами
++ Foydalanuvchi qayerda turganini va qayerga borishini biladi | Пользователь знает, где находится и куда может перейти
+- Bo'limlarga faqat qidiruv orqali, nomini aniq yozib kirish mumkin | В разделы можно попасть только через поиск, точно введя название
+- Menyu har 5 soniyada yashirinadi | Меню прячется каждые 5 секунд
+? Asosiy matn uchun qaysi shrift tanlovi yaxshi?
+?? Какой выбор шрифта хорош для основного текста?
+- Bezakli qo'lyozma shrift | Декоративный рукописный шрифт
+- Har bir so'z uchun boshqa shrift | Отдельный шрифт для каждого слова
+- Faqat katta harflar bilan yoziladigan qalin shrift | Жирный шрифт, набранный только заглавными печатными буквами
++ O'qilishi oson, oddiy shrift (masalan, sans-serif) | Простой легко читаемый шрифт (например, sans-serif)
+? Dizaynda «balans» nimani anglatadi?
+?? Что означает «баланс» в дизайне?
++ Sahifadagi elementlarning vizual og'irligi teng taqsimlanishi | Равномерное распределение визуального веса элементов на странице
+- Barcha elementlarning bir xil o'lcham va rangda bo'lishi shartligi | Обязательно одинаковые размер и цвет у всех элементов на странице
+- Sahifada faqat bitta element bo'lishi | Только один элемент на странице
+- Faylning hajmi | Размер файла
+? UI kit'dan foydalanish dizaynerga nima beradi?
+?? Что даёт дизайнеру использование UI kit?
+- Dasturni avtomatik yozib beradi | Автоматически пишет программу
++ Vaqtni tejaydi, elementlar bir xil uslubda bo'ladi | Экономит время, элементы получаются в одном стиле
+- Foydalanuvchi tadqiqotini almashtiradi | Заменяет исследование пользователей
+- Ilovaning server tomonini va ma'lumotlar bazasini avtomatik sozlaydi | Автоматически настраивает серверную часть и базу данных приложения
+? Dizayn tizimi qaysi muammoni hal qiladi?
+?? Какую проблему решает дизайн-система?
+- Internet tezligini oshiradi | Увеличивает скорость интернета
+- Dizaynerlarni keraksiz qiladi | Делает дизайнеров ненужными
++ Turli dizaynerlar va dasturchilar bir xil qoidalar bilan ishlaydi | Разные дизайнеры и программисты работают по единым правилам
+- Har bir dizaynerga o'z uslubida, hech qanday qoidasiz chizishga ruxsat beradi | Позволяет каждому дизайнеру рисовать в своём стиле без всяких правил
+? Bolalar uchun o'quv ilovasining maqsadli auditoriyasi kim?
+?? Кто целевая аудитория обучающего приложения для детей?
++ Bolalar (va ularning ota-onalari) | Дети (и их родители)
+- Faqat ilova dasturchilari | Только программисты приложения
+- Raqobatchi kompaniyalar | Компании-конкуренты
+- Bolalar bilan hech qanday aloqasi bo'lmagan barcha kattalar | Все взрослые, не имеющие отношения к детям
+? Foydalanuvchi ssenariysiga misol qaysi?
+?? Какой пример пользовательского сценария?
+- «Tugma rangi #2563EB» | «Цвет кнопки #2563EB»
+- «Serverda 16 GB xotira bor» | «На сервере 16 ГБ памяти»
++ «Jasur avtobus chiptasini telefonda 2 daqiqada sotib olmoqchi» | «Жасур хочет купить билет на автобус с телефона за 2 минуты»
+- «Logotip SVG formatda saqlangan va uning hajmi 24 KB, rangi ko'k» | «Логотип сохранён в формате SVG, весит 24 КБ и он синего цвета»
+? Bank ilovasi uchun qaysi rang tanlovi ko'proq mos?
+?? Какой выбор цветов больше подходит для банковского приложения?
+- Har bir ekranda kamalakning barcha yorqin ranglari birdaniga | Все яркие цвета радуги сразу и одновременно на каждом экране
+- Faqat neon va miltillovchi ranglar | Только неоновые и мигающие цвета
+- Matn va fon bir xil rangda | Текст и фон одного цвета
++ Ishonch uyg'otadigan, tinch va o'qilishi oson ranglar | Спокойные, вызывающие доверие и легко читаемые цвета
+? Balsamiq asosan nima uchun ishlatiladi?
+?? Для чего в основном используется Balsamiq?
+- Video montaj qilish uchun | Для монтажа видео
++ Tez wireframe chizish uchun | Для быстрого рисования wireframe
+- Ma'lumotlar bazasini boshqarish uchun | Для управления базой данных и сервером
+- Musiqa yozish uchun | Для записи музыки
+? Yangi foydalanuvchining «Sevimlilar» ro'yxati bo'sh. Ekranda nima bo'lishi yaxshi?
+?? У нового пользователя пустой список «Избранное». Что лучше показать на экране?
++ «Hali sevimlilar yo'q. Mahsulotdagi ♡ belgisini bosing» kabi yo'l-yo'riq | Подсказку вроде «Пока нет избранного. Нажмите ♡ на товаре»
+- Butunlay bo'sh oq ekran | Полностью пустой белый экран
+- «Error: list is empty»
+- Foydalanuvchini hech qanday ogohlantirishsiz ilovadan chiqarib yuborish kerak | Без всякого предупреждения выкинуть пользователя из приложения
+? Vizual ierarxiya nimaga yordam beradi?
+?? Чему помогает визуальная иерархия?
+- Fayl hajmini kamaytirishga | Уменьшить размер файла
+- Ilovani tezroq yuklashga | Быстрее загрузить приложение
++ Foydalanuvchi muhim ma'lumotni birinchi ko'rishiga | Чтобы пользователь первым увидел важную информацию
+- Barcha elementlarni bir xil o'lcham va rangda ko'rsatishga | Показать все элементы одинакового размера и одного цвета
+? Qaysi xato xabari yaxshi?
+?? Какое сообщение об ошибке хорошее?
+- «Invalid input»
+- «Xato 0x0045» | «Ошибка 0x0045»
+- «Siz yana noto'g'ri yozdingiz! Iltimos, diqqatliroq bo'ling!» | «Вы снова ввели неправильно! Пожалуйста, будьте внимательнее!»
++ «Email manzilda @ belgisi yo'q. Masalan: ali@mail.uz» | «В адресе email нет символа @. Например: ali@mail.uz»
+? Quyidagilardan qaysi biri UI elementi?
+?? Что из перечисленного является элементом UI?
+- Operatsion tizim (Windows yoki macOS) | Операционная система (Windows)
++ Checkbox (belgilash katagi) | Чекбокс (флажок)
+- Elektr kabeli | Электрический кабель
+- Protsessor | Процессор
+? Ikki dizayn varianti orasida tanlashning eng ishonchli usuli qaysi?
+?? Какой самый надёжный способ выбрать между двумя вариантами дизайна?
+- Rahbarga qaysi biri yoqsa, o'shani tanlash | Выбрать тот, что нравится руководителю
+- Tanga tashlash | Подбросить монетку
++ Ikkalasini haqiqiy foydalanuvchilarda sinab, natijani solishtirish | Проверить оба на реальных пользователях и сравнить результаты
+- Ko'proq rangli variantni tanlash, chunki u albatta yaxshiroq ko'rinadi | Выбрать более цветной вариант, потому что он точно выглядит лучше
+
+# 9 | g9-variant-2 | 9-sinf UX/UI · Mashq varianti 2 | 9 класс UX/UI · Тренировочный вариант 2 | 50
+? UI elementlariga nimalar kiradi?
+?? Что относится к элементам UI?
++ Tugmalar, maydonlar, ikonkalar, menyular | Кнопки, поля, иконки, меню
+- Protsessor va operativ xotira | Процессор и оперативная память
+- Server va tarmoq kabellari | Сервер и сетевые кабели
+- Kompaniya xodimlari va ularning ish jadvali | Сотрудники компании и их график работы
+? UX ning maqsadi nima?
+?? Какова цель UX?
+- Ilovani imkon qadar murakkab va chalkash qilish | Сделать приложение как можно сложнее и запутаннее
++ Foydalanuvchi maqsadiga oson va yoqimli yetishi | Чтобы пользователь легко и приятно достиг цели
+- Faqat chiroyli ranglar tanlash | Только выбрать красивые цвета
+- Faqat dastur kodini qisqartirish | Только сократить программный код
+? Yomon interfeysning belgisi qaysi?
+?? Какой признак плохого интерфейса?
+- Kerakli tugma darhol ko'rinadi | Нужная кнопка сразу видна
+- Har bir harakatga darhol tushunarli javob beriladi | На каждое действие сразу есть понятный отклик
++ Kerakli funksiyani topish uchun ko'p vaqt ketadi | На поиск нужной функции уходит много времени
+- Matn oson o'qiladi | Текст легко читается
+? Fayl yuklanayotganda progress bar ko'rsatish nimaga xizmat qiladi?
+?? Чему служит показ прогресс-бара при загрузке файла?
++ Qancha qolganini ko'rsatib, kutishni osonlashtiradi | Показывает, сколько осталось, и облегчает ожидание
+- Faylni o'chirib yuboradi | Удаляет файл
+- Internetni tezlashtiradi | Ускоряет интернет
+- Hech qanday foydasi yo'q, faqat ekranda joy egallaydi | Бесполезен, только зря занимает место на экране телефона
+? Accessibility nima?
+?? Что такое accessibility (доступность)?
+- Ilovaning narxi | Цена приложения
+- Faqat parol bilan kirish | Вход только по паролю
++ Mahsulotdan barcha, jumladan imkoniyati cheklangan odamlar ham foydalana olishi | Возможность пользоваться продуктом для всех, включая людей с ограниченными возможностями
+- Ilovaga faqat administrator va maxsus ruxsati bor ayrim xodimlargina kira olishi | Возможность входа в приложение только для администратора и сотрудников с особым доступом
+? Mobil ilovada asosiy tugmani qayerga qo'yish qulay?
+?? Куда удобно поставить главную кнопку в мобильном приложении?
+- Ekranning eng yuqori chap burchagiga, kichik qilib | В самый верхний левый угол, маленькой
+- Ekrandan tashqariga, aylantirib qidirib topiladigan joyga | За пределы экрана, чтобы её искали долгой прокруткой вниз
+- Matnning o'rtasiga, ko'rinmas qilib | В середину текста, незаметно
++ Ekranning pastki qismiga, bosh barmoq yetadigan joyga | В нижнюю часть экрана, куда дотягивается большой палец
+? Wireframe'da odatda nima bo'lmaydi?
+?? Чего обычно нет в wireframe?
+- Sahifa bloklarining joylashuvi va tartibi | Расположения и порядка всех блоков страницы
++ Yakuniy ranglar va haqiqiy fotosuratlar | Финальных цветов и настоящих фотографий
+- Tugmalar o'rni | Мест кнопок
+- Navigatsiya joyi | Места навигации
+? Prototipni foydalanuvchilarga ko'rsatishdan maqsad nima?
+?? Какова цель показа прототипа пользователям?
++ Mahsulot tayyor bo'lishidan oldin muammolarni topish | Найти проблемы до того, как продукт будет готов
+- Prototipni ularga sotish | Продать им прототип
+- Ularni dasturlashga o'rgatish | Научить их программировать
+- Dizaynerni maqtash va boshqa hech narsa qilmaslik uchun | Похвалить дизайнера и больше вообще ничего не делать
+? Foydalanuvchi testiga kimlarni taklif qilish kerak?
+?? Кого нужно приглашать на пользовательское тестирование?
+- Faqat loyiha dizaynerlarini | Только дизайнеров проекта
+- Faqat dasturchilarni | Только программистов
++ Mahsulotning haqiqiy yoki bo'lajak foydalanuvchilarini | Реальных или будущих пользователей продукта
+- Mahsulotga umuman qiziqmaydigan tasodifiy odamlarni, maqsadli auditoriyani hisobga olmasdan | Случайных людей, не интересующихся продуктом, без учёта целевой аудитории
+? Persona nima uchun kerak?
+?? Зачем нужна персона?
+- Ilovaning bosh sahifasiga chiroyli rasm qo'yish uchun kerak bo'ladi | Чтобы вставить красивую картинку на главную страницу приложения
++ Jamoaga foydalanuvchini aniq tasavvur qilishga yordam beradi | Помогает команде чётко представить пользователя
+- Foydalanuvchilar ro'yxatini sotish uchun | Чтобы продать список пользователей
+- Dizaynerning shaxsiy portfoliosi uchun | Для личного портфолио дизайнера
+? Ilovada bir xil harakat har ekranda boshqa ikonka bilan ko'rsatilsa, qaysi tamoyil buziladi?
+?? Если одно и то же действие на каждом экране показано другой иконкой, какой принцип нарушен?
++ Izchillik (consistency) | Согласованность (consistency)
+- Kontrast (ranglar farqi) | Контраст (разница между цветами)
+- Animatsiya | Анимация
+- Tezlik | Скорость
+? Saytning bosh menyusida nechta asosiy band bo'lgani ma'qul?
+?? Сколько основных пунктов желательно в главном меню сайта?
+- 30 tadan ko'p | Больше 30
+- Bitta ham bo'lmasligi kerak | Ни одного
++ Kam va aniq, taxminan 5–7 ta | Немного и чётко, примерно 5–7
+- Imkon qadar ko'p, har bir sahifa uchun alohida band | Как можно больше, отдельный пункт для каждой страницы
+? Tipografiyada ierarxiya qanday yaratiladi?
+?? Как создаётся иерархия в типографике?
+- Barcha matnni bir xil o'lchamda yozib | Набирая весь текст одним размером
+- Matnni tasodifiy ranglarda yozib | Набирая текст случайными цветами
+- Sarlavhani asosiy matndan kichikroq, ochroq va ingichkaroq qilib yozib | Делая заголовок меньше, светлее и тоньше, чем основной текст
++ Sarlavha, kichik sarlavha va matnni o'lcham va qalinlik bilan farqlab | Различая заголовок, подзаголовок и текст размером и толщиной
+? Kompozitsiyada elementlarni bir chiziq bo'ylab tekislash nima beradi?
+?? Что даёт выравнивание элементов по одной линии в композиции?
++ Tartib va tozalik hissi | Ощущение порядка и аккуратности
+- Tartibsizlik | Беспорядок
+- Fayl hajmining oshishi | Увеличение размера файла
+- Sahifaning sekin yuklanishini | Медленную загрузку всей страницы
+? UI kit tarkibiga nima kiradi?
+?? Что входит в состав UI kit?
+- Server sozlamalari | Настройки сервера
++ Tugmalar, maydonlar, kartochkalar va ikonkalar to'plami | Набор кнопок, полей, карточек и иконок
+- Foydalanuvchilar parollari | Пароли пользователей
+- Kompaniyaning moliyaviy hisobotlari va shartnomalari to'plami | Финансовые отчёты и договоры компании за год
+? Dizayn tizimiga nima kiradi?
+?? Что входит в дизайн-систему?
+- Faqat bitta logotip | Только один логотип
+- Faqat dasturchilar ro'yxati | Только список программистов
++ Komponentlar, ranglar, shriftlar va ulardan foydalanish qoidalari | Компоненты, цвета, шрифты и правила их использования
+- Faqat ofis manzili, telefon raqami, ish vaqti va rahbarlar ro'yxati | Только адрес офиса, номер телефона и часы работы компании
+? Maqsadli auditoriyani aniqlash nima uchun kerak?
+?? Зачем нужно определять целевую аудиторию?
+- Reklama uchun pul sarflamaslik uchun | Чтобы не тратить деньги на рекламу
++ Dizayn qarorlarini aniq foydalanuvchilar ehtiyojiga moslash uchun | Чтобы подстроить дизайн-решения под потребности конкретных пользователей
+- Dizaynni hamma uchun bir xil, hech kimga moslashtirmasdan qilish uchun | Чтобы сделать дизайн одинаковым для всех, ни под кого специально не подстраивая
+- Bu kerak emas | Это не нужно
+? Foydalanuvchi ssenariysida nima bo'lishi kerak?
+?? Что должно быть в пользовательском сценарии?
++ Foydalanuvchi, uning maqsadi va unga erishish qadamlari | Пользователь, его цель и шаги к ней
+- Faqat ranglar palitrasi | Только цветовая палитра
+- Faqat server nomi | Только имя сервера
+- Faqat dasturchilarning ish vaqti, maoshi va ta'til kunlari | Только рабочее время и зарплата программистов
+? Ranglar soni haqida qaysi tavsiya to'g'ri?
+?? Какая рекомендация о количестве цветов правильная?
+- Imkon qadar ko'p rang ishlatish | Использовать как можно больше цветов
+- Har bir tugma uchun alohida rang | Отдельный цвет для каждой кнопки
+- Faqat bitta rang, hatto matn va fon uchun ham bir xil rang ishlatish | Только один цвет, одинаковый даже для текста и фона, без всяких исключений
++ Cheklangan palitra: 1 asosiy, 1–2 qo'shimcha va urg'u rangi | Ограниченная палитра: 1 основной, 1–2 дополнительных и акцентный цвет
+? Figma'ning afzalligi qaysi?
+?? Какое преимущество у Figma?
++ Brauzerda ishlaydi va jamoa bilan birga ishlash mumkin | Работает в браузере, можно работать вместе с командой
+- Faqat bitta kompyuterda, internetsiz va jamoasiz ishlaydi | Работает только на одном компьютере, без интернета и команды
+- Faqat video tahrirlaydi | Только редактирует видео
+- Faqat matn yozadi | Только пишет текст
+? Qidiruv hech narsa topmaganda ko'rsatiladigan ekran qanday ataladi?
+?? Как называется экран, показываемый, когда поиск ничего не нашёл?
+- Splash screen (ochilish ekrani) | Splash screen (экран загрузки)
+- Footer | Футер
++ Bo'sh holat (empty state) | Пустое состояние (empty state)
+- Onboarding | Онбординг
+? Sahifada eng muhim tugmani qanday ajratish mumkin?
+?? Как выделить самую важную кнопку на странице?
+- Uni boshqalardan kichikroq, ochroq va kulrang qilib | Сделав её меньше, светлее остальных и серой
++ Kattaroq o'lcham va yorqin, kontrastli rang bilan | Большим размером и ярким контрастным цветом
+- Uni sahifa oxiriga yashirib | Спрятав её в конец страницы
+- Boshqa tugmalar bilan bir xil qilib | Сделав такой же, как остальные
+? Xato xabari qayerda ko'rsatilgani yaxshi?
+?? Где лучше показывать сообщение об ошибке?
+- Boshqa sahifada | На другой странице
+- Faqat email orqali ertasi kuni | Только по email на следующий день
++ Xato bo'lgan maydonning yonida | Рядом с полем, где ошибка
+- Hech qayerda | Нигде
+? Quyidagilardan qaysi biri UI elementi EMAS?
+?? Что из перечисленного НЕ является элементом UI?
+- Tugma | Кнопка
+- Ochiladigan ro'yxat (dropdown) | Выпадающий список (dropdown)
+- Ikonka | Иконка
++ Ma'lumotlar bazasi serveri | Сервер базы данных
+? Dizayn qarorini qabul qilishda nimaga tayanish kerak?
+?? На что нужно опираться при принятии дизайн-решения?
++ Tadqiqot natijalari va foydalanuvchi testlariga | На результаты исследований и пользовательских тестов
+- Faqat dizaynerning kayfiyatiga | Только на настроение дизайнера
+- Eng yangi moda rangiga | На самый модный цвет
+- Raqobatchi saytini hech narsa o'zgartirmasdan nusxalashga | На копирование сайта конкурента без каких-либо изменений
+
+# 9 | g9-variant-3 | 9-sinf UX/UI · Mashq varianti 3 | 9 класс UX/UI · Тренировочный вариант 3 | 50
+? «Interfeys» so'zi nimani anglatadi?
+?? Что означает слово «интерфейс»?
+- Kompyuterning ichki qismi | Внутренняя часть компьютера
++ Inson va qurilma o'rtasidagi muloqot vositasi | Средство взаимодействия человека и устройства
+- Dastur kodining nomi | Название программного кода
+- Faqat kompyuter ekranining o'lchami va uning yorqinligi | Только размер экрана компьютера и его яркость
+? Foydalanuvchi tajribasiga (UX) nima ta'sir qiladi?
+?? Что влияет на пользовательский опыт (UX)?
++ Tezlik, qulaylik, tushunarlilik va his-tuyg'ular | Скорость, удобство, понятность и эмоции
+- Faqat logotip rangi, ilova nomi va uning do'kondagi narxi | Только цвет логотипа и название приложения
+- Faqat serverning nomi | Только название сервера
+- Hech narsa | Ничего
+? Yaxshi interfeys uchun qaysi tamoyil muhim?
+?? Какой принцип важен для хорошего интерфейса?
+- Imkon qadar ko'p bezak | Как можно больше украшений
+- Har bir ekranda yangi uslub | Новый стиль на каждом экране
++ Oddiylik: keraksiz elementlarsiz | Простота: без лишних элементов
+- Barcha funksiyalarni menyu ichiga yashirish | Спрятать все функции внутрь меню
+? Tugmani bosganda u rangini biroz o'zgartirishi nima?
+?? Что такое небольшое изменение цвета кнопки при нажатии?
+- Dizayn xatosi | Ошибка дизайна
++ Bosilganini ko'rsatuvchi vizual qaytar aloqa | Визуальная обратная связь, показывающая нажатие
+- Reklama | Реклама
+- Ilovaning buzilganligi va qotib qolganligi belgisi | Признак того, что приложение сломалось и зависло
+? Accessibility uchun ma'noni faqat rang bilan ko'rsatmaslik nima uchun kerak?
+?? Почему для доступности нельзя передавать смысл только цветом?
+- Ranglar qimmat bo'lgani uchun | Потому что цвета дорогие
+- Ranglar ekranni sekinlashtirgani uchun | Потому что цвета замедляют экран
+- Ranglar interfeysda hech qachon ishlatilmasligi kerakligi uchun | Потому что цвета никогда нельзя использовать в интерфейсе
++ Rangni farqlay olmaydigan odamlar ham ma'noni tushunishi uchun | Чтобы смысл поняли и люди, не различающие цвета
+? Telefonda matn kiritish maydoni qanday bo'lishi kerak?
+?? Каким должно быть поле ввода текста на телефоне?
++ Barmoq bilan oson bosiladigan, yetarli balandlikda | Достаточной высоты, чтобы легко нажать пальцем
+- Imkon qadar ingichka, 5 px balandlikda | Как можно тоньше, высотой 5 px
+- Yozuvsiz va chegarasiz, ko'rinmas | Без подписи и границ, невидимым
+- Ekranning eng chekkasida, yarmi ko'rinmaydigan joyda | На самом краю экрана, наполовину скрытым от глаз
+? Wireframe qaysi bosqichda chiziladi?
+?? На каком этапе рисуют wireframe?
+- Mahsulot sotilgandan keyin | После продажи продукта
+- Dastur kodi to'liq yozilib, mahsulot sotuvga chiqqandan keyin | После того как код полностью написан и продукт вышел в продажу
++ Dizaynning boshlang'ich bosqichida, yakuniy dizayndan oldin | На начальном этапе дизайна, до финального дизайна
+- Hech qachon, u kerak emas | Никогда, он не нужен
+? Interaktiv prototip nimaga imkon beradi?
+?? Что позволяет интерактивный прототип?
+- Faylni arxivlashga | Заархивировать файл
++ Tugmalarni bosib, ekranlar orasida o'tib ko'rishga | Нажимать кнопки и переходить между экранами
+- Kompyuterni tezlashtirishga | Ускорить компьютер
+- Dasturni avtomatik yozishga va uni do'konga joylashga | Автоматически написать программу и выложить её в магазин
+? Foydalanuvchi testidan keyin nima qilinadi?
+?? Что делают после пользовательского теста?
+- Natijalar o'chirib tashlanadi | Результаты удаляют
+- Dizayn hech o'zgarmaydi | Дизайн никак не меняется
++ Topilgan muammolar asosida dizayn yaxshilanadi | Дизайн улучшают на основе найденных проблем
+- Foydalanuvchilarga xato qilgani uchun jarima beriladi | Пользователей штрафуют за допущенные ошибки
+? Persona'da odatda nimalar yoziladi?
+?? Что обычно пишут в персоне?
++ Ism, yosh, maqsadlar, muammolar va odatlar | Имя, возраст, цели, проблемы и привычки
+- Faqat telefon raqami va parol | Только номер телефона и пароль
+- Faqat dasturchining ismi | Только имя программиста
+- Faqat logotip, shrift va ranglar palitrasi | Только логотип, шрифт и цветовая палитра
+? Izchillik foydalanuvchiga nima beradi?
+?? Что даёт пользователю согласованность?
+- Interfeysni har safar qaytadan o'rganishga majbur qiladi | Заставляет каждый раз заново изучать весь интерфейс приложения
++ Interfeysni tez o'rganib, oson ishlatishga yordam beradi | Помогает быстро изучить интерфейс и легко им пользоваться
+- Ilova hajmini oshiradi | Увеличивает размер приложения
+- Hech narsa bermaydi | Ничего не даёт
+? Saytda foydalanuvchi adashib qolmasligi uchun nima kerak?
+?? Что нужно, чтобы пользователь не заблудился на сайте?
+- Menyuni olib tashlash | Убрать меню
+- Har bir sahifani butunlay boshqa dizaynda qilish | Сделать каждую страницу в совершенно другом дизайне
+- Barcha havolalarni bir xil «Bu yerga» deb yozish | Подписать все ссылки одинаково «Сюда»
++ Aniq menyu va hozirgi bo'limni ko'rsatish | Понятное меню и отображение текущего раздела
+? Bir sahifada juda ko'p xil shrift ishlatish nimaga olib keladi?
+?? К чему приводит использование слишком многих шрифтов на одной странице?
++ Tartibsiz va noprofessional ko'rinishga | К беспорядочному и непрофессиональному виду
+- Sahifa chiroyliroq va tushunarliroq bo'ladi | Страница становится красивее, понятнее и интереснее
+- Matn tezroq o'qiladi | Текст читается быстрее
+- Hech qanday ta'siri yo'q | Никакого влияния
+? Kompozitsiyada «fokus» (markaziy element) nima?
+?? Что такое «фокус» (центральный элемент) в композиции?
+- Eng kichik element | Самый маленький элемент
+- Sahifa chetidagi bo'sh joy va maydonlar | Пустое место и поля по самому краю всей страницы
++ Ko'z birinchi tushadigan asosiy element | Главный элемент, на который первым падает взгляд
+- Faylning nomi | Название файла
+? UI kit kim uchun foydali?
+?? Для кого полезен UI kit?
+- Faqat buxgalterlar uchun | Только для бухгалтеров
++ Dizaynerlar va dasturchilar uchun | Для дизайнеров и программистов
+- Faqat ilova foydalanuvchilari uchun | Только для пользователей приложения
+- Hech kim uchun | Ни для кого
+? Dizayn tizimi bilan UI kit'ning farqi nimada?
+?? В чём разница между дизайн-системой и UI kit?
+- Farqi yo'q, bu bir xil narsa | Разницы нет, это одно и то же
+- UI kit kattaroq, dizayn tizimi esa uning faqat kichik bir qismi bo'ladi, xolos | UI kit больше, а дизайн-система — лишь его небольшая малая часть
++ Dizayn tizimida komponentlar bilan birga qoidalar va tamoyillar ham bor | В дизайн-системе кроме компонентов есть правила и принципы
+- Dizayn tizimi faqat ranglardan iborat | Дизайн-система состоит только из цветов
+? Maqsadli auditoriyani o'rganish usuli qaysi?
+?? Какой метод изучения целевой аудитории?
++ So'rovnoma va intervyu o'tkazish | Проведение опросов и интервью
+- Logotipni chizish | Рисование логотипа
+- Server sozlash | Настройка сервера
+- Dizaynerning o'z fikriga to'liq tayanib, hech kim bilan gaplashmaslik | Полагаться только на своё мнение и ни с кем не разговаривать
+? Foydalanuvchi ssenariysi nimaga yordam beradi?
+?? Чему помогает пользовательский сценарий?
+- Server tezligini oshirishga | Увеличить скорость сервера
+- Logotip rangini tanlashga | Выбрать цвет логотипа
+- Dastur kodidagi xatolarni topish, tuzatish va serverni sozlashga | Найти и исправить все ошибки в программном коде на сервере
++ Foydalanuvchi qadamlarini tushunib, interfeysni shunga moslashga | Понять шаги пользователя и подстроить под них интерфейс
+? Interfeysda ranglarning ma'nosiga misol qaysi?
+?? Какой пример значения цветов в интерфейсе?
+- Ko'k — faqat reklama | Синий — только реклама
++ Qizil — xato yoki ogohlantirish, yashil — muvaffaqiyat | Красный — ошибка или предупреждение, зелёный — успех
+- Ranglarning hech qanday ma'nosi yo'q | Цвета ничего не означают
+- Qora — muvaffaqiyat, sariq — o'chirish, ko'k — xato xabari | Чёрный — успех, жёлтый — удаление, синий — сообщение об ошибке
+? Figma'da qayta ishlatiladigan element qanday ataladi?
+?? Как в Figma называется переиспользуемый элемент?
+- Layer | Слой (Layer)
+- Export | Экспорт (Export)
++ Komponent (Component) | Компонент (Component)
+- Comment (izoh qoldirish) | Комментарий (Comment)
+? Bo'sh holat ekranida nima bo'lishi kerak?
+?? Что должно быть на экране пустого состояния?
++ Tushuntirish va keyingi qadamni ko'rsatuvchi tugma | Пояснение и кнопка следующего шага
+- Faqat «0» raqami | Только цифра «0»
+- Hech narsa, bo'sh oq ekranning o'zi yetarli bo'ladi | Ничего, достаточно пустого белого экрана
+- Texnik xato kodi | Технический код ошибки
+? Vizual ierarxiya qanday yaratiladi?
+?? Как создаётся визуальная иерархия?
+- Barcha elementlarni bir xil o'lcham, rang va joyda qilib | Сделав все элементы одного размера, цвета и в одном месте
+- Elementlarni tasodifiy joylashtirib | Разместив элементы случайно
++ O'lcham, rang, kontrast va joylashuv orqali | С помощью размера, цвета, контраста и расположения
+- Faqat fayl nomini o'zgartirib | Только поменяв имя файла
+? Xato xabarining ohangi qanday bo'lishi kerak?
+?? Каким должен быть тон сообщения об ошибке?
+- Qo'pol va qattiq | Грубым и жёстким
+- Foydalanuvchini ayblovchi | Обвиняющим пользователя
+- Faqat texnik atamalar va xato kodlari bilan | Только с техническими терминами и кодами ошибок
++ Xushmuomala, foydalanuvchini ayblamaydigan | Вежливым, не обвиняющим пользователя
+? Interfeysda ishlatiladigan element qaysi?
+?? Какой из этих элементов используется в интерфейсе?
++ Ochiladigan ro'yxat (dropdown) | Выпадающий список (dropdown)
+- Router | Роутер
+- Operativ xotira (RAM, tezkor xotira) | Оперативная память (RAM, ОЗУ)
+- Kompilyator | Компилятор
+? Dizayn bo'yicha jamoada fikrlar har xil bo'lsa, qanday hal qilish to'g'ri?
+?? Как правильно поступить, если в команде разные мнения о дизайне?
+- Eng baland ovozda gapirgan odamning fikrini tanlash va boshqalarni tinglamaslik | Выбрать мнение того, кто громче всех говорит на встрече
++ Variantlarni foydalanuvchilarda sinab, ma'lumotga qarab tanlash | Проверить варианты на пользователях и выбрать по данным
+- Loyihani to'xtatish | Остановить проект
+- Barcha variantlarni bitta ekranga birlashtirish | Объединить все варианты на одном экране
+
+# 9 | g9-variant-4 | 9-sinf UX/UI · Mashq varianti 4 | 9 класс UX/UI · Тренировочный вариант 4 | 50
+? UI va UX qanday bog'liq?
+?? Как связаны UI и UX?
++ UI — ko'rinish, UX — umumiy tajriba; ular birga ishlaydi | UI — внешний вид, UX — общий опыт; они работают вместе
+- Ular hech qanday bog'liq emas | Они никак не связаны
+- UI faqat kompyuter uchun, UX esa faqat telefon uchun mo'ljallangan | UI только для компьютера, а UX — только для мобильного телефона
+- UX — bu UI'ning eski nomi | UX — это старое название UI
+? Qaysi biri UX muammosiga misol?
+?? Что является примером UX-проблемы?
+- Logotip ko'k rangda | Логотип синего цвета
++ Buyurtma berish uchun 10 ta ekrandan o'tish kerak | Чтобы сделать заказ, нужно пройти 10 экранов
+- Shrift sans-serif | Шрифт без засечек
+- Ilova ikonkasi dumaloq shaklda va ko'k rangda chizilgan | Иконка приложения круглой формы и синего цвета
+? Interfeysdagi elementlar juda ko'p bo'lsa nima bo'ladi?
+?? Что будет, если в интерфейсе слишком много элементов?
+- Foydalanuvchi tezroq ishlaydi | Пользователь работает быстрее
+- Interfeys tushunarliroq, boyroq va qiziqarliroq bo'lib qoladi | Интерфейс становится понятнее, богаче и интереснее
++ Foydalanuvchi chalg'iydi va kerakli narsani topa olmaydi | Пользователь отвлекается и не находит нужное
+- Hech narsa o'zgarmaydi | Ничего не меняется
+? Qaysi biri qaytar aloqaga (feedback) misol?
+?? Что является примером обратной связи (feedback)?
+- Ilova logotipi | Логотип приложения
+- Sahifa fon rangi | Цвет фона страницы
+- Menyu bandlari soni va ularning tartibi | Количество пунктов меню и порядок их расположения
++ Xabar yuborilgach «✓ Yuborildi» belgisi | Отметка «✓ Отправлено» после отправки сообщения
+? Yaxshi kontrastga misol qaysi?
+?? Какой пример хорошего контраста?
++ Oq fonda qora yoki to'q kulrang matn | Чёрный или тёмно-серый текст на белом фоне
+- Oq fonda och sariq yoki och kulrang matn | Светло-жёлтый или светло-серый текст на белом фоне
+- Kulrang fonda kulrang matn | Серый текст на сером фоне
+- Ko'k fonda to'q ko'k matn | Тёмно-синий текст на синем фоне
+? Mobil ilova uchun ikonkalar qanday bo'lishi kerak?
+?? Какими должны быть иконки для мобильного приложения?
+- Juda mayda, ingichka va detallarga boy, murakkab chizilgan | Очень мелкими, тонкими и с множеством мелких деталей внутри
++ Aniq, tushunarli va bosish uchun yetarli o'lchamda | Чёткими, понятными и достаточного размера для нажатия
+- Har biri boshqa uslubda | Каждая в своём стиле
+- Ma'nosi faqat dizaynerga tushunarli | Понятными по смыслу только дизайнеру
+? Wireframe'ni nimada chizish mumkin?
+?? На чём можно нарисовать wireframe?
+- Faqat 3D dasturda | Только в 3D-программе
+- Faqat Excel jadvalida | Только в таблице Excel
++ Qog'ozda yoki Balsamiq, Figma kabi dasturlarda | На бумаге или в программах вроде Balsamiq, Figma
+- Faqat dastur kodi yordamida, boshqa hech qanday usul yo'q | Только с помощью программного кода, другого способа нет
+? Prototip yaratishning asosiy foydasi nima?
+?? Какая основная польза от создания прототипа?
++ Dasturlashdan oldin g'oyani arzon va tez tekshirish | Дёшево и быстро проверить идею до программирования
+- Dasturchilarga ish qoldirmaslik | Не оставить работы программистам
+- Ilovani darhol sotish | Сразу продать приложение
+- Dizaynni hech kimga, hatto jamoaga ham ko'rsatmaslik | Никому не показывать дизайн, даже своей команде проекта
+? Foydalanuvchi testida qaysi savol yaxshi?
+?? Какой вопрос хорош на пользовательском тесте?
+- «Bu dizayn zo'r-ku, to'g'rimi?» | «Этот дизайн ведь отличный, правда?»
+- «Ko'k tugmani bosing» | «Нажмите синюю кнопку»
++ «Bu sahifada mahsulotni qanday qidirgan bo'lardingiz?» | «Как бы вы искали товар на этой странице?»
+- «Siz texnologiyani unchalik yaxshi bilmaysiz shekilli?» | «Вы, наверное, не очень хорошо разбираетесь в технологиях?»
+? Persona noto'g'ri tuzilsa nima bo'ladi?
+?? Что будет, если персона составлена неправильно?
+- Hech narsa, persona muhim emas | Ничего, персона не важна
++ Dizayn haqiqiy foydalanuvchilarga mos kelmaydi | Дизайн не подойдёт реальным пользователям
+- Ilova tezroq ishlaydi | Приложение будет работать быстрее
+- Dizayn keyinchalik o'z-o'zidan avtomatik to'g'rilanadi | Дизайн потом сам собой автоматически исправится
+? Ilovada barcha sarlavhalar bir xil shrift va o'lchamda bo'lishi qaysi tamoyilga misol?
+?? Пример какого принципа — одинаковый шрифт и размер всех заголовков в приложении?
+- Tasodifiylik | Случайность
+- Murakkablik | Сложность
++ Izchillik | Согласованность
+- Yashirinlik (hidden) | Скрытность (hidden)
+? Mobil ilovada navigatsiya uchun keng tarqalgan element qaysi?
+?? Какой элемент часто используется для навигации в мобильном приложении?
++ Pastki tab bar | Нижний таб-бар
+- Progress bar (yuklanish) | Прогресс-бар (загрузка)
+- Tooltip | Подсказка (tooltip)
+- Avatar | Аватар
+? Juda uzun qatorli matnni o'qish nima uchun qiyin?
+?? Почему трудно читать текст с очень длинными строками?
+- Harflar kichrayib, bir-biriga yopishib ketadi | Буквы уменьшаются и слипаются друг с другом
+- Rang o'zgaradi | Меняется цвет
+- Matn yo'qoladi | Текст исчезает
++ Ko'z keyingi qator boshini topishda adashadi | Глаз сбивается, ища начало следующей строки
+? Simmetrik va asimmetrik kompozitsiya farqi nimada?
+?? В чём разница между симметричной и асимметричной композицией?
++ Simmetrikda elementlar o'qqa nisbatan teng, asimmetrikda turlicha, lekin muvozanatli joylashadi | В симметричной элементы равны относительно оси, в асимметричной — разные, но уравновешенные
+- Asimmetrik kompozitsiya har doim xato, simmetrik esa har doim va hamma joyda to'g'ri hisoblanadi | Асимметричная композиция всегда ошибка, а симметричная всегда и везде считается единственно правильной
+- Farqi faqat rangda | Разница только в цвете
+- Simmetrik kompozitsiyada elementlar bo'lmaydi | В симметричной композиции нет элементов
+? UI kit'da tayyor tugma bo'lsa, dizayner uni qanday ishlatadi?
+?? Как дизайнер использует готовую кнопку из UI kit?
+- Har safar yangidan, boshqacha chizadi | Каждый раз рисует заново и по-другому
++ Nusxalab, kerakli ekranlarga qo'yadi | Копирует и ставит на нужные экраны
+- Uni o'chirib tashlaydi | Удаляет её
+- Dasturchidan chizib berishni so'raydi | Просит программиста нарисовать
+? Dizayn tizimiga misol qaysi?
+?? Какой пример дизайн-системы?
+- Microsoft Word (matn muharriri) | Microsoft Word (текстовый редактор)
+- Google Chrome
++ Google Material Design
+- Telegram
+? Keksa odamlar uchun ilova qilishda nimani hisobga olish kerak?
+?? Что нужно учитывать при создании приложения для пожилых людей?
+- Juda mayda shrift, ko'p animatsiya va yashirin menyular | Очень мелкий шрифт, много анимации и скрытые меню везде
+- Murakkab imo-ishoralar | Сложные жесты
++ Katta shrift, oddiy navigatsiya va aniq tugmalar | Крупный шрифт, простую навигацию и понятные кнопки
+- Faqat ingliz tilidagi interfeys | Интерфейс только на английском
+? «Persona» va «foydalanuvchi ssenariysi» farqi nimada?
+?? В чём разница между «персоной» и «пользовательским сценарием»?
+- Farqi yo'q | Разницы нет
+- Ssenariy — logotip, persona — rang | Сценарий — логотип, персона — цвет
+- Persona — dasturchi, ssenariy esa — server sozlamasi | Персона — программист, а сценарий — настройка сервера
++ Persona — kim, ssenariy — u nima qiladi va qanday | Персона — кто, сценарий — что и как он делает
+? Brend rangini tanlashda nimaga e'tibor beriladi?
+?? На что обращают внимание при выборе цвета бренда?
++ Brend xarakteri va auditoriyaga mosligiga | На соответствие характеру бренда и аудитории
+- Faqat dizaynerning sevimli rangiga | Только на любимый цвет дизайнера
+- Faqat eng arzon bo'yoqqa | Только на самую дешёвую краску
+- Raqobatchining rangini aynan takrorlashga | На точное повторение фирменного цвета конкурента
+? Quyidagilardan qaysi biri dizayn va prototip dasturi EMAS?
+?? Что из перечисленного НЕ является программой для дизайна и прототипов?
+- Figma
+- Sketch (macOS uchun) | Sketch (для macOS)
++ Microsoft Excel
+- Balsamiq
+? Bo'sh holat (empty state) nima uchun muhim?
+?? Почему важно пустое состояние (empty state)?
+- Faqat ilovani chiroyli qilish uchun, boshqa hech qanday ahamiyati yo'q | Только для красоты приложения, другого значения у него нет
++ Foydalanuvchi adashmasligi va keyin nima qilishni bilishi uchun | Чтобы пользователь не растерялся и знал, что делать дальше
+- Serverni tejash uchun | Для экономии сервера
+- Ma'lumotlarni o'chirish uchun | Для удаления данных
+? Gazeta sahifasida eng muhim sarlavha nima uchun eng katta yoziladi?
+?? Почему на газетной странице самый важный заголовок пишут самым крупным?
+- Qog'ozni tejash uchun | Для экономии бумаги
+- Tasodifan | Случайно
++ Eng muhim xabarni birinchi ko'rsatish uchun (vizual ierarxiya) | Чтобы главное сообщение увидели первым (визуальная иерархия)
+- Chunki gazetada boshqa o'lchamdagi shrift umuman yo'q va bo'lmaydi | Потому что в газете вообще нет и не бывает шрифтов другого размера
+? Qaysi xato xabari yomon, chunki foydalanuvchini ayblaydi?
+?? Какое сообщение об ошибке плохое, потому что обвиняет пользователя?
++ «Siz noto'g'ri qildingiz!» | «Вы сделали неправильно!»
+- «Parol kamida 8 ta belgidan iborat bo'lishi kerak» | «Пароль должен содержать не менее 8 символов»
+- «Internet aloqasi yo'q. Qayta urinib ko'ring» | «Нет подключения к интернету. Попробуйте снова»
+- «Bu email allaqachon ro'yxatdan o'tgan. Kirishni sinab ko'ring» | «Этот email уже зарегистрирован. Попробуйте войти»
+? Ikki holatdan birini tanlash (yoqish/o'chirish) uchun qaysi UI element mos?
+?? Какой UI-элемент подходит для выбора одного из двух состояний (вкл/выкл)?
+- Matn maydoni | Текстовое поле
+- Progress bar | Прогресс-бар
++ Toggle (almashtirgich) | Toggle (переключатель)
+- Breadcrumbs (yo'l zanjiri) | Хлебные крошки (путь навигации)
+? Dizayn qarorini tekshirishning qaysi usuli eng kam ishonchli?
+?? Какой способ проверки дизайн-решения наименее надёжен?
+- Foydalanuvchi testi | Пользовательский тест
+- A/B test | A/B-тест
+- Foydalanuvchilarni ularning o'z muhitida kuzatish | Наблюдение за пользователями в их привычной среде
++ Faqat dizaynerning shaxsiy didiga tayanish | Опора только на личный вкус дизайнера
+
+# 9 | g9-variant-5 | 9-sinf UX/UI · Mashq varianti 5 | 9 класс UX/UI · Тренировочный вариант 5 | 50
+? UI ga qaysi ish kiradi?
+?? Какая работа относится к UI?
++ Tugma uslubi va ranglarini chizish | Рисование стиля и цветов кнопки
+- Foydalanuvchilar bilan intervyu o'tkazish | Проведение интервью с пользователями
+- Server sozlash | Настройка сервера
+- Mahsulot strategiyasini va biznes rejasini yozish | Написание стратегии продукта и бизнес-плана
+? UX ga qaysi ish kiradi?
+?? Какая работа относится к UX?
+- Ikonka chizig'i qalinligini va ikonka rangini palitradan tanlab olish | Выбор толщины линии иконки и её цвета на экране из готовой палитры
++ Foydalanuvchilar bilan intervyu o'tkazib, ehtiyojlarini o'rganish | Проведение интервью с пользователями и изучение их потребностей
+- Shrift rangini almashtirish | Смена цвета шрифта
+- Kompyuter yig'ish | Сборка компьютера
+? «Intuitiv» interfeys qanday bo'ladi?
+?? Какой интерфейс называют «интуитивным»?
+- Faqat uzun qo'llanma to'liq o'qilgandan keyin tushuniladigan | Понятный только после полного чтения длинной инструкции
+- Har safar yordamchi chaqirishni talab qiladigan | Требующий каждый раз звать помощника
++ Ko'rsatmasiz ham qanday ishlatishni tushunsa bo'ladigan | Понятный в использовании даже без инструкций
+- Faqat dizaynerga tushunarli | Понятный только дизайнеру
+? Saqlash 10 soniya davom etadi, lekin ekranda hech narsa o'zgarmaydi. Nima qo'shish kerak?
+?? Сохранение длится 10 секунд, но на экране ничего не меняется. Что нужно добавить?
+- Ko'proq reklama | Больше рекламы
+- Yangi logotip va bosh sahifa uchun katta banner | Новый логотип и большой баннер на главной странице
+- Hech narsa | Ничего
++ Yuklanish belgisi yoki «Saqlanmoqda...» yozuvi | Индикатор загрузки или надпись «Сохраняется...»
+? Videoda subtitr bo'lishi kimga yordam beradi?
+?? Кому помогают субтитры в видео?
++ Eshitishda qiyinchiligi bor va ovozsiz ko'rayotganlarga | Людям с нарушением слуха и тем, кто смотрит без звука
+- Faqat dasturchilarga | Только программистам
+- Hech kimga | Никому
+- Faqat videoni yuklayotgan administrator va moderatorlarga | Только администратору и модераторам, загружающим видео
+? Mobil ilovada matn o'lchami juda kichik bo'lsa nima bo'ladi?
+?? Что будет, если размер текста в мобильном приложении слишком мелкий?
+- Ilova chiroyliroq va zamonaviyroq ko'rinadi, ekranga ko'proq narsa sig'ib ketadi | Приложение выглядит красивее и современнее, на экран помещается больше
++ O'qish qiyinlashadi, foydalanuvchi ekranni kattalashtirishga majbur bo'ladi | Читать трудно, пользователь вынужден увеличивать экран
+- Matn tezroq o'qiladi | Текст читается быстрее
+- Batareya tejaladi | Экономится батарея
+? Low-fidelity wireframe qanday bo'ladi?
+?? Как выглядит low-fidelity wireframe?
+- To'liq rangli, haqiqiy rasmlar va animatsiyalar bilan bezatilgan | Полностью цветной, с настоящими картинками и анимацией
+- Animatsiyali va ovozli | С анимацией и звуком
++ Oddiy chiziqlar va to'rtburchaklardan iborat qo'pol chizma | Грубый набросок из простых линий и прямоугольников
+- Tayyor ishlaydigan ilova | Готовое работающее приложение
+? Prototipda nimani tekshirish mumkin?
+?? Что можно проверить в прототипе?
++ Foydalanuvchi ekranlar orasida qanday o'tishini | Как пользователь переходит между экранами
+- Server qancha xotira ishlatishini | Сколько памяти использует сервер
+- Internet provayderining tezligini | Скорость интернет-провайдера
+- Ma'lumotlar bazasidagi jadvallar va yozuvlar sonini | Количество таблиц и записей в базе данных
+? Usability (qulaylik) testining natijasi nima?
+?? Что является результатом юзабилити-теста?
+- Ilovaning yangi logotipi | Новый логотип приложения
+- Dasturchilar maoshi | Зарплата программистов
+- Server ishlashi haqidagi texnik hisobot va loglar | Технический отчёт о работе сервера и его логи
++ Foydalanuvchilar qiynalgan joylar ro'yxati | Список мест, где пользователи затруднялись
+? Persona'da qaysi ma'lumot eng ko'p foyda beradi?
+?? Какая информация в персоне приносит больше всего пользы?
+- Sevimli ovqati, sevimli filmi, kiyim o'lchami va ko'zining rangi | Любимая еда, любимый фильм, размер одежды и цвет его глаз
++ Foydalanuvchining maqsadlari va duch keladigan muammolari | Цели пользователя и проблемы, с которыми он сталкивается
+- Pasport raqami | Номер паспорта
+- Ko'zining rangi | Цвет глаз
+? Bir ilovada «Saqlash» tugmasi bir joyda ko'k, boshqa joyda yashil bo'lsa nima bo'ladi?
+?? Что будет, если в одном приложении кнопка «Сохранить» в одном месте синяя, а в другом — зелёная?
+- Ilova chiroyliroq bo'ladi | Приложение станет красивее
+- Hech narsa | Ничего
++ Izchillik buziladi, foydalanuvchi chalkashadi | Нарушится согласованность, пользователь запутается
+- Tugmalar tezroq ishlaydi va chiroyliroq ko'rinadi | Кнопки будут работать быстрее и выглядеть красивее
+? Ilovada «Orqaga» tugmasi bo'lmasa qanday muammo bo'ladi?
+?? Какая проблема возникнет, если в приложении нет кнопки «Назад»?
++ Foydalanuvchi oldingi ekranga qayta olmay qoladi | Пользователь не сможет вернуться на предыдущий экран
+- Ilova tezlashadi | Приложение ускорится
+- Muammo yo'q | Проблемы нет
+- Ekran kattaroq bo'lib, unga ko'proq kontent sig'adi | Экран станет больше, и на него поместится больше контента
+? Sarlavha uchun qaysi tanlov to'g'ri?
+?? Какой выбор правильный для заголовка?
+- Asosiy matndan kichikroq va ochroq rangda | Меньше и светлее основного текста
+- Asosiy matn bilan aynan bir xil | Точно такой же, как основной текст
++ Asosiy matndan kattaroq va qalinroq | Крупнее и жирнее основного текста
+- Ko'rinmaydigan rangda | Невидимого цвета
+? Dizaynda hizalash (alignment) nima uchun kerak?
+?? Зачем в дизайне нужно выравнивание (alignment)?
+- Faylni kichraytirish uchun | Чтобы уменьшить файл
+- Ranglarni o'zgartirish uchun | Чтобы менять цвета
+- Sahifaga animatsiya va effektlar qo'shish uchun kerak bo'ladi | Чтобы добавить на страницу анимацию и разные эффекты
++ Elementlar tartibli va bir-biriga bog'liq ko'rinishi uchun | Чтобы элементы выглядели упорядоченно и связанно
+? UI kit'siz ishlansa qanday muammo bo'lishi mumkin?
+?? Какая проблема может быть при работе без UI kit?
++ Har ekranda tugmalar har xil chiziladi, vaqt ko'p ketadi | На каждом экране кнопки рисуются по-разному, уходит много времени
+- Hech qanday muammo bo'lmaydi | Никаких проблем не будет
+- Ilova avtomatik ravishda o'chib, qayta o'rnatilishi kerak bo'ladi | Приложение автоматически удалится и его придётся переустанавливать
+- Internet uziladi | Пропадёт интернет
+? Katta kompaniyalar dizayn tizimini nima uchun yaratadi?
+?? Зачем крупные компании создают дизайн-систему?
+- Dizaynerlarni ishdan bo'shatish uchun | Чтобы уволить дизайнеров
++ Barcha mahsulotlari bir xil uslubda va tez ishlab chiqilishi uchun | Чтобы все их продукты были в одном стиле и создавались быстро
+- Har bir mahsulotni butunlay boshqacha, bir-biriga o'xshamaydigan qilish uchun | Чтобы каждый продукт был совершенно другим и непохожим на остальные
+- Faqat reklama uchun | Только для рекламы
+? Maqsadli auditoriya noto'g'ri aniqlansa nima bo'ladi?
+?? Что будет, если целевая аудитория определена неправильно?
+- Mahsulot hammaga yoqadi | Продукт понравится всем
+- Hech narsa o'zgarmaydi | Ничего не изменится
+- Dizayn keyinchalik o'z-o'zidan avtomatik to'g'rilanib ketadi | Дизайн потом сам собой автоматически исправится, ничего делать не нужно
++ Mahsulot kerakli odamlarga yoqmaydi va foydalanilmaydi | Продукт не понравится нужным людям, и им не будут пользоваться
+? Ssenariy: «Madina kutubxonadan kitob band qilmoqchi». Birinchi qadam qaysi?
+?? Сценарий: «Мадина хочет забронировать книгу в библиотеке». Какой первый шаг?
++ Madina ilovani ochib, kitobni qidiradi | Мадина открывает приложение и ищет книгу
+- Madina kitobni o'qib bo'ladi | Мадина дочитывает книгу
+- Madina kitobni qaytaradi | Мадина возвращает книгу
+- Madina band qilinganini tasdiqlovchi xabar oladi | Мадина получает сообщение о подтверждении брони
+? Ogohlantirish (diqqat) xabarlari uchun odatda qaysi rang ishlatiladi?
+?? Какой цвет обычно используют для предупреждающих сообщений?
+- Pushti | Розовый
++ Sariq yoki to'q sariq | Жёлтый или оранжевый
+- Oq | Белый
+- Binafsha yoki pushti rang | Фиолетовый или розовый
+? Figma'da dizaynni dasturchiga ko'rsatishning qulay usuli qaysi?
+?? Какой удобный способ показать дизайн программисту в Figma?
+- Ekranni telefon kamerasida suratga olib yuborish | Сфотографировать экран на телефон и отправить
+- Dizaynni qog'ozga chizib berish | Нарисовать дизайн на бумаге
++ Fayl havolasini ulashish | Поделиться ссылкой на файл
+- Faylni o'chirib, qaytadan chizish | Удалить файл и нарисовать заново
+? Savat bo'sh bo'lganda qaysi ekran yaxshi?
+?? Какой экран лучше, когда корзина пуста?
+- Bo'sh oq ekran | Пустой белый экран
+- «Error 404»
+- «Siz hech narsa sotib olmadingiz! Nega? Darhol xarid qiling!» | «Вы ничего не купили! Почему? Немедленно сделайте покупку!»
++ «Savatingiz bo'sh» yozuvi va «Katalogga o'tish» tugmasi | Надпись «Ваша корзина пуста» и кнопка «Перейти в каталог»
+? Mahsulot kartochkasida nomi, narxi va uzun tavsifi bor. Odatda qaysilari eng ko'zga tashlanadigan qilinadi?
+?? На карточке товара есть название, цена и длинное описание. Что обычно делают самым заметным?
++ Mahsulot nomi va narxi | Название товара и цена
+- Uzun tavsif | Длинное описание
+- Mahsulot ID raqami (kodi) | ID-номер товара (артикул)
+- Kichik huquqiy izoh | Маленькая юридическая сноска
+? Formadagi xato qachon ko'rsatilgani yaxshi?
+?? Когда лучше показывать ошибку в форме?
+- Faqat ertasi kuni email orqali | Только на следующий день по email
++ Maydon to'ldirilgach yoki yuborishda, aniq joyi bilan | После заполнения поля или при отправке, с указанием места
+- Hech qachon | Никогда
+- Faqat forma to'liq o'chirilib, sahifa yangilangandan keyin | Только после полного удаления формы и обновления страницы
+? Rasmlarni chapga-o'ngga surib ko'rish uchun qaysi UI element ishlatiladi?
+?? Какой UI-элемент используют для пролистывания изображений влево-вправо?
+- Checkbox | Чекбокс
+- Breadcrumbs (yo'l zanjiri) | Хлебные крошки (путь)
++ Karusel (carousel) | Карусель (carousel)
+- Tooltip | Подсказка (tooltip)
+? Yangi dizayn eskisidan yaxshi ekanini qanday isbotlash mumkin?
+?? Как доказать, что новый дизайн лучше старого?
+- Dizaynerning so'zi bilan | Словами дизайнера
+- Yangi dizayn eskisidan ancha chiroyliroq va zamonaviyroq ko'rinishi bilan isbotlanadi, xolos | Тем, что новый дизайн выглядит намного красивее, ярче и современнее, чем старый дизайн
++ Foydalanuvchi testlari va ko'rsatkichlarni (masalan, vazifa bajarish vaqti) solishtirib | Сравнив пользовательские тесты и показатели (например, время выполнения задания)
+- Yangi dizaynni hech kimga ko'rsatmasdan | Никому не показывая новый дизайн

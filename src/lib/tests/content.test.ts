@@ -3,11 +3,16 @@ import { CONTENT_TESTS } from "../../../prisma/content";
 import { issueMessages, questionInputSchema } from "@/lib/validators/test";
 
 // Tayyor bloklar (prisma/content/blocks) ilovadagi savol qoidalariga mos bo'lishi shart.
-// To'g'ri javob hech qachon yagona eng uzun variant bo'lmasin (o'quvchilar shunga qarab topardi)
+// To'g'ri javob hech qachon yagona eng uzun variant bo'lmasin (o'quvchilar shunga qarab topardi).
+// Bloklar — 30 savol; 9-sinf imtihon mashqlari (g9-namuna, g9-variant-*) — 25 savol
+const isBlock = (key: string) => key.includes("-blok-");
+
 describe("tayyor testlar mazmuni", () => {
   it("har sinfga 10 ta blok, kalitlar va nomlar takrorlanmaydi", () => {
     for (const grade of [8, 9] as const)
-      expect(CONTENT_TESTS.filter((t) => t.grade === grade)).toHaveLength(10);
+      expect(
+        CONTENT_TESTS.filter((t) => t.grade === grade && isBlock(t.key)),
+      ).toHaveLength(10);
     const keys = CONTENT_TESTS.map((t) => t.key);
     expect(new Set(keys).size).toBe(keys.length);
     const titles = CONTENT_TESTS.map((t) => t.title.uz);
@@ -22,8 +27,9 @@ describe("tayyor testlar mazmuni", () => {
   });
 
   for (const test of CONTENT_TESTS) {
-    it(`${test.key}: 30 savol, ikki tilda to'g'ri`, () => {
-      expect(test.questions).toHaveLength(30);
+    const size = isBlock(test.key) ? 30 : 25;
+    it(`${test.key}: ${size} savol, ikki tilda to'g'ri`, () => {
+      expect(test.questions).toHaveLength(size);
       expect(test.title.ru).toBeTruthy();
       const errors: string[] = [];
       test.questions.forEach((question, i) => {

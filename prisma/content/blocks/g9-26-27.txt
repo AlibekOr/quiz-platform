@@ -1,70 +1,10 @@
 # 9 | g9-blok-26 | 9-sinf UX/UI · Blok 26 — O'rta | 9 класс UX/UI · Блок 26 — Средний | 40
-? Kodda nechta xato bor: <img src="a.png"><p>Matn</b></p>?
-?? Сколько ошибок в коде <img src="a.png"><p>Matn</b></p>?
-+ 2: alt yo'q va </b> ortiqcha | 2: нет alt и лишний </b>
-- 0: kod butunlay to'g'ri, brauzer hammasini xatosiz ko'rsatadi | 0: код полностью верный, браузер всё покажет без ошибок
-- 1: faqat <p> | 1: только <p>
-- 3 ta | 3
-? <p>Salom <strong>do'stlar</strong>!</p> kodida qaysi so'z qalin va muhim deb belgilanadi?
-?? Какое слово выделено как важное (жирным) в <p>Salom <strong>do'stlar</strong>!</p>?
-+ do'stlar
-- Salom
-- !
-- Salom do'stlar!
-? <a href="https://kun.uz" target="_blank" rel="noopener"> dagi rel="noopener" nima uchun?
-?? Зачем в <a href="https://kun.uz" target="_blank" rel="noopener"> нужен rel="noopener"?
-+ Yangi tab eski sahifani boshqara olmasligi uchun | Чтобы новая вкладка не могла управлять исходной
-- Havolani qidiruv tizimlarida birinchi o'ringa chiqarib, saytni tezlashtirish uchun | Чтобы вывести ссылку на первое место в поиске и ускорить сайт
-- Havolani yashirish uchun | Чтобы скрыть ссылку
-- Rangini o'zgartirish uchun | Чтобы сменить цвет
-? Jadvalda 2 ustun va 3 qator bor. Birinchi qatordagi katakka colspan="2" berildi. Jami nechta <td> yoziladi?
-?? В таблице 2 столбца и 3 строки. Ячейке в первой строке задали colspan="2". Сколько всего <td> нужно записать?
-+ 5
-- 6
-- 4
-- 3
-? <input type="number" min="0" max="100"> ga 150 kiritilib forma yuborilsa nima bo'ladi?
-?? Что будет, если в <input type="number" min="0" max="100"> ввести 150 и отправить форму?
-+ Brauzer xato ko'rsatib, yubormaydi | Браузер покажет ошибку и не отправит
-- Qiymat avtomatik ravishda 150 dan 15 ga qisqartirilib, forma yuboriladi | Значение автоматически сократится до 15, и форма отправится
-- Sahifa yopiladi | Страница закроется
-- Forma o'chadi | Форма удалится
 ? Maydonga faqat 6 ta raqam (masalan, pochta indeksi) kiritilishi kerak. Qaysi pattern to'g'ri?
 ?? В поле можно вводить только 6 цифр (например, индекс). Какой pattern верный?
 + pattern="[0-9]{6}"
 - pattern="6-digits"
 - pattern="[a-z]{6}"
 - pattern="{0-9}6"
-? <label><input type="checkbox"> Roziman</label> yozuvining afzalligi nima?
-?? В чём преимущество записи <label><input type="checkbox"> Roziman</label>?
-+ "Roziman" so'zini bosganda ham belgilanadi | Отмечается и по нажатию на слово «Roziman»
-- Checkbox avtomatik ravishda belgilangan holda qoladi va uni olib bo'lmaydi | Чекбокс всегда остаётся отмеченным, и снять его нельзя
-- Matn yo'qoladi | Текст исчезает
-- Hech qanday | Никакого
-? <button disabled> tugmasi bosilsa nima bo'ladi?
-?? Что произойдёт при нажатии на <button disabled>?
-+ Hech narsa, u faol emas | Ничего, она неактивна
-- Forma ikki marta yuboriladi va sahifa yangilanadi | Форма отправится дважды, и страница обновится
-- Sahifa yopiladi | Страница закроется
-- Tugma o'chadi | Кнопка удалится
-? HTML5 sahifa tuzilmasining to'g'ri tartibi qaysi?
-?? Какой порядок структуры страницы HTML5 правильный?
-+ header → nav → main → footer | header → nav → main → footer
-- footer → main → header → nav, chunki eng muhim narsa pastda turadi | footer → main → header → nav, ведь главное внизу
-- main → footer → nav → header | main → footer → nav → header
-- nav → footer → header → main | nav → footer → header → main
-? <aside> tegi odatda nima uchun ishlatiladi?
-?? Для чего обычно используется тег <aside>?
-+ Yon panel yoki qo'shimcha ma'lumot uchun | Для боковой панели или доп. информации
-- Sahifaning asosiy maqolasi va eng muhim mazmuni uchun, u faqat bitta bo'ladi | Для главной статьи и самого важного содержания, он один
-- Video uchun | Для видео
-- Forma uchun | Для формы
-? Saytda bitta sahifada nechta <main> bo'lishi kerak?
-?? Сколько <main> должно быть на одной странице сайта?
-+ Bitta | Один
-- Har bir bo'lim uchun alohida, ya'ni qancha ko'p bo'lsa, shuncha yaxshi | По одному на каждый раздел — чем больше, тем лучше
-- Hech qancha | Ни одного
-- Kamida 3 ta | Минимум 3
 ? Intervyu natijasida 12 kishidan 9 tasi "qidiruv topilmadi" muammosini aytdi. Bu muammo qanchalik keng tarqalgan?
 ?? По итогам интервью 9 из 12 человек назвали проблему «поиск не находит». Насколько она распространена?
 + 75% foydalanuvchida | У 75% пользователей
@@ -109,18 +49,16 @@
 - Hech narsa | Ничего
 ? Figma'da Variants ichida tugmaning "Hover" holatiga prototipda qanday o'tiladi?
 ?? Как в прототипе Figma перейти к состоянию «Hover» кнопки внутри Variants?
-+ While hovering → Change to (Hover) | While hovering → Change to (Hover)
++ While hovering → Change to (Hover)
 - Faylni yopib, yangi faylda Hover tugmasini qaytadan chizib qo'yish orqali | Закрыть файл и заново нарисовать кнопку Hover в новом файле
 - Rangni qo'lda o'zgartirib | Сменив цвет вручную
 - Bunday imkoniyat yo'q | Такой возможности нет
-// ok
 ? Figma'da Ctrl + Shift + H (Windows) nima qiladi?
 ?? Что делает Ctrl + Shift + H в Figma (Windows)?
 + Elementni yashiradi yoki ko'rsatadi | Скрывает или показывает элемент
 - Faylni boshqa foydalanuvchiga ulashib, unga egasi huquqini beradi | Делится файлом и передаёт другому права владельца
 - Matnni kattalashtiradi | Увеличивает текст
 - Elementni o'chiradi | Удаляет элемент
-// ok
 ? Figma'da Ctrl + Shift + L (Windows) nima qiladi?
 ?? Что делает Ctrl + Shift + L в Figma (Windows)?
 + Elementni qulflaydi yoki qulfdan chiqaradi | Блокирует или разблокирует элемент
@@ -151,10 +89,9 @@
 - Matnni boshqa tilga tarjima qilib, uni yangi qatlamga ko'chiradi | Переводит текст на другой язык и переносит в новый слой
 - Matnni o'chiradi | Удаляет текст
 - Shriftni yuklaydi | Загружает шрифт
-// ok
 ? Logotipning "favicon" varianti uchun qaysi o'lcham eng kichik standart?
 ?? Какой размер — самый маленький стандарт для варианта логотипа «favicon»?
-+ 16 × 16 px | 16 × 16 px
++ 16 × 16 px
 - 1920 × 1080 px
 - 500 × 500 px
 - 1024 × 768 px
@@ -170,81 +107,80 @@
 - Eng yorqin aksent rang, faqat tugmalar va havolalar uchun | Самый яркий акцентный цвет, только для кнопок и ссылок
 - Matn rangi | Цвет текста
 - Logotip rangi | Цвет логотипа
-? <video poster="kadr.jpg"> atributi nima qiladi?
-?? Что делает атрибут <video poster="kadr.jpg">?
-+ Video boshlanguncha rasm ko'rsatadi | Показывает картинку до начала видео
-- Videoni poster qilib chop etish uchun printerga yuboradi | Отправляет видео на принтер, чтобы напечатать постер
-- Videoni o'chiradi | Удаляет видео
-- Ovozni oshiradi | Увеличивает громкость
-
-? <q> va <blockquote> teglari farqi nimada?
-?? Чем отличаются теги <q> и <blockquote>?
-+ <q> qisqa iqtibos qator ichida, <blockquote> uzun iqtibos alohida blokda | <q> — короткая цитата в строке, <blockquote> — длинная отдельным блоком
-- <q> savollar uchun, <blockquote> esa javoblar uchun mo'ljallangan va boshqa joyda ishlatilmaydi | <q> предназначен для вопросов, а <blockquote> — для ответов, и больше они нигде не используются
-- Farqi yo'q | Разницы нет
-- Ikkalasi ham eskirgan | Оба устарели
+? Mobil ekran kengligi 360 px, chap va o'ngdan 16 px chekinish. Kontent uchun qancha kenglik qoladi?
+?? Ширина мобильного экрана 360 px, отступы слева и справа по 16 px. Какая ширина остаётся для контента?
+- 344 px
+- 376 px
++ 328 px
+- 320 px
+? Figma'da tugma: matn 80 px, chap va o'ng padding 24 px dan. Tugma kengligi qancha?
+?? В Figma кнопка: текст 80 px, отступы слева и справа по 24 px. Какова ширина кнопки?
+- 104 px
+- 152 px
+- 80 px
++ 128 px
+? A/B testda A sahifasi 500 tashrifdan 25 ta ro'yxatdan o'tish, B sahifasi 500 tashrifdan 40 ta berdi. B ning konversiyasi qancha?
+?? В A/B-тесте страница A дала 25 регистраций из 500 визитов, страница B — 40 из 500. Какова конверсия B?
++ 8%
+- 5%
+- 4%
+- 40%
+? Ilovada xabar yuborilgach, «Yuborildi» belgisi chiqmaydi. Qaysi evristika buzilgan?
+?? После отправки сообщения в приложении не появляется отметка «Отправлено». Какая эвристика нарушена?
+- Estetik va minimalistik dizayn | Эстетичный и минималистичный дизайн
++ Tizim holatining ko'rinishi | Видимость состояния системы
+- Moslashuvchanlik | Гибкость
+- Yordam va hujjatlar | Помощь и документация
+? Foydalanuvchi tasodifan rasmni o'chirdi va qaytara olmayapti. Qaysi evristika buzilgan?
+?? Пользователь случайно удалил фото и не может его вернуть. Какая эвристика нарушена?
+- Estetik dizayn | Эстетичный дизайн
+- Real dunyoga moslik (tanish so'z va belgilardan foydalanish usuli) | Соответствие реальному миру (использование знакомых слов и знаков)
++ Foydalanuvchi nazorati va erkinligi (bekor qilish imkoniyati) | Контроль и свобода пользователя (возможность отмены)
+- Yordam va hujjatlar | Помощь и документация
+? Ilovaning turli ekranlarida «Saqlash» tugmasi goh yuqorida, goh pastda turibdi. Qaysi tamoyil buzilgan?
+?? На разных экранах приложения кнопка «Сохранить» то вверху, то внизу. Какой принцип нарушен?
+- Kontrast | Контраст
+- Yaqinlik | Близость
+- Minimalizm (keraksiz elementlardan voz kechish) | Минимализм (отказ от лишних элементов)
++ Izchillik va standartlar | Согласованность и стандарты
+? Grid: 4 ustun, har biri 70 px, 3 ta oraliq 16 px dan, chetlarda chekinish yo'q. Umumiy kenglik qancha?
+?? Сетка: 4 колонки по 70 px, 3 промежутка по 16 px, без внешних отступов. Какова общая ширина?
++ 328 px
+- 280 px
+- 344 px
+- 296 px
+? Kartochka komponenti: rasm 160 px, ostida 12 px oraliq, sarlavha 24 px, 8 px oraliq, narx 20 px. Kartochka balandligi (padding'siz) qancha?
+?? Карточка: картинка 160 px, под ней отступ 12 px, заголовок 24 px, отступ 8 px, цена 20 px. Высота карточки (без padding)?
+- 204 px
++ 224 px
+- 212 px
+- 160 px
+? Persona yozilganda ma'lumotlar haqiqiy tadqiqotga emas, taxminga asoslangan bo'lsa, nima qilish kerak?
+?? Что нужно сделать, если данные персоны основаны на предположениях, а не на реальном исследовании?
+- Hech kimga aytmaslik | Никому не говорить
+- Personani o'chirib tashlash | Удалить персону
++ Buni ochiq qayd etib, keyin tadqiqot bilan tekshirish | Открыто отметить это и затем проверить исследованием
+- Uni hech qanday tekshiruvsiz yakuniy haqiqat deb qabul qilish | Принять её как окончательную истину без всякой проверки
+? Ilovada «Ro'yxatdan o'tish» formasida 10 ta maydon bor, ulardan 4 tasi majburiy. Qaysi yondashuv qulayroq?
+?? В форме регистрации 10 полей, 4 из них обязательные. Какой подход удобнее?
+- Barcha 10 ta maydonni birinchi ekranning o'zida, hech birini qoldirmasdan majburiy qilish | Сделать все 10 полей обязательными сразу на первом экране, не пропуская ни одного
+- Maydon nomlarini olib tashlash | Убрать названия полей
+- Majburiy maydonlarni belgilamaslik | Не отмечать обязательные поля
++ Avval faqat 4 ta majburiy maydonni so'rab, qolganini keyinroq to'ldirishga ruxsat berish | Сначала спросить только 4 обязательных поля, остальные позволить заполнить позже
+? Logotip 3 xil fonda (oq, qora, rangli) sinab ko'rildi va qora fonda ko'rinmay qoldi. Nima qilish kerak?
+?? Логотип проверили на 3 фонах (белый, чёрный, цветной), на чёрном он пропал. Что нужно сделать?
++ Qora fon uchun logotipning och (inversiya) variantini tayyorlash | Подготовить светлый (инверсный) вариант логотипа для тёмного фона
+- Qora fonni taqiqlash | Запретить чёрный фон
+- Hech narsa, bu normal | Ничего, это нормально
+- Logotipni butunlay o'zgartirib, yangi brend nomi bilan qayta chizish | Полностью поменять логотип и перерисовать его с новым названием бренда
+? Sahifada asosiy sarlavha 40 px, kichik sarlavha 24 px, matn 16 px. Ular orasidagi farq nimani yaratadi?
+?? На странице главный заголовок 40 px, подзаголовок 24 px, текст 16 px. Что создаёт разница между ними?
+- Tartibsizlik va tasodifiylik | Беспорядок и случайность
++ Tipografik ierarxiya | Типографическую иерархию
+- Xato | Ошибку
+- Animatsiya | Анимацию
 
 # 9 | g9-blok-27 | 9-sinf UX/UI · Blok 27 — O'rta | 9 класс UX/UI · Блок 27 — Средний | 40
-? <nav> ichida menyu havolalarini qanday tuzish tavsiya etiladi?
-?? Как рекомендуется оформлять ссылки меню внутри <nav>?
-+ <ul> ichida <li><a> | <li><a> внутри <ul>
-- Har bir havolani alohida <h1> ichiga yozib, ularni jadvalga joylash | Каждую ссылку писать в отдельном <h1> и размещать в таблице
-- Faqat <br> bilan ajratib | Только через <br>
-- <img> ichiga | Внутри <img>
-? Bir sahifada <h1> dan keyin darhol <h4> ishlatish nima uchun yaxshi emas?
-?? Почему плохо сразу после <h1> использовать <h4>?
-+ Sarlavhalar darajasi ketma-ketligi buziladi | Нарушается последовательность уровней заголовков
-- <h4> HTML5 da yo'q va sahifa umuman ochilmay qoladi | <h4> нет в HTML5, и страница вообще не откроется
-- Matn qizil bo'lib qoladi | Текст станет красным
-- Hech qanday muammo yo'q | Никакой проблемы
-? <img srcset="kichik.jpg 480w, katta.jpg 1080w"> nima uchun ishlatiladi?
-?? Для чего используется <img srcset="kichik.jpg 480w, katta.jpg 1080w">?
-+ Ekranga mos rasmni brauzer tanlaydi | Браузер выбирает картинку под экран
-- Ikkala rasm ham sahifada yonma-yon, bir vaqtda ko'rsatiladi | Обе картинки показываются рядом одновременно
-- Rasm o'chadi | Картинка удаляется
-- Rasm animatsiya bo'ladi | Картинка становится анимацией
-? <picture> tegi ichida turli formatlar (masalan, webp va jpg) qaysi teg bilan beriladi?
-?? Каким тегом внутри <picture> задают разные форматы (например, webp и jpg)?
-+ <source>
-- <format>
-- <option>
-- <alt-image>
-? HTML'da maxsus belgilar (masalan, <, >, &) to'g'ridan-to'g'ri yozilsa nima muammo bo'lishi mumkin?
-?? Какая проблема может быть, если писать спецсимволы (<, >, &) в HTML напрямую?
-+ Brauzer ularni teg deb tushunishi mumkin | Браузер может принять их за теги
-- Sahifa avtomatik ravishda boshqa tilga o'tib, barcha matn rus tilida chiqadi | Страница автоматически перейдёт на другой язык и весь текст станет русским
-- Rasm ochilmaydi | Картинка не откроется
-- Hech qanday | Никакой
-? <html lang="uz"> atributi nima uchun foydali?
-?? Чем полезен атрибут <html lang="uz">?
-+ Ekran o'quvchi va qidiruv tizimi tilni biladi | Скринридер и поисковик знают язык
-- Sahifadagi barcha matnni avtomatik o'zbek tiliga tarjima qilib beradi | Автоматически переводит весь текст страницы на узбекский
-- Rasmlarni yuklaydi | Загружает картинки
-- Rangni o'zgartiradi | Меняет цвет
-? <form action="/yuborish" method="post"> da action nimani bildiradi?
-?? Что означает action в <form action="/yuborish" method="post">?
-+ Ma'lumot qayerga yuborilishini | Куда отправляются данные
-- Forma qanday rangda bo'lishini va tugmalar qayerda turishini | Какого цвета будет форма и где будут кнопки
-- Maydonlar sonini | Количество полей
-- Sahifa nomini | Название страницы
-? <form> ichidagi <button> ga type berilmasa, u odatda qanday ishlaydi?
-?? Как обычно работает <button> внутри <form>, если не указан type?
-+ submit kabi formani yuboradi | Как submit — отправляет форму
-- Hech narsa qilmaydi va forma ichida ko'rinmaydi ham, chunki type majburiy | Ничего не делает и даже не виден, ведь type обязателен
-- reset kabi tozalaydi | Как reset — очищает
-- Sahifani yopadi | Закрывает страницу
-? <input name="ism" value="Ali"> da value nimani bildiradi?
-?? Что означает value в <input name="ism" value="Ali">?
-+ Boshlang'ich qiymat | Начальное значение
-- Maydon nomi va serverga yuboriladigan kalit so'z | Имя поля и ключ, отправляемый на сервер
-- Maydon o'lchami | Размер поля
-- Maydon rangi | Цвет поля
-? Formada name atributi bo'lmagan maydon yuborilganda nima bo'ladi?
-?? Что будет при отправке формы с полем без атрибута name?
-+ Uning qiymati serverga yuborilmaydi | Его значение не отправится на сервер
-- Maydon qiymati ikki marta, takrorlanib yuboriladi va xato chiqadi | Значение поля отправится дважды, и появится ошибка
-- Forma ishlamay qoladi | Форма перестанет работать
-- Sahifa yopiladi | Страница закроется
 ? Usability test vaqtida foydalanuvchi qiynalsa, moderator nima qilishi kerak?
 ?? Что должен делать модератор, если пользователь затрудняется на юзабилити-тесте?
 + Yordam bermay, kuzatib, nima o'ylayotganini so'rash | Не помогать, наблюдать и спросить, о чём он думает
@@ -325,16 +261,16 @@
 - Rang tanlash | Выбор цвета
 ? Illustrator'da Artboard o'lchamini o'zgartirish uchun qaysi vosita ishlatiladi?
 ?? Каким инструментом в Illustrator меняют размер Artboard?
-+ Artboard Tool (Shift + O) | Artboard Tool (Shift + O)
++ Artboard Tool (Shift + O)
 - Type Tool (T) va uning sozlamalari | Type Tool (T) и его настройки
-- Eyedropper (I) | Eyedropper (I)
-- Hand Tool (H) | Hand Tool (H)
+- Eyedropper (I)
+- Hand Tool (H)
 ? Logotip faylini bosmaxonaga yuborishda vektorlikni saqlash uchun qaysi format mos?
 ?? Какой формат подходит для отправки логотипа в типографию с сохранением векторности?
 + PDF yoki EPS | PDF или EPS
 - JPG, eng past sifatda, chunki u kichik hajmli bo'ladi | JPG в самом низком качестве, ведь он маленький
-- GIF | GIF
-- MP4 | MP4
+- GIF
+- MP4
 ? Logotip turlari: "Combination mark" nima?
 ?? Виды логотипов: что такое «Combination mark»?
 + Belgi va matn birga | Знак и текст вместе
@@ -359,9 +295,69 @@
 - Sof qora (#000000), chunki qorong'i fonda qora matn eng yaxshi o'qiladi | Чисто чёрный (#000000), ведь на тёмном фоне чёрный текст читается лучше всего
 - Yorqin qizil | Ярко-красный
 - Matn kerak emas | Текст не нужен
-? <small> tegi odatda nima uchun ishlatiladi?
-?? Для чего обычно используется тег <small>?
-+ Izoh yoki kichik eslatma uchun | Для примечаний и мелких оговорок
-- Sahifadagi eng muhim sarlavha uchun, uni kattaroq qilib ko'rsatish maqsadida | Для самого важного заголовка, чтобы показать его крупнее
-- Rasm uchun | Для картинки
-- Jadval uchun | Для таблицы
+? Ilovada 3 ta asosiy foydalanuvchi turi aniqlandi: o'quvchi, o'qituvchi, ota-ona. Nechta persona yaratish mantiqiy?
+?? В приложении выявлено 3 типа пользователей: ученик, учитель, родитель. Сколько персон логично создать?
+- 1
+- 10
++ 3
+- Persona kerak emas | Персона не нужна
+? Foydalanuvchilarning 70% i telefondan kiradi. Dizayn jarayonini qanday boshlash to'g'ri?
+?? 70% пользователей заходят с телефона. Как правильно начать процесс дизайна?
+- Faqat kompyuter versiyasini qilish | Делать только компьютерную версию
+- Mobil versiyani eng oxirgi navbatga qoldirish | Оставить мобильную версию на самый последний момент
+- Telefon foydalanuvchilarini e'tiborsiz qoldirish | Игнорировать пользователей телефонов
++ Avval mobil versiyani loyihalash | Сначала проектировать мобильную версию
+? Tugma ichidagi matn och kulrang (#BBBBBB), fon oq. Qanday muammo bo'lishi mumkin?
+?? Текст на кнопке светло-серый (#BBBBBB), фон белый. Какая может быть проблема?
++ Kontrast yetarli emas, matn qiyin o'qiladi | Недостаточный контраст, текст плохо читается
+- Matn juda yorqin va ko'zni qattiq qamashtiradi | Текст слишком яркий и очень сильно слепит глаза
+- Muammo yo'q | Проблемы нет
+- Tugma juda katta | Кнопка слишком большая
+? Foydalanuvchi ssenariysi: «Aziza kechki ovqatga pitsa buyurtma qilmoqchi». Ssenariyning oxirgi bosqichi qanday bo'lishi kerak?
+?? Сценарий: «Азиза хочет заказать пиццу на ужин». Каким должен быть последний этап сценария?
+- Aziza ilovani yuklab oladi | Азиза скачивает приложение
++ Aziza buyurtma tasdiqlanganini va yetkazib berish vaqtini ko'radi | Азиза видит подтверждение заказа и время доставки
+- Aziza menyuni ochib, pitsalar ro'yxatini va narxlarini ko'rib chiqadi | Азиза открывает меню и просматривает весь список пицц
+- Aziza ilovani ochadi | Азиза открывает приложение
+? Prototip testida foydalanuvchi «Orqaga» tugmasini 4 marta izladi. Bu nimani bildiradi?
+?? На тесте прототипа пользователь 4 раза искал кнопку «Назад». О чём это говорит?
+- Foydalanuvchi o'yin o'ynamoqda | Пользователь играет
+- Prototip juda tez ishlaydi va foydalanuvchi ulgurmay qolyapti | Прототип работает слишком быстро, и пользователь не успевает
++ Navigatsiya tushunarsiz yoki «Orqaga» tugmasi ko'rinmas joyda | Навигация непонятна или кнопка «Назад» в незаметном месте
+- Hammasi joyida | Всё в порядке
+? Figma'da komponent: holat (Default, Active) × o'lcham (S, M, L) × ikonka (bor, yo'q). Jami nechta variant?
+?? В Figma компонент: состояние (Default, Active) × размер (S, M, L) × иконка (есть, нет). Сколько всего вариантов?
+- 7
+- 6
+- 8 ta | 8 шт.
++ 12
+? Saytdagi «Biz haqimizda» sahifasini topish uchun foydalanuvchilar o'rtacha 5 marta bosishmoqda. Qanday yechim to'g'ri?
+?? Чтобы найти страницу «О нас», пользователи в среднем делают 5 кликов. Какое решение правильное?
++ Havolani asosiy menyu yoki footer'ga chiqarish | Вынести ссылку в главное меню или футер
+- Sahifani menyuning yanada chuqurroq qismiga ko'chirish | Перенести страницу ещё глубже в структуру меню
+- Sahifani o'chirish | Удалить страницу
+- Hech narsa qilmaslik | Ничего не делать
+? Dizayner rang palitrasida asosiy rangni 60%, ikkinchi rangni 30% ishlatdi. Urg'u rangi uchun necha foiz qoladi?
+?? Дизайнер использовал основной цвет на 60%, вторичный — на 30%. Сколько процентов остаётся для акцентного цвета?
+- 30%
++ 10%
+- 20%
+- 0%
+? Qaysi holatda «modal oyna» ishlatish o'rinsiz?
+?? В каком случае модальное окно неуместно?
+- Muhim harakatni tasdiqlashda | При подтверждении важного действия
+- Akkauntni o'chirishdan oldin | Перед удалением аккаунта
++ Har bir sahifa ochilganda reklama ko'rsatish uchun | Для показа рекламы при открытии каждой страницы
+- Saqlanmagan o'zgarishlar yo'qolishi haqida ogohlantirishda | При предупреждении о потере несохранённых изменений
+? 12 ta foydalanuvchi bilan intervyu o'tkazildi, 9 tasi bir xil muammoni aytdi. Bu necha foiz?
+?? Проведено интервью с 12 пользователями, 9 назвали одну и ту же проблему. Сколько это процентов?
+- 9%
+- 50%
+- 90%
++ 75%
+? Ikonka 24 × 24 px, atrofida bosish uchun 12 px dan qo'shimcha maydon bor. Umumiy bosiladigan maydon qancha?
+?? Иконка 24 × 24 px, вокруг неё по 12 px дополнительной области для нажатия. Какова общая кликабельная область?
++ 48 × 48 px
+- 36 × 36 px
+- 24 × 24 px
+- 60 × 60 px

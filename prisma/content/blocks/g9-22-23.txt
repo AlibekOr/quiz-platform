@@ -1,112 +1,4 @@
 # 9 | g9-blok-22 | 9-sinf UX/UI · Blok 22 — Oson | 9 класс UX/UI · Блок 22 — Лёгкий | 40
-? <ol start="5"><li>A</li><li>B</li></ol> kodida "B" qaysi raqam bilan ko'rsatiladi?
-?? Каким номером будет показан пункт «B» в коде <ol start="5"><li>A</li><li>B</li></ol>?
-+ 6
-- 2
-- 5
-- 7
-? <ol type="A"> ro'yxati elementlari qanday belgilanadi?
-?? Как маркируются пункты списка <ol type="A">?
-+ A, B, C | A, B, C
-- 1, 2, 3 | 1, 2, 3
-- i, ii, iii | i, ii, iii
-- ●, ●, ● (nuqtalar) | ●, ●, ● (точки)
-? Elektron pochta manzili kiritiladigan maydon uchun eng mos input turi qaysi?
-?? Какой тип input лучше всего подходит для поля ввода e-mail?
-+ type="email"
-- type="text-mail"
-- type="address"
-- type="message"
-? <input type="number" min="1" max="10" step="3"> maydonida qaysi qiymat to'g'ri hisoblanadi?
-?? Какое значение допустимо в поле <input type="number" min="1" max="10" step="3">?
-+ 7
-- 6
-- 12
-- 0
-? <input maxlength="4"> maydoniga foydalanuvchi ko'pi bilan nechta belgi yoza oladi?
-?? Сколько символов максимум сможет ввести пользователь в <input maxlength="4">?
-+ 4
-- 3
-- 5
-- Cheklanmagan | Без ограничений
-? <input type="checkbox" checked> sahifa ochilganda qanday holatda bo'ladi?
-?? В каком состоянии будет <input type="checkbox" checked> при открытии страницы?
-+ Belgilangan | Отмеченным
-- Belgilanmagan va o'zgartirib bo'lmaydigan (bloklangan) | Неотмеченным и заблокированным для изменений
-- Ko'rinmaydigan | Невидимым
-- Xato beradi | Выдаст ошибку
-? Surgich (slayder) ko'rinishidagi son kiritish maydoni qaysi?
-?? Какое поле ввода числа выглядит как ползунок (слайдер)?
-+ type="range"
-- type="slider"
-- type="scroll"
-- type="number-line"
-? <label for="ism"> qaysi elementga bog'lanadi?
-?? К какому элементу привязывается <label for="ism">?
-+ id="ism" bo'lgan elementga | К элементу с id="ism"
-- name="ism" bo'lgan barcha elementlarga birdaniga | Ко всем элементам с name="ism" сразу
-- class="ism" bo'lgan elementga | К элементу с class="ism"
-- Sahifadagi birinchi inputga | К первому input на странице
-? "Biz bilan bog'laning" havolasi bosilganda pochta dasturi ochilishi uchun href qanday yoziladi?
-?? Как записать href, чтобы при нажатии «Свяжитесь с нами» открылась почтовая программа?
-+ mailto:info@site.uz
-- email:info@site.uz
-- http://info@site.uz
-- send-to:info@site.uz
-? Telefon raqamiga qo'ng'iroq qilish havolasi qaysi?
-?? Какая ссылка позволяет позвонить по номеру телефона?
-+ <a href="tel:+998901234567">
-- <a href="call:+998901234567">
-- <a phone="+998901234567">
-- <a href="phone://+998901234567">
-? Bir sahifadagi "kontakt" bo'limiga (id="kontakt") o'tuvchi havola qaysi?
-?? Какая ссылка ведёт к разделу «kontakt» (id="kontakt") на той же странице?
-+ <a href="#kontakt">
-- <a href="kontakt">
-- <a href=".kontakt">
-- <a href="/id/kontakt">
-? <textarea rows="5"> nimani belgilaydi?
-?? Что задаёт <textarea rows="5">?
-+ Maydon 5 qator balandlikda ko'rinadi | Поле видно высотой в 5 строк
-- Foydalanuvchi ko'pi bilan 5 ta so'z yoza oladi, keyin maydon yopiladi | Пользователь может ввести максимум 5 слов, затем поле закроется
-- 5 ta maydon yaratadi | Создаёт 5 полей
-- Matn 5 px bo'ladi | Текст будет 5 px
-? <select> ichidagi har bir variant qaysi teg bilan yoziladi?
-?? Каким тегом записывается каждый вариант внутри <select>?
-+ <option>
-- <item>
-- <li>
-- <choice>
-? <select> ichidan bir vaqtda bir nechta variant tanlash imkonini beruvchi atribut qaysi?
-?? Какой атрибут позволяет выбрать в <select> сразу несколько вариантов?
-+ multiple
-- several
-- many
-- checkboxes
-? <fieldset> guruhining sarlavhasi qaysi teg bilan yoziladi?
-?? Каким тегом пишется заголовок группы <fieldset>?
-+ <legend>
-- <title>
-- <caption>
-- <header>
-? <a href="dars.pdf" download> havolasi bosilganda nima bo'ladi?
-?? Что произойдёт при нажатии на ссылку <a href="dars.pdf" download>?
-+ Fayl yuklab olinadi | Файл скачается
-- Fayl serverdan butunlay o'chiriladi va boshqa hech kim uni ocha olmaydi | Файл удалится с сервера, и никто больше не сможет его открыть
-- Fayl chop etiladi | Файл распечатается
-- Sahifa yopiladi | Страница закроется
-? Rasm asli 400 × 300 px. Unga faqat width="200" berilsa, balandligi qancha bo'ladi?
-?? Исходное фото 400 × 300 px. Если задать только width="200", какой будет высота?
-+ 150 px
-- 300 px
-- 200 px
-- 100 px
-? Kodda qanday xato bor: <ul><p>Olma</p></ul>?
-?? Какая ошибка в коде <ul><p>Olma</p></ul>?
-+ <ul> ichida <li> bo'lishi kerak | Внутри <ul> должен быть <li>
-- <p> tegi HTML5 da butunlay taqiqlangan va uni hech qayerda ishlatib bo'lmaydi | Тег <p> полностью запрещён в HTML5 и нигде не применяется
-- Xato yo'q | Ошибки нет
-- <ul> yopilmagan | <ul> не закрыт
 ? Persona yaratishdan oldin nima qilinadi?
 ?? Что делают перед созданием персоны?
 + Foydalanuvchi tadqiqoti | Исследование пользователей
@@ -137,12 +29,6 @@
 - Sariq | Жёлтый
 - Binafsha | Фиолетовый
 - To'q sariq | Оранжевый
-? Kodda qanday xato bor: <h1>Sarlavha<h1>?
-?? Какая ошибка в коде <h1>Sarlavha<h1>?
-+ Yopuvchi teg </h1> bo'lishi kerak | Закрывающий тег должен быть </h1>
-- <h1> faqat <head> ichida ishlatilishi kerak, <body> ichida emas | <h1> должен быть только внутри <head>, а не в <body>
-- Xato yo'q | Ошибки нет
-- Matn juda qisqa | Текст слишком короткий
 ? RGB ranglarni qo'shishda qizil (#FF0000) va yashil (#00FF00) yorug'ligi birlashsa qaysi rang hosil bo'ladi?
 ?? Какой цвет получится при сложении красного (#FF0000) и зелёного (#00FF00) света в RGB?
 + Sariq (#FFFF00) | Жёлтый (#FFFF00)
@@ -179,104 +65,128 @@
 - Tayyor logotipni darhol bosmaxonaga yuborib, ko'p nusxada chop ettirish | Сразу отправить готовый логотип в типографию и напечатать тираж
 - Logotipni sotish | Продать логотип
 - Faylni o'chirish | Удалить файл
+? Ilovada «Savat» ikonkasi yonidagi «3» raqami nimani bildiradi?
+?? Что означает цифра «3» рядом с иконкой «Корзина» в приложении?
+- Ilova uch marta ochilganini | Что приложение открыто три раза
+- 3 ta xato borligini | Что есть 3 ошибки
++ Savatda 3 ta mahsulot borligini | Что в корзине 3 товара
+- Uch kunlik chegirma muddati qolganini | Что осталась трёхдневная скидка
+? 5 ta ekranli prototipda har bir ekranda 2 tadan bosiladigan joy (hotspot) bor. Jami nechta hotspot?
+?? В прототипе 5 экранов, на каждом по 2 кликабельные зоны (hotspot). Сколько всего hotspot?
+- 7 ta | 7 шт.
+- 5
+- 2
++ 10
+? Foydalanuvchi testida 10 kishidan 8 tasi vazifani bajardi. Muvaffaqiyat darajasi necha foiz?
+?? В юзабилити-тесте 8 из 10 человек выполнили задание. Каков процент успеха?
++ 80%
+- 8%
+- 18%
+- 10%
+? Qizil rang interfeysda ko'pincha nimani bildiradi?
+?? Что часто означает красный цвет в интерфейсе?
+- Muvaffaqiyatni | Успех
++ Xato yoki xavfli harakatni | Ошибку или опасное действие
+- Yangi bonusni | Новый бонус
+- Neytral, ahamiyatsiz ma'lumotni | Нейтральную, неважную информацию
+? Foydalanuvchi parolni noto'g'ri yozdi. Qaysi xabar eng yaxshi?
+?? Пользователь ввёл неверный пароль. Какое сообщение лучше всего?
+- «Error 401»
+- «Xato!» | «Ошибка!»
++ «Parol noto'g'ri. Qayta urinib ko'ring yoki parolni tiklang» | «Неверный пароль. Попробуйте снова или восстановите пароль»
+- Hech qanday xabar chiqmasligi, sahifa shunchaki yangilanib qolishi | Никакого сообщения, страница просто молча обновляется заново
+? Ilovada «Ro'yxatdan o'tish» 6 qadamdan iborat. UX nuqtai nazaridan eng yaxshi yechim qaysi?
+?? Регистрация в приложении состоит из 6 шагов. Какое решение лучше с точки зрения UX?
+- Yana 4 qadam qo'shish | Добавить ещё 4 шага
+- Har qadamga reklama qo'shish | Добавить рекламу на каждом шаге
+- Qadamlarni o'zgarishsiz qoldirib, faqat tugmalar rangini almashtirish | Оставить шаги без изменений и поменять только цвет кнопок
++ Keraksiz qadamlarni olib tashlab, jarayonni qisqartirish | Убрать лишние шаги и сократить процесс
+? Persona'da qaysi ma'lumot bo'lishi shart emas?
+?? Какая информация не обязательна в персоне?
++ Pasport raqami | Номер паспорта
+- Maqsadlari | Цели
+- Muammolari (og'riqli nuqtalari) | Проблемы (болевые точки)
+- Yoshi va mashg'uloti | Возраст и занятие
+? Figma'da 3 ta ekranning har birida 4 tadan tugma bor, hammasi bitta komponent nusxasi. Asosiy komponent rangi o'zgartirilsa nechta tugma o'zgaradi?
+?? В Figma на 3 экранах по 4 кнопки, все — экземпляры одного компонента. Сколько кнопок изменится, если поменять цвет главного компонента?
+- 1 ta | 1 шт.
++ 12
+- 4
+- 3
+? «Like» (yurakcha) tugmasi bosilganda u qizilga aylanishi nima?
+?? Что такое смена цвета кнопки «Like» (сердечко) на красный при нажатии?
+- Xato | Ошибка
+- Reklama | Реклама
++ Holat o'zgarishi haqidagi vizual qaytar aloqa | Визуальная обратная связь о смене состояния
+- Tasodifiy animatsiya bo'lib, hech narsani bildirmaydi | Случайная анимация, которая ничего не означает
+? Saytning bosh sahifasida 15 xil rang ishlatilgan. Qanday muammo bo'lishi mumkin?
+?? На главной странице сайта использовано 15 разных цветов. Какая может быть проблема?
+- Hech qanday muammo yo'q | Никакой проблемы нет
+- Sahifa juda sodda, bo'sh va zerikarli ko'rinadi | Страница выглядит слишком простой, пустой и очень скучной
+- Sayt tezroq ishlaydi | Сайт работает быстрее
++ Sahifa tartibsiz ko'rinib, diqqat chalg'iydi | Страница выглядит беспорядочно, внимание рассеивается
+? Saytda 3 ta til bor: o'zbek, rus, ingliz. Til almashtirgich odatda qayerga qo'yiladi?
+?? На сайте 3 языка: узбекский, русский, английский. Куда обычно ставят переключатель языка?
++ Header'ning yuqori o'ng qismiga, ko'rinadigan joyga | В верхнюю правую часть header, на видное место
+- Sahifaning eng pastidagi yashirin menyuga, footer ostiga | В скрытое меню в самом низу страницы, под футером
+- Har bir paragraf ichiga | Внутрь каждого абзаца
+- Uni umuman qo'ymaslik kerak | Его вообще не нужно ставить
+? Qaysi holatda tugma «disabled» (faol emas) bo'lishi to'g'ri?
+?? В каком случае кнопка правильно делается «disabled» (неактивной)?
+- Har doim, sababsiz | Всегда, без причины
++ Majburiy maydonlar hali to'ldirilmaganda | Когда обязательные поля ещё не заполнены
+- Foydalanuvchi tugmani ko'rishi bilanoq | Как только пользователь увидел кнопку
+- Ilova birinchi ochilganda, hech narsadan qat'i nazar | При первом открытии приложения, независимо ни от чего
+? Mobil ilovada pastki tab bar'da nechta bo'lim qo'yish tavsiya etiladi?
+?? Сколько разделов рекомендуется размещать в нижнем таб-баре мобильного приложения?
+- 1 ta | 1
+- 12 tadan ko'p | Больше 12
++ 3–5 ta | 3–5
+- 20 ta | 20
+? Ikonka ostiga yozuv (label) qo'shishning foydasi nima?
+?? Какая польза от подписи (label) под иконкой?
+- Ekranni chiroyliroq qilmaydi, faqat joy egallaydi | Не делает экран лучше, только занимает место
+- Ilovani sekinlashtiradi | Замедляет приложение
+- Ikonkani ko'rinmas qiladi | Делает иконку невидимой
++ Ikonka ma'nosini aniq tushunishga yordam beradi | Помогает точно понять смысл иконки
+? Dizayner 3 ta logotip varianti chizib, 20 kishidan so'radi: A — 4, B — 13, C — 3 ovoz. Qaysi biri ko'proq yoqdi?
+?? Дизайнер нарисовал 3 варианта логотипа и опросил 20 человек: A — 4, B — 13, C — 3 голоса. Какой понравился больше?
++ B
+- A
+- C
+- Hammasi teng | Все одинаково
+? Qaysi biri yaxshi bo'sh holat (empty state) matni?
+?? Какой текст пустого состояния (empty state) хороший?
+- «Null»
++ «Sizda hali xabarlar yo'q. Do'stingizga birinchi xabarni yozing!» | «У вас пока нет сообщений. Напишите первое сообщение другу!»
+- Bo'sh oq ekran | Пустой белый экран
+- «Ma'lumotlar bazasida 0 ta yozuv topildi (query result: empty list)» | «В базе данных найдено 0 записей (query result: empty list)»
+? Foydalanuvchi «Akkauntni o'chirish» tugmasini bosdi. Nima qilish to'g'ri?
+?? Пользователь нажал «Удалить аккаунт». Как правильно поступить?
+- Darhol hech narsa so'ramasdan o'chirish | Сразу удалить, ничего не спрашивая
+- Tugmani ishlamaydigan qilish | Сделать кнопку неработающей
++ Tasdiqlash oynasini ko'rsatish | Показать окно подтверждения
+- Ilovani yopib qo'yish | Закрыть приложение
+? Qaysi biri wireframe chizish vositasi?
+?? Какой из вариантов — инструмент для рисования wireframe?
+- Excel
+- Telegram
+- Windows Media Player
++ Balsamiq
+? Prototip 4 ta ekrandan iborat: Bosh sahifa → Katalog → Mahsulot → Savat. Savatga yetish uchun nechta o'tish kerak?
+?? Прототип из 4 экранов: Главная → Каталог → Товар → Корзина. Сколько переходов нужно, чтобы дойти до корзины?
++ 3
+- 4
+- 2
+- 1
 
 # 9 | g9-blok-23 | 9-sinf UX/UI · Blok 23 — Oson | 9 класс UX/UI · Блок 23 — Лёгкий | 40
-? <ol reversed> atributi ro'yxatni qanday ko'rsatadi?
-?? Как атрибут <ol reversed> показывает список?
-+ Raqamlar kamayish tartibida | Номера по убыванию
-- Ro'yxat elementlarini alifbo bo'yicha saralab, eng uzunini birinchi qo'yadi | Сортирует пункты по алфавиту, ставя самый длинный первым
-- Ro'yxatni yashiradi | Скрывает список
-- Matnni teskari yozadi | Пишет текст задом наперёд
-? Ichma-ich (ichki) ro'yxat yaratish uchun yangi <ul> qayerga yoziladi?
-?? Куда пишут новый <ul>, чтобы создать вложенный список?
-+ Tashqi ro'yxatning <li> elementi ichiga | Внутрь элемента <li> внешнего списка
-- </ul> yopilgandan keyin, sahifaning eng oxiriga, <body> tashqarisiga | После закрытия </ul>, в самый конец страницы, за пределы <body>
-- <head> ichiga | Внутрь <head>
-- <title> ichiga | Внутрь <title>
-? Jadvalda 3 ta <tr> bor, har birida 4 ta <td>. Jadvalda nechta katak bor?
-?? В таблице 3 строки <tr>, в каждой по 4 <td>. Сколько всего ячеек?
-+ 12
-- 7
-- 3
-- 16
-? 4 ustunli jadval qatorida <td colspan="3"> bor. Shu qatorga yana nechta oddiy <td> kerak?
-?? В строке таблицы из 4 столбцов есть <td colspan="3">. Сколько ещё обычных <td> нужно в этой строке?
-+ 1
-- 3
-- 0
-- 4
-? <td rowspan="2"> nima qiladi?
-?? Что делает <td rowspan="2">?
-+ Katakni 2 qator bo'ylab cho'zadi | Растягивает ячейку на 2 строки
-- Katakni 2 ustun bo'ylab cho'zadi va yonidagi katakni o'chiradi | Растягивает ячейку на 2 столбца и удаляет соседнюю
-- 2 ta yangi jadval yaratadi | Создаёт 2 новые таблицы
-- Matnni 2 marta takrorlaydi | Повторяет текст 2 раза
-? Rasm yuklanmasa, uning o'rnida nima ko'rinadi?
-?? Что будет показано вместо картинки, если она не загрузилась?
-+ alt atributidagi matn | Текст из атрибута alt
-- title atributidagi matn va sahifadagi barcha boshqa rasmlar ham yo'qoladi | Текст из title, и все остальные картинки тоже пропадут
-- Sahifa yopiladi | Страница закроется
-- Hech narsa, sahifa xato beradi | Ничего, страница выдаст ошибку
-? Bosilganda katta rasm ochilishi uchun kichik rasmni havolaga aylantirish qanday yoziladi?
-?? Как сделать маленькую картинку ссылкой, чтобы по нажатию открывалась большая?
-+ <a href="katta.jpg"><img src="kichik.jpg"></a>
-- <img src="kichik.jpg" href="katta.jpg" link="true" target="big">
-- <img link="katta.jpg">
-- <a><img href="katta.jpg"></a>
-? Rasm fayli "img" papkasida, HTML fayl esa bitta yuqori papkada. To'g'ri src qaysi?
-?? Картинка лежит в папке «img», а HTML-файл — на уровень выше. Какой src правильный?
-+ img/logo.png
-- logo.png/img
-- ../logo.png
-- C:/img/logo.png
-? HTML faylda "../" yo'li nimani bildiradi?
-?? Что означает путь «../» в HTML-файле?
-+ Bitta yuqoridagi papka | Папку на уровень выше
-- Joriy papkaning ichidagi barcha papkalar va ulardagi barcha fayllar | Все папки внутри текущей и все их файлы
-- Internet manzili | Интернет-адрес
-- Diskning boshi | Начало диска
-? "&lt;p&gt;" yozuvi sahifada qanday ko'rinadi?
-?? Как запись «&lt;p&gt;» будет выглядеть на странице?
-+ <p> matni ko'rinadi | Виден текст <p>
-- Yangi paragraf ochiladi va undan keyingi barcha matn katta harflarda chiqadi | Откроется новый абзац, и весь следующий текст станет заглавным
-- Hech narsa ko'rinmaydi | Ничего не будет видно
-- Xato chiqadi | Будет ошибка
-? <br> tegiga yopuvchi teg (</br>) kerakmi?
-?? Нужен ли тегу <br> закрывающий тег (</br>)?
-+ Yo'q, u bo'sh element | Нет, это пустой элемент
-- Ha, har bir <br> albatta </br> bilan yopilishi shart, aks holda sahifa ochilmaydi | Да, каждый <br> обязательно закрывается </br>, иначе страница не откроется
-- Faqat <head> ichida | Только внутри <head>
-- Faqat jadvalda | Только в таблице
-? Videoni ovozsiz holda avtomatik boshlash uchun qaysi atributlar juftligi kerak?
-?? Какая пара атрибутов нужна, чтобы видео запускалось автоматически без звука?
-+ autoplay muted
-- play silent
-- start nosound
-- auto volume="0%"
 ? Shrift o'lchami 16 px, line-height 1.5. Bir qatorning balandligi necha piksel?
 ?? Размер шрифта 16 px, line-height 1.5. Какова высота одной строки в пикселях?
 + 24 px
 - 16 px
 - 17,5 px
 - 32 px
-? Maqola nashr qilingan sanani mashinalar ham tushunadigan qilib yozish uchun qaysi teg ishlatiladi?
-?? Каким тегом записывают дату публикации так, чтобы её понимали и машины?
-+ <time datetime="2026-12-15">
-- <date value="2026-12-15">
-- <day>2026-12-15</day>
-- <calendar when="2026-12-15">
-? Qisqartmani (masalan, HTML) to'liq nomini ko'rsatib yozish uchun qaysi teg bor?
-?? Какой тег позволяет записать аббревиатуру (например, HTML) с расшифровкой?
-+ <abbr title="HyperText Markup Language">HTML</abbr>
-- <short full="HyperText Markup Language">HTML</short>
-- <acr>HTML</acr>
-- <code full="...">HTML</code>
-? Kontakt ma'lumotlari (manzil, telefon) uchun mo'ljallangan semantik teg qaysi?
-?? Какой семантический тег предназначен для контактной информации (адрес, телефон)?
-+ <address>
-- <contact>
-- <info>
-- <location>
 ? Foydalanuvchi intervyusidan keyin olingan ko'p yozuvlarni guruhlash usuli qanday ataladi?
 ?? Как называется способ группировки множества заметок после интервью с пользователями?
 + Affinity diagram (yaqinlik diagrammasi) | Affinity diagram (диаграмма сходства)
@@ -309,9 +219,9 @@
 - Faqat kulrang | Только серый
 ? Sans-serif shriftlarga misol qaysi?
 ?? Пример шрифтов без засечек (sans-serif)?
-+ Arial, Roboto | Arial, Roboto
-- Times New Roman, Georgia | Times New Roman, Georgia
-- Courier New | Courier New
++ Arial, Roboto
+- Times New Roman, Georgia
+- Courier New
 - Comic Sans va qo'l yozuvi uslubidagi shriftlar | Comic Sans и рукописные шрифты
 ? Figma'da elementlarni guruhlash tezkor tugmasi qaysi (Windows)?
 ?? Какая горячая клавиша в Figma группирует элементы (Windows)?
@@ -355,9 +265,99 @@
 - rgb(0, 0, 0)
 - rgb(100, 100, 100)
 - rgb(255, 0, 255, 255)
-? <form method="get"> bilan yuborilgan ma'lumotlar qayerda ko'rinadi?
-?? Где видны данные, отправленные формой <form method="get">?
-+ Manzil satrida (URL'da) | В адресной строке (в URL)
-- Faqat server ichida yashirin holda va ularni foydalanuvchi hech qachon ko'ra olmaydi | Только скрыто на сервере, пользователь их никогда не увидит
-- Printerda | На принтере
-- Hech qayerda | Нигде
+? Ilovada matnni kattalashtirish imkoniyati kimlar uchun ayniqsa muhim?
+?? Для кого особенно важна возможность увеличить текст в приложении?
+- Faqat dizaynerlar uchun | Только для дизайнеров
++ Ko'rishi zaif va keksa foydalanuvchilar uchun | Для слабовидящих и пожилых пользователей
+- Faqat dasturchilar va tizim administratorlari uchun | Только для программистов и системных администраторов
+- Hech kim uchun | Ни для кого
+? «Call to action» (CTA) tugmasiga misol qaysi?
+?? Какой пример кнопки «призыва к действию» (CTA)?
+- «Biz haqimizda» matni | Текст «О нас»
+- Sahifa pastidagi kichik huquqiy izoh | Маленькая юридическая сноска внизу страницы
++ «Hozir sotib oling» | «Купить сейчас»
+- Logotip | Логотип
+? Interfeysda bir xil vazifadagi tugmalar turli joyda turli ko'rinishda bo'lsa, nima bo'ladi?
+?? Что будет, если кнопки с одинаковой функцией в разных местах выглядят по-разному?
+- Interfeys tushunarliroq bo'ladi | Интерфейс становится понятнее
+- Hech narsa o'zgarmaydi | Ничего не меняется
+- Ilova tezroq ishlay boshlaydi va telefonda kamroq joy egallaydi | Приложение начинает работать быстрее и занимает меньше места
++ Foydalanuvchi chalkashadi, interfeys izchilligi buziladi | Пользователь путается, нарушается согласованность интерфейса
+? Persona: «Dilnoza, 35 yosh, o'qituvchi, vaqti kam». Unga qaysi yechim mos?
+?? Персона: «Дилноза, 35 лет, учитель, мало времени». Какое решение ей подходит?
++ Tez va kam qadamli jarayon | Быстрый процесс с малым числом шагов
+- Uzun, 20 qadamli ro'yxatdan o'tish | Длинная регистрация из 20 шагов
+- Faqat kompyuterda ishlaydigan murakkab dastur | Сложная программа, работающая только на компьютере
+- Ko'p reklamali ilova | Приложение с большим количеством рекламы
+? Prototipni test qilishda foydalanuvchi qayerda qiynalganini qanday bilamiz?
+?? Как узнать, где пользователь затруднился при тестировании прототипа?
+- Taxmin qilamiz | Догадываемся
++ Uning harakatlarini kuzatib, fikrini ovoz chiqarib aytishini so'raymiz | Наблюдаем за действиями и просим проговаривать мысли вслух
+- Dizaynerning o'zi bir marta bosib ko'radi va shunga qarab xulosa chiqaradi | Дизайнер сам один раз нажимает и по этому делает свой вывод
+- Faqat ranglarni tekshiramiz | Проверяем только цвета
+? Telefonda bir qo'l bilan ishlaganda eng oson yetiladigan joy qaysi?
+?? Какая зона телефона легче всего достижима при работе одной рукой?
+- Ekranning yuqori chap burchagi (eng chekka) | Верхний левый угол экрана (самый край)
+- Ekranning eng yuqori qismi | Самая верхняя часть экрана
++ Ekranning pastki va o'rta qismi | Нижняя и средняя часть экрана
+- Telefonning orqa tomoni | Задняя сторона телефона
+? Ilovada sozlamalar 3 guruhga bo'lingan, har birida 4 ta bo'lim. Jami nechta bo'lim?
+?? В приложении настройки разделены на 3 группы, в каждой по 4 раздела. Сколько всего разделов?
+- 7 ta | 7 шт.
+- 3
+- 4
++ 12
+? Saytda tugmalar ko'k, havolalar ham ko'k, oddiy matn ham ko'k. Asosiy muammo nima?
+?? На сайте кнопки синие, ссылки синие, обычный текст тоже синий. В чём главная проблема?
++ Qaysi element bosiladigan ekanini ajratib bo'lmaydi | Невозможно отличить кликабельные элементы
+- Sahifa juda rangli | Страница слишком цветная
+- Ko'k rang taqiqlangan | Синий цвет запрещён
+- Hech qanday muammo yo'q, ko'k rang hamma uchun qulay | Никакой проблемы, синий цвет удобен для всех
+? Qaysi biri yaxshi tugma yozuvi?
+?? Какая надпись на кнопке хорошая?
+- «Bosing» | «Нажмите»
++ «Buyurtmani tasdiqlash» | «Подтвердить заказ»
+- «OK» — hamma joyda bir xil | «OK» — везде одинаково
+- «Bu yerga» | «Сюда»
+? Dizayner wireframe'ni 1 soatda, mockup'ni 3 soatda, prototipni 2 soatda tayyorladi. Jami qancha vaqt ketdi?
+?? Дизайнер сделал wireframe за 1 час, макет за 3 часа, прототип за 2 часа. Сколько всего времени ушло?
+- 5 soat | 5 часов
+- 3 soat | 3 часа
++ 6 soat | 6 часов
+- 7 soat | 7 часов
+? Qaysi biri foydalanuvchi so'rovnomasining (anketa) afzalligi?
+?? Какое преимущество у пользовательского опроса (анкеты)?
+- Har bir odamning chuqur hissiyotini to'liq ochib beradi | Полностью раскрывает глубокие чувства каждого человека
+- Hech qanday savol kerak emas | Никаких вопросов не нужно
+- Faqat bitta odamdan so'raladi | Опрашивают только одного человека
++ Ko'p odamdan tez ma'lumot yig'ish mumkin | Можно быстро собрать данные от многих людей
+? Interfeysdagi «modal oyna» nima?
+?? Что такое «модальное окно» в интерфейсе?
++ Asosiy ekran ustida ochilib, javob kutadigan oyna | Окно поверх основного экрана, ожидающее ответа
+- Sahifaning pastki qismi | Нижняя часть страницы
+- Ilova ikonkasi | Иконка приложения
+- Sahifaning orqa fonidagi katta rasm yoki rangli fon | Большая картинка или цветной фон на заднем плане страницы
+? Mahsulot rasmi, nomi, narxi va «Savatga» tugmasi bitta blokda. Bu qaysi UI element?
+?? Фото товара, название, цена и кнопка «В корзину» в одном блоке. Какой это UI-элемент?
+- Footer | Футер
++ Mahsulot kartochkasi (card) | Карточка товара (card)
+- Breadcrumbs (yo'l zanjiri, navigatsiya) | Хлебные крошки (путь навигации)
+- Tab bar | Таб-бар
+? Qaysi holat «yo'naltiruvchi xato xabari»ga misol?
+?? Какой пример «направляющего сообщения об ошибке»?
+- «Xato yuz berdi» | «Произошла ошибка»
+- «Error 500»
++ «Telefon raqami 9 ta raqamdan iborat bo'lishi kerak» | «Номер телефона должен состоять из 9 цифр»
+- «Nimadir noto'g'ri ketdi, nima bo'lganini biz ham bilmaymiz» | «Что-то пошло не так, и мы сами не знаем, что именно»
+? Ikonka uslubida izchillik qanday ta'minlanadi?
+?? Как обеспечивается согласованность в стиле иконок?
+- Har bir ikonka boshqa uslubda chiziladi | Каждая иконка рисуется в своём стиле
+- Ikonkalar tasodifiy o'lchamda bo'ladi | Иконки случайного размера
+- Ba'zi ikonkalar rangli foto, ba'zilari chiziqli rasm qilib chiziladi | Одни иконки делаются цветными фото, другие — линейными рисунками
++ Barcha ikonkalar bir xil chiziq qalinligi va uslubda chiziladi | Все иконки рисуются с одной толщиной линии и в одном стиле
+? Figma'da 2 ta sahifa (Page), har birida 5 ta Frame bor. Jami nechta Frame?
+?? В Figma 2 страницы (Page), на каждой по 5 фреймов. Сколько всего фреймов?
++ 10
+- 7 ta | 7 шт.
+- 5
+- 2
