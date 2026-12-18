@@ -1,10 +1,12 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { CONTENT_TESTS } from "../../../prisma/content";
 import { issueMessages, questionInputSchema } from "@/lib/validators/test";
 
 // Tayyor bloklar (prisma/content/blocks) ilovadagi savol qoidalariga mos bo'lishi shart.
 // To'g'ri javob hech qachon yagona eng uzun variant bo'lmasin (o'quvchilar shunga qarab topardi).
-// Bloklar — 30 savol; 9-sinf imtihon mashqlari (g9-namuna, g9-variant-*) — 25 savol
+// Bloklar — 30 savol; imtihon mashqlari: 9-sinf — 25, 8-sinf — 25 + 5 ta rasmli amaliy savol
 const isBlock = (key: string) => key.includes("-blok-");
 
 describe("tayyor testlar mazmuni", () => {
@@ -27,13 +29,15 @@ describe("tayyor testlar mazmuni", () => {
   });
 
   for (const test of CONTENT_TESTS) {
-    const size = isBlock(test.key) ? 30 : 25;
+    const size = isBlock(test.key) || test.grade === 8 ? 30 : 25;
     it(`${test.key}: ${size} savol, ikki tilda to'g'ri`, () => {
       expect(test.questions).toHaveLength(size);
       expect(test.title.ru).toBeTruthy();
       const errors: string[] = [];
       test.questions.forEach((question, i) => {
         if (question.options.length !== 4) errors.push(`#${i + 1}: 4 variant`);
+        if (question.image && !existsSync(join("public", question.image)))
+          errors.push(`#${i + 1}: rasm topilmadi ${question.image}`);
         for (const lang of ["uz", "ru"] as const) {
           if (!question.text[lang]) errors.push(`#${i + 1} ${lang}: matn yo'q`);
           const parsed = questionInputSchema.safeParse({

@@ -152,6 +152,41 @@
 - Havolani hamma odamga ochiq tarqatib, to'liq tahrir ruxsatini berish | Открыто разослать ссылку всем и дать полный доступ к редактированию
 - Parolni ham birga yuborish | Отправить вместе с паролем
 + Faqat kerakli odamlarga, minimal ruxsat berish | Давать доступ только нужным людям и с минимальными правами
+? Rasmdagi blok-sxemaga a = 6, b = 9 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели a = 6, b = 9. Что выведется на экран?
+! /questions/g8/n1-sum.svg
+- 69
++ 15
+- 3
+- 54
+? Rasmdagi blok-sxemaga gb = 2.5 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели gb = 2.5. Что выведется на экран?
+! /questions/g8/n2-file.svg
+- 2500
++ 2560
+- 25600
+- 256
+? Rasmdagi blok-sxemaga n = 6 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели n = 6. Что выведется на экран?
+! /questions/g8/n3-even.svg
+- Toq
++ Juft
+- 6
+- Juft Toq
+? Blok-sxema ikki sonning yig'indisini chiqarishi uchun «?» o'rniga qaysi blok yozilishi kerak?
+?? Какой блок нужно поставить вместо «?», чтобы блок-схема выводила сумму двух чисел?
+! /questions/g8/n4-missing.svg
+- Output a
+- Input s
++ s = a + b
+- s = a - b
+? Rasmdagi blok-sxema ekranga nechta son chiqaradi?
+?? Сколько чисел выведет на экран блок-схема на рисунке?
+! /questions/g8/n5-loop.svg
+- 9
++ 10
+- 11
+- Cheksiz ko'p | Бесконечно много
 
 # 8 | g8-variant-1 | 8-sinf CS · Mashq varianti 1 | 8 класс CS · Тренировочный вариант 1 | 50
 ? Brauzerga «kun.uz» yozilganda sayt manzilini IP-manzilga aylantiruvchi tizim qaysi?
@@ -304,6 +339,41 @@
 - Havolani hammaga ochiq qilib, tahrir ruxsati bilan berish | Открыть ссылку для всех с правом редактирования
 - Hujjat egasi (Owner) huquqini berish | Передать права владельца (Owner)
 + Viewer (faqat ko'ruvchi) | Viewer (только просмотр)
+? Rasmdagi blok-sxemaga a = 4, b = 5 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели a = 4, b = 5. Что выведется на экран?
+! /questions/g8/v1-mul.svg
+- 9
+- 45
++ 20
+- 1
+? Rasmdagi blok-sxemaga mb = 3 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели mb = 3. Что выведется на экран?
+! /questions/g8/v1-file.svg
+- 3000
++ 3072
+- 1024
+- 30720
+? Rasmdagi blok-sxemaga ball = 58 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели ball = 58. Что выведется на экран?
+! /questions/g8/v1-pass.svg
+- O'tdi
+- 58
++ Yiqildi
+- O'tdi Yiqildi
+? Blok-sxema juft sonda «Juft», toq sonda «Toq» chiqarishi uchun «?» ichiga qaysi shart yoziladi?
+?? Какое условие нужно записать вместо «?», чтобы блок-схема для чётного числа выводила «Juft», а для нечётного — «Toq»?
+! /questions/g8/v1-missing.svg
+- n % 2 == 1
++ n % 2 == 0
+- n / 2 == 0
+- n > 2
+? Rasmdagi blok-sxema ekranga qanday son chiqaradi?
+?? Какое число выведет на экран блок-схема на рисунке?
+! /questions/g8/v1-sum.svg
+- 4
+- 6
++ 10
+- 15
 
 # 8 | g8-variant-2 | 8-sinf CS · Mashq varianti 2 | 8 класс CS · Тренировочный вариант 2 | 50
 ? DNS ishlamay qolsa, nima bo'ladi?
@@ -456,6 +526,41 @@
 - Owner (egasi) | Owner (владелец)
 - Hammaga ochiq havola va to'liq tahrir ruxsati | Открытая для всех ссылка и полный доступ к редактированию
 + Commenter (izoh qoldiruvchi) | Commenter (комментатор)
+? Rasmdagi blok-sxemaga x = 7 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели x = 7. Что выведется на экран?
+! /questions/g8/v2-expr.svg
++ 15
+- 16
+- 21
+- 14
+? Rasmdagi blok-sxema hisoblagan umumiy hajm necha GB ga teng?
+?? Сколько ГБ составляет общий объём, вычисленный блок-схемой на рисунке?
+! /questions/g8/v2-files.svg
+- 2048
++ 2
+- 3
+- 1.5
+? Rasmdagi blok-sxemaga n = 10 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели n = 10. Что выведется на экран?
+! /questions/g8/v2-div3.svg
+- Ha
++ Yo'q
+- 10
+- Ha Yo'q
+? Rasmdagi blok-sxema bajarilsa nima bo'ladi?
+?? Что произойдёт при выполнении блок-схемы на рисунке?
+! /questions/g8/v2-infinite.svg
+- 1 2 3 4 5 chiqadi va to'xtaydi | Выведется 1 2 3 4 5, и программа остановится
+- Hech narsa chiqmaydi | Ничего не выведется
++ 1 soni to'xtovsiz chiqaveradi (cheksiz sikl) | Число 1 будет выводиться без остановки (бесконечный цикл)
+- Faqat 5 soni bir marta chiqadi, keyin dastur o'zi tugaydi | Выведется только число 5 один раз, затем программа сама завершится
+? Rasmdagi blok-sxema ekranga qaysi sonlarni chiqaradi?
+?? Какие числа выведет на экран блок-схема на рисунке?
+! /questions/g8/v2-even.svg
+- 1 3 5 7 9
++ 2 4 6 8 10
+- 2 4 6 8
+- 2 3 4 5 6 7 8 9 10
 
 # 8 | g8-variant-3 | 8-sinf CS · Mashq varianti 3 | 8 класс CS · Тренировочный вариант 3 | 50
 ? DNS ni nimaga o'xshatish mumkin?
@@ -608,6 +713,41 @@
 - Hammaga «Owner» (egasi) huquqini berish | Дать всем права «Owner» (владелец)
 - Hujjat parolini guruh chatiga yozib qo'yish | Написать пароль от документа в групповом чате
 + Faqat shu 3 kishiga Editor ruxsatini berish | Дать доступ Editor только этим 3 людям
+? Rasmdagi blok-sxemaga a = 15, b = 8 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели a = 15, b = 8. Что выведется на экран?
+! /questions/g8/v3-sub.svg
+- 23
+- -7
++ 7
+- 158
+? Rasmdagi blok-sxemaga yuklandi = 512, jami = 2048 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели yuklandi = 512, jami = 2048. Что выведется на экран?
+! /questions/g8/v3-percent.svg
+- 4
++ 25
+- 50
+- 400
+? Rasmdagi blok-sxemaga yosh = 18 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели yosh = 18. Что выведется на экран?
+! /questions/g8/v3-age.svg
+- Ruxsat yo'q
++ Ruxsat
+- 18
+- Xato | Ошибка
+? Rasmdagi blok-sxema ekranga nima chiqaradi?
+?? Что выведет на экран блок-схема на рисунке?
+! /questions/g8/v3-swap.svg
+- 3, 5
++ 5, 3
+- 5, 5
+- 3, 3
+? Rasmdagi blok-sxema ekranga eng oxirida qaysi sonni chiqaradi?
+?? Какое число блок-схема на рисунке выведет на экран последним?
+! /questions/g8/v3-squares.svg
+- 5
++ 25
+- 16
+- 36
 
 # 8 | g8-variant-4 | 8-sinf CS · Mashq varianti 4 | 8 класс CS · Тренировочный вариант 4 | 50
 ? DNS qisqartmasi nimani anglatadi?
@@ -760,6 +900,41 @@
 - Hujjat ochilmay qoladi | Документ перестанет открываться
 - Hech qanday xavf yo'q | Никакой опасности нет
 + Havolani olgan har kim hujjatni o'zgartira oladi | Любой, у кого есть ссылка, сможет изменить документ
+? Rasmdagi blok-sxemaga a = 9 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели a = 9. Что выведется на экран?
+! /questions/g8/v4-half.svg
+- 4
++ 4.5
+- 5
+- 4.50
+? Rasmdagi blok-sxemaga jami = 256, band = 200 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели jami = 256, band = 200. Что выведется на экран?
+! /questions/g8/v4-disk.svg
+- 56
+- 56000
++ 57344
+- 58368
+? Rasmdagi blok-sxemaga t = 30 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели t = 30. Что выведется на экран?
+! /questions/g8/v4-temp.svg
+- 1
++ 0
+- 30
+- Xato | Ошибка
+? Rasmdagi blok-sxemaga a = 7, b = 12 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели a = 7, b = 12. Что выведется на экран?
+! /questions/g8/v4-max.svg
+- 7
++ 12
+- 19
+- 7 12
+? Rasmdagi sikl tugagach, ekranga n ning qaysi qiymati chiqadi?
+?? Какое значение n выведется на экран после окончания цикла на рисунке?
+! /questions/g8/v4-minus.svg
+- 1
+- 0
++ -2
+- 10
 
 # 8 | g8-variant-5 | 8-sinf CS · Mashq varianti 5 | 8 класс CS · Тренировочный вариант 5 | 50
 ? Brauzerga sayt nomi yozilgach, birinchi navbatda nima sodir bo'ladi?
@@ -912,3 +1087,38 @@
 - Unga ham Owner huquqini berish | Дать ему тоже права Owner
 - Hech narsa qilmaslik, ruxsat qolaversin | Ничего не делать, пусть доступ остаётся
 + Uning ruxsatini olib tashlash | Удалить его доступ
+? Rasmdagi blok-sxemaga x = 4 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели x = 4. Что выведется на экран?
+! /questions/g8/v5-two.svg
+- 11
++ 14
+- 10
+- 8
+? Rasmdagi blok-sxemaga kb = 4096 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели kb = 4096. Что выведется на экран?
+! /questions/g8/v5-file.svg
+- 40
++ 4
+- 4096
+- 4194304
+? Rasmdagi blok-sxemaga a = 0 kiritildi. Ekranga nima chiqadi?
+?? В блок-схему на рисунке ввели a = 0. Что выведется на экран?
+! /questions/g8/v5-sign.svg
+- +
+- -
++ 0
+- Hech narsa | Ничего
+? Blok-sxema 1 + 2 + 3 + 4 + 5 = 15 ni chiqarishi uchun «?» ichiga qaysi shart yoziladi?
+?? Какое условие нужно записать вместо «?», чтобы блок-схема вывела 1 + 2 + 3 + 4 + 5 = 15?
+! /questions/g8/v5-missing.svg
+- i < 5
++ i <= 5
+- i >= 5
+- i == 5
+? Rasmdagi sikl necha marta takrorlanadi, ya'ni ekranga qaysi k chiqadi?
+?? Сколько раз повторится цикл на рисунке, то есть какое k выведется на экран?
+! /questions/g8/v5-count.svg
+- 4
++ 5
+- 6
+- 20
